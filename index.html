@@ -314,6 +314,8 @@ body.trips-mode #tripsPanel{display:block}
 .verdict .vt-sub{color:var(--muted);font-size:12px}
 .vt-actions .lbl.apr{margin-top:6px}
 .btn.vt-apr{border-color:#c3ccd6}
+.wp-note{margin:-4px 0 8px}
+.wp-note a{font-weight:600}
 </style>
 </head>
 <body>
@@ -346,6 +348,7 @@ body.trips-mode #tripsPanel{display:block}
   </div>
 
   <div class="sources" id="sources" aria-label="Source status"></div>
+  <p class="meta wp-note" id="wpNote">WatchPatrol automated polling was removed at WatchPatrol's request. <a id="wpManualLink" href="https://www.watchpatrol.net/" target="_blank" rel="noopener noreferrer">Search WatchPatrol manually ↗</a></p>
 
   <div class="chips" role="group" aria-label="Filters">
     <button class="chip" data-filter="newdrops" aria-pressed="false">✦ New &amp; Drops Only</button>
@@ -626,7 +629,6 @@ body.trips-mode #tripsPanel{display:block}
     </fieldset>
     <fieldset>
       <legend>Network</legend>
-      <label class="chk"><input type="checkbox" id="useProxies"> Try public CORS proxies after a direct fetch fails</label>
       <label class="f" style="flex-direction:column;align-items:stretch">Custom CORS proxy URL
         <input type="text" id="customProxy" placeholder="https://your-proxy.example/?url={url}" autocapitalize="off" autocorrect="off" spellcheck="false">
       </label>
@@ -1237,77 +1239,77 @@ var WATCH_CONFIGS = {
   milgauss: {
     name: 'Rolex Milgauss 116400', sub: 'Rolex Milgauss 116400 · Z-Blue & White',
     classify: classifyMilgauss, query: { wp: 'milgauss', cl: 'rolex milgauss', ou: 'rolex milgauss', amz: 'rolex milgauss 116400' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Milgauss', '116400 · Z-Blue/White'],
     chips: [{ id: 'a', label: 'Z-Blue / GV' }, { id: 'b', label: 'White dial' }]
   },
   speedmaster: {
     name: 'Omega Speedmaster Professional', sub: 'Omega Speedmaster Professional · Moonwatch',
     classify: classifySpeedmaster, query: { wp: 'speedmaster professional', cl: 'omega speedmaster', ou: 'omega speedmaster professional', amz: 'omega speedmaster professional moonwatch' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'omegaforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'omegaforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Speedmaster', 'Professional'],
     chips: [{ id: 'a', label: 'Hesalite' }, { id: 'b', label: 'Sapphire' }]
   },
   dsotm: {
     name: 'Omega Speedmaster Dark Side of the Moon', sub: 'Omega Speedmaster · Dark Side of the Moon',
     classify: classifyDsotm, query: { wp: 'dark side of the moon', cl: 'omega dark side of the moon', ou: 'omega dark side of the moon', amz: 'omega speedmaster dark side of the moon' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'omegaforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'omegaforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Dark Side', 'DSOTM · ceramic'],
     chips: [{ id: 'a', label: 'Rubber / Black Black' }, { id: 'b', label: 'Leather / Nylon / Apollo 8' }]
   },
   datejust: {
     name: 'Rolex Datejust 41', sub: 'Rolex Datejust 41 · 126300 / 126334 fluted Jubilee · DJ 36 126200',
     classify: classifyDatejust, query: { wp: 'datejust 41', wpExtra: ['datejust 126334', 'datejust 41 fluted jubilee', 'datejust 36 126200'], cl: 'rolex datejust', ou: 'rolex datejust', amz: 'rolex datejust 41' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Datejust', '41 · 126300/126334'],
     chips: [{ id: 'dj41', label: 'DJ 41 · 126300/126334' }, { id: 'dj36', label: 'DJ 36 · 126200' }]
   },
   op41: {
     name: 'Rolex Oyster Perpetual 41', sub: 'Rolex Oyster Perpetual 41 · 124300',
     classify: classifyOp41, query: { wp: 'oyster perpetual 41', cl: 'rolex oyster perpetual', ou: 'rolex oyster perpetual', amz: 'rolex oyster perpetual 41 124300' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Oyster Perp.', '41 · 124300'],
     chips: []
   },
   longines: {
     name: 'Longines', sub: 'Longines · Spirit · HydroConquest · Master · Conquest · Legend Diver · DolceVita',
     classify: classifyLongines, query: { wp: 'longines spirit', wpExtra: ['longines hydroconquest', 'longines master collection', 'longines conquest', 'longines legend diver', 'longines dolcevita'], cl: 'longines', ou: 'longines', amz: 'longines watch' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Longines', '6 collections'],
     chips: [{ id: 'lg-spirit', label: 'Spirit' }, { id: 'lg-hydro', label: 'HydroConquest' }, { id: 'lg-master', label: 'Master' }, { id: 'lg-conquest', label: 'Conquest' }, { id: 'lg-legend', label: 'Legend Diver' }, { id: 'lg-dolce', label: 'DolceVita' }]
   },
   airking: {
     name: 'Rolex Air-King 126900', sub: 'Rolex Air-King 126900 · Oyster & Jubilee',
     classify: classifyAirking, query: { wp: 'air-king 126900', cl: 'rolex air king', ou: 'rolex air king', amz: 'rolex air king 126900' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'rolexforums', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Air-King', '126900'],
     chips: [{ id: 'ak-oyster', label: 'Oyster' }, { id: 'ak-jubilee', label: 'Jubilee' }]
   },
   grandseiko: {
     name: 'Grand Seiko (white dials)', sub: 'Grand Seiko · white dials + Shunbun & Skyflake · SLGH005 · SBGA211 · SBGW231 · SBGW291/299 · SLGA009/SLGB009 · SBGA413 · SBGA407',
     classify: classifyGrandSeiko, query: { wp: 'grand seiko white birch', wpExtra: ['grand seiko sbga211', 'grand seiko sbgw231', 'grand seiko sbgw291', 'grand seiko slga009', 'grand seiko slgb009', 'grand seiko sbgw299', 'grand seiko sbga413', 'grand seiko sbga407', 'grand seiko shunbun', 'grand seiko skyflake'], cl: 'grand seiko', ou: 'grand seiko', amz: 'grand seiko' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Grand Seiko', 'White dials'],
     chips: [{ id: 'gs-birch', label: 'White Birch SLGH005' }, { id: 'gs-snow', label: 'Snowflake SBGA211' }, { id: 'gs-eleg', label: 'Elegance SBGW231' }, { id: 'gs-heritage', label: 'SBGW291/299' }, { id: 'gs-evo9', label: 'Evo 9 SLGA009/SLGB009' }, { id: 'gs-shunbun', label: 'Shunbun SBGA413' }, { id: 'gs-skyflake', label: 'Skyflake SBGA407' }]
   },
   tudor: {
     name: 'Tudor', sub: 'Tudor · Black Bay 58 · Black Bay 54 · Pelagos 39 · Black Bay Pro · North Flag · Monarch',
     classify: classifyTudor, query: { wp: 'tudor black bay 58', wpExtra: ['tudor black bay 54', 'tudor pelagos 39', 'tudor black bay pro', 'tudor north flag', 'tudor monarch'], cl: 'tudor', ou: 'tudor', amz: 'tudor watch' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Tudor', 'BB58 · Pelagos 39'],
     chips: [{ id: 'td-bb58', label: 'Black Bay 58' }, { id: 'td-bb54', label: 'Black Bay 54' }, { id: 'td-pelagos39', label: 'Pelagos 39' }, { id: 'td-bbpro', label: 'Black Bay Pro GMT' }, { id: 'td-northflag', label: 'North Flag' }, { id: 'td-monarch', label: 'Monarch' }]
   },
   cartier: {
     name: 'Cartier Santos & Tank', sub: 'Cartier · Santos Medium WSSA0029 · Santos-Dumont · Tank Must',
     classify: classifyCartier, query: { wp: 'cartier santos medium', wpExtra: ['cartier santos dumont', 'cartier tank must', 'cartier wssa0029'], cl: 'cartier', ou: 'cartier', amz: 'cartier watch' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['Cartier', 'Santos · Tank'],
     chips: [{ id: 'ct-santos-m', label: 'Santos Medium WSSA0029' }, { id: 'ct-dumont', label: 'Santos-Dumont' }, { id: 'ct-tankmust', label: 'Tank Must' }]
   },
   iwc: {
     name: 'IWC', sub: 'IWC · Portugieser Automatic 40 · Mark XX · Portofino Automatic',
     classify: classifyIWC, query: { wp: 'iwc portugieser automatic 40', wpExtra: ['iwc mark xx', 'iwc portofino automatic', 'iwc iw358304'], cl: 'iwc', ou: 'iwc', amz: 'iwc watch' },
-    sources: ['chrono24', 'watchpatrol', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
+    sources: ['chrono24', 'ebay', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'],
     tab: ['IWC', 'Portugieser · Mark XX'],
     chips: [{ id: 'iw-port', label: 'Portugieser Auto 40' }, { id: 'iw-markxx', label: 'Mark XX' }, { id: 'iw-portofino', label: 'Portofino Auto' }]
   }
@@ -1366,10 +1368,7 @@ function fetchText(url, timeoutMs) {
     throw err;
   });
 }
-var PROXIES = [
-  { name: 'allorigins', build: function (u) { return 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u); } },
-  { name: 'codetabs', build: function (u) { return 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(u); } }
-];
+/* Public CORS proxy fallbacks removed. */
 function customProxyUrl(u) {
   var p = (settings.customProxy || '').trim();
   if (!p) return null;
@@ -1394,13 +1393,12 @@ function detectBlock(res) {
   if (!t.trim()) return 'Empty response';
   return null;
 }
-// Tries direct, then optional custom proxy, then public proxies. Resolves {text, via} or rejects with reasons.
+// Tries direct, then an optional user-configured custom proxy. Resolves {text, via} or rejects with reasons.
 function fetchWithFallback(url) {
   var timeout = settings.timeoutSec * 1000;
   var attempts = [{ name: 'direct', url: url }];
   var cu = customProxyUrl(url);
   if (cu) attempts.push({ name: 'custom proxy', url: cu });
-  if (settings.useProxies) PROXIES.forEach(function (p) { attempts.push({ name: p.name, url: p.build(url) }); });
   var reasons = [];
   function next(i) {
     if (i >= attempts.length) {
@@ -1415,7 +1413,7 @@ function fetchWithFallback(url) {
       var blocked = detectBlock(res);
       if (blocked) { reasons.push((a.name === 'direct' ? '' : a.name + ': ') + blocked); return next(i + 1); }
       if (a.name !== 'direct') {
-        // allorigins wraps errors; basic sanity
+        // proxy error payloads; basic sanity
         if (/^\s*\{\s*"message"\s*:\s*".*error/i.test(res.text)) { reasons.push(a.name + ': proxy error'); return next(i + 1); }
       }
       return { text: res.text, via: a.name, status: res.status };
@@ -1727,30 +1725,7 @@ var Parsers = {
   }
 };
 
-/* WatchPatrol JSON feed (CORS-enabled). Can serve WatchPatrol itself or, as an aggregator, eBay / forum slices. */
-function wpApiUrl(watch, page, q) {
-  return 'https://www.watchpatrol.net/api/v2/watches/?query=' + encodeURIComponent(q || WATCHES[watch].query.wp) +
-    '&sort_by=post_date&sort_direction=desc&listing_type=watches&exclude_no_images=0&page=' + page;
-}
-function fetchWatchpatrolJson(watch, wantSource) {
-  var pages = [1, 2, 3];
-  var queries = [null].concat(WATCHES[watch].query.wpExtra || []);
-  var jobs = [];
-  queries.forEach(function (q) { pages.forEach(function (p) { if (q && p > 2) return; jobs.push({ p: p, q: q }); }); });
-  var all = [], via = 'direct', errors = [];
-  return Promise.all(jobs.map(function (job) {
-    var p = job.p;
-    return fetchWithFallback(wpApiUrl(watch, p, job.q)).then(function (r) {
-      via = r.via;
-      return Parsers.watchpatrolJson(r.text, watch, wantSource).listings;
-    }).catch(function (e) { errors.push(e.message); return null; });
-  })).then(function (res) {
-    var ok = res.filter(function (x) { return x !== null; });
-    if (!ok.length) throw new Error(errors[0] || 'WatchPatrol feed unavailable');
-    ok.forEach(function (list) { all = all.concat(list); });
-    return { listings: dedupe(all), via: via };
-  });
-}
+/* WatchPatrol automated API polling removed at WatchPatrol's request (Dec 2026). */
 function dedupe(list) {
   var seen = {}, out = [];
   list.forEach(function (l) { if (!seen[l.key]) { seen[l.key] = 1; out.push(l); } });
@@ -1759,6 +1734,7 @@ function dedupe(list) {
 // Same listing can arrive via the WatchPatrol aggregator and via a dedicated source slice
 // (eBay / RolexForums / OmegaForums). Keep the dedicated source's copy.
 function dedupeAcrossSources(list) {
+  list = list.filter(function (l) { return l.source !== 'watchpatrol' || l.demo; });
   var byUrl = {};
   var order = [];
   list.forEach(function (l) {
@@ -1779,7 +1755,6 @@ function parseOrThrow(result, label) {
 }
 
 var SOURCE_LOADERS = {
-  watchpatrol: function (watch) { return fetchWatchpatrolJson(watch, null); },
   chrono24: function (watch) {
     return fetchWithFallback(searchUrl('chrono24', watch)).then(function (r) {
       return { listings: parseOrThrow(Parsers.chrono24(r.text, watch), 'Chrono24').listings, via: r.via };
@@ -1797,23 +1772,11 @@ var SOURCE_LOADERS = {
       if (!res.listings.length) { var e0 = new Error('eBay: no parseable results (blocked or layout changed)'); throw e0; }
       return res;
     });
-    return direct.catch(function (e) {
-      return fetchWatchpatrolJson(watch, 'ebay').then(function (r) {
-        if (!r.listings.length) throw e;
-        r.via = 'WatchPatrol feed';
-        return r;
-      }).catch(function () { throw e; });
-    });
+    return direct;
   },
   rolexforums: function (watch) {
     return fetchWithFallback(searchUrl('rolexforums', watch)).then(function (r) {
       return { listings: parseOrThrow(Parsers.xenforo('rolexforums', 'https://www.rolexforums.com/')(r.text, watch), 'RolexForums').listings, via: r.via };
-    }).catch(function (e) {
-      return fetchWatchpatrolJson(watch, 'rolexforums').then(function (r) {
-        if (!r.listings.length) throw e;
-        r.via = 'WatchPatrol feed';
-        return r;
-      }).catch(function () { throw e; });
     });
   },
   omegaforums: function (watch) {
@@ -1830,34 +1793,17 @@ var SOURCE_LOADERS = {
         ok.forEach(function (x) { all = all.concat(x.list); });
         return { listings: dedupe(all), via: ok[0].via };
       }
-      var e = new Error(errs[0] || 'OmegaForums unavailable');
-      return fetchWatchpatrolJson(watch, 'omegaforums').then(function (r) {
-        if (!r.listings.length) throw e;
-        r.via = 'WatchPatrol feed';
-        return r;
-      }).catch(function () { throw e; });
+      throw new Error(errs[0] || 'OmegaForums unavailable');
     });
   },
   watchprosite: function (watch) {
     return fetchWithFallback(searchUrl('watchprosite', watch)).then(function (r) {
       return { listings: parseOrThrow(Parsers.xenforo('watchprosite', 'https://www.watchprosite.com/')(r.text, watch), 'WatchProSite').listings, via: r.via };
-    }).catch(function (e) {
-      return fetchWatchpatrolJson(watch, 'watchprosite').then(function (r) {
-        if (!r.listings.length) throw e;
-        r.via = 'WatchPatrol feed';
-        return r;
-      }).catch(function () { throw e; });
     });
   },
   watchuseek: function (watch) {
     return fetchWithFallback(searchUrl('watchuseek', watch)).then(function (r) {
       return { listings: parseOrThrow(Parsers.xenforo('watchuseek', 'https://www.watchuseek.com/')(r.text, watch), 'WatchUSeek').listings, via: r.via };
-    }).catch(function (e) {
-      return fetchWatchpatrolJson(watch, 'watchuseek').then(function (r) {
-        if (!r.listings.length) throw e;
-        r.via = 'WatchPatrol feed';
-        return r;
-      }).catch(function () { throw e; });
     });
   },
   craigslist: function (watch) {
@@ -2782,11 +2728,10 @@ function fillSettings() {
   $('autoToggle').checked = !!settings.auto.enabled;
   Array.prototype.forEach.call($('intervalSeg').children, function (b) { b.setAttribute('aria-pressed', Number(b.dataset.min) === Number(settings.auto.minutes) ? 'true' : 'false'); });
   $('refreshBoth').checked = !!settings.refreshBoth;
-  $('useProxies').checked = !!settings.useProxies;
   $('customProxy').value = settings.customProxy || '';
   $('timeoutSec').value = settings.timeoutSec;
   $('demoToggle').checked = !!settings.demo;
-  var srcs = ['chrono24', 'watchpatrol', 'ebay', 'rolexforums', 'omegaforums', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'];
+  var srcs = ['chrono24', 'ebay', 'rolexforums', 'omegaforums', 'watchuseek', 'watchprosite', 'craigslist', 'offerup', 'amazon'];
   $('sourceToggles').innerHTML = srcs.map(function (s) {
     return '<label class="chk"><input type="checkbox" data-src="' + s + '"' + (settings.disabledSources[s] ? '' : ' checked') + '> ' + esc(SOURCE_NAMES[s]) + (s === 'rolexforums' ? ' <span class="meta">(Rolex tabs)</span>' : s === 'omegaforums' ? ' <span class="meta">(Omega tabs)</span>' : s === 'watchuseek' ? ' <span class="meta">(Longines, Grand Seiko, Tudor, Cartier & IWC tabs)</span>' : '') + '</label>';
   }).join('');
@@ -2860,7 +2805,6 @@ function bind() {
   });
   $('refreshBoth').addEventListener('change', function () { settings.refreshBoth = this.checked; saveSettings(); });
   $('fjDefault').addEventListener('change', function () { settings.flutedJubileeOnly = this.checked; saveSettings(); render(); });
-  $('useProxies').addEventListener('change', function () { settings.useProxies = this.checked; saveSettings(); });
   $('customProxy').addEventListener('change', function () { settings.customProxy = this.value.trim(); saveSettings(); });
   $('timeoutSec').addEventListener('change', function () { settings.timeoutSec = Math.min(30, Math.max(4, num(this.value, 12))); saveSettings(); });
   $('sourceToggles').addEventListener('change', function (e) {
