@@ -290,6 +290,30 @@ body.trips-mode #tripsPanel{display:block}
 .ds-req{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.6px;border-radius:6px;padding:1px 6px;margin-left:6px;background:#c3ccd6;color:#0b0f0e;vertical-align:1px}
 .ds-note{margin:10px 0 0;padding:8px 10px;border-left:3px solid #c3ccd6;background:var(--bg2);border-radius:0 8px 8px 0;font-size:12.5px;color:var(--muted)}
 .ds-note b{color:var(--text)}
+/* ======================= March & April 2027 options ======================= */
+.vt-opt{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:2px 9px;margin-right:6px;vertical-align:1px}
+.vt-opt.o1{background:#c3ccd6;color:#0b0f0e}
+.vt-opt.o2{background:#1d2228;color:#e3eaf0;border:1px solid #c3ccd6}
+.vt-month{margin:0 0 6px;font-size:15px;font-weight:800;letter-spacing:.2px}
+.apr-block{margin-top:10px;border:1px solid #3a424c;border-radius:12px;padding:10px 12px;background:rgba(24,28,33,.6)}
+.apr-block h4.apr-h{margin:8px 0 6px;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#c3ccd6;font-weight:800}
+.apr-block h4.apr-h:first-of-type{margin-top:4px}
+.apr-tbl{width:100%;border-collapse:collapse;font-size:12.5px;margin:0 0 4px}
+.apr-tbl th,.apr-tbl td{text-align:left;padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.apr-tbl th{color:var(--muted);font-size:11px;letter-spacing:.6px;text-transform:uppercase;font-weight:700}
+.apr-tbl td.num{white-space:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.apr-tbl tr.best td{color:#e3eaf0}
+.apr-tbl .sub{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+.apr-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.apr-list{margin:0 0 4px;padding:0 0 0 16px;font-size:13px}
+.apr-list li{margin:3px 0;overflow-wrap:anywhere}
+.apr-list .vt-sub{color:var(--muted);font-size:12px}
+.verdict{margin-top:10px;border:1px solid #c3ccd6;border-radius:12px;padding:10px 12px;background:#181c21}
+.verdict h4{margin:0 0 6px;font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:#e3eaf0;font-weight:800}
+.verdict p{margin:4px 0;font-size:13px}
+.verdict .vt-sub{color:var(--muted);font-size:12px}
+.vt-actions .lbl.apr{margin-top:6px}
+.btn.vt-apr{border-color:#c3ccd6}
 </style>
 </head>
 <body>
@@ -374,8 +398,9 @@ body.trips-mode #tripsPanel{display:block}
   <p class="trip-lead">Log upcoming and past trips. Saved on this device alongside your watch tracking.</p>
   <article class="vegas-tpl" id="vegasTemplate" aria-labelledby="vegasTplTitle">
     <div class="vt-kicker">Pinned template <span class="vt-lock">🔒 Locked-in</span></div>
-    <h3 id="vegasTplTitle">Locked-In 3-Night Las Vegas Template — March 2027</h3>
-    <p class="vt-scope">3 nights max · Downtown stay · Anchored to Penn &amp; Teller at Rio</p>
+    <h3 id="vegasTplTitle">Locked-In 3-Night Las Vegas Template — March &amp; April 2027</h3>
+    <p class="vt-scope">3 nights max · Downtown stay · Anchored to Penn &amp; Teller at Rio · March 2027 primary, April 2027 second option</p>
+    <p class="vt-month"><span class="vt-opt o1">Option 1 · Locked-in primary</span>March 2027</p>
     <div class="vt-grid">
       <section class="vt-sec"><h4>Stay</h4>
         <ul><li><b>Four Queens</b> — Downtown / Fremont Street</li><li><b>~$270–$320</b> total for 3 nights</li><li><b>No resort fee</b></li></ul>
@@ -390,8 +415,76 @@ body.trips-mode #tripsPanel{display:block}
         <ul><li><b>Metallica at Sphere:</b> March 4, 6, 11, 13, 2027</li><li><b>Eagles at Sphere:</b> March 26–27, 2027</li></ul>
       </section>
     </div>
+    <div class="apr-block" id="aprilOption">
+      <p class="vt-month"><span class="vt-opt o2">Option 2 · Second option</span>April 2027 · 3 nights</p>
+      <p class="vt-scope" style="margin:0 0 6px">Live flight &amp; Downtown hotel prices checked Dec 24, 2026 (2 adults, round trip, economy; 1 room, 3 nights). All-in hotel totals include resort fees.</p>
+
+      <h4 class="apr-h">April flights · 2 adults round trip</h4>
+      <div class="apr-scroll"><table class="apr-tbl" id="aprFlights">
+        <thead><tr><th>From</th><th>Fare</th><th>Total for 2</th></tr></thead>
+        <tbody>
+          <tr class="best"><td><b>CLT</b></td><td>Frontier, 1-stop<span class="sub">Apr 8–11 &amp; Apr 15–18</span></td><td class="num">$787.96</td></tr>
+          <tr><td>CLT</td><td>American nonstop<span class="sub">both weekends</span></td><td class="num">$1,254</td></tr>
+          <tr><td>CLT</td><td>Southwest, 1-stop<span class="sub">Apr 15–18</span></td><td class="num">$1,308.80</td></tr>
+          <tr class="best"><td><b>JAX</b></td><td>American + Frontier, 1-stop<span class="sub">Apr 15–18</span></td><td class="num">$825</td></tr>
+          <tr><td>JAX</td><td>Southwest (nonstop out / 1-stop back)<span class="sub">Apr 8–11 · Apr 15–18</span></td><td class="num">$881 · $898.80</td></tr>
+          <tr><td>JAX</td><td>United, 1-stop<span class="sub">Apr 8–11</span></td><td class="num">$979</td></tr>
+          <tr class="best"><td><b>CHS</b></td><td>Southwest/United/American + Breeze, 1-stop<span class="sub">Apr 8–11 · Apr 15–18</span></td><td class="num">$873 · $875</td></tr>
+          <tr><td>CHS</td><td>Breeze nonstop<span class="sub">Apr 8–11 · Apr 15–18</span></td><td class="num">$1,376.28 · $1,432.30</td></tr>
+          <tr class="best"><td><b>SAV</b></td><td>Sun Country, 1-stop<span class="sub">Apr 15–18</span></td><td class="num">$890</td></tr>
+          <tr><td>SAV</td><td>Southwest + Sun Country, 1-stop<span class="sub">Apr 8–11</span></td><td class="num">$921</td></tr>
+          <tr><td>SAV</td><td>Southwest / United, 1-stop<span class="sub">Apr 8–11</span></td><td class="num">$965</td></tr>
+        </tbody></table></div>
+      <ul class="apr-list">
+        <li><b>Breeze Airways calendar (one-way, per person, lowest seen):</b> JAX → LAS from $129 (Apr 21); CHS → LAS from $134 (Apr 13). <span class="vt-sub">March on the same calendar: JAX from $119, CHS from $209 one-way. These are one-way lead-in fares, not round-trip totals for 2.</span></li>
+        <li><b>Delta from JAX, April 2027:</b> no April 2027 Delta fare could be verified online. <span class="vt-sub">The $150 Delta flight credit still applies to one Delta ticket if a fare is found.</span></li>
+      </ul>
+
+      <h4 class="apr-h">April Downtown hotels · 3 nights, all-in</h4>
+      <div class="apr-scroll"><table class="apr-tbl" id="aprHotels">
+        <thead><tr><th>Hotel</th><th>Thu Apr 8 – Sun Apr 11<br>(weekend)</th><th>Sun Apr 11 – Wed Apr 14<br>(midweek)</th></tr></thead>
+        <tbody>
+          <tr><td><b>Four Queens</b><span class="sub">no resort fee</span></td><td class="num">$447.17</td><td class="num">$199.05</td></tr>
+          <tr><td><b>the D Las Vegas</b><span class="sub">incl. $104.85 resort fee</span></td><td class="num">$374.25</td><td class="num">$203.74</td></tr>
+          <tr><td><b>Plaza Hotel &amp; Casino</b><span class="sub">incl. $132.21 resort fee</span></td><td class="num">$489.92</td><td class="num">$278.56</td></tr>
+          <tr><td><b>Golden Nugget</b><span class="sub">incl. $156.72 resort fee</span></td><td class="num">$519.41</td><td class="num">$368.51</td></tr>
+          <tr><td><b>Circa (21+)</b><span class="sub">incl. $132.00 resort fee</span></td><td class="num">$1,129.71</td><td class="num">$520.45</td></tr>
+          <tr><td><b>El Cortez</b><span class="sub">$30/night resort fee + tax</span></td><td class="num">rate not found</td><td class="num">rate not found</td></tr>
+          <tr><td><b>Oasis at Gold Spike (21+)</b><span class="sub">amenity fee ~$25–$28.25/night + tax</span></td><td class="num">rate not found</td><td class="num">rate not found</td></tr>
+        </tbody></table></div>
+      <ul class="apr-list"><li><b>HelloAxel:</b> April 2027 rates load dynamically and couldn't be read in this check, so no HelloAxel April price is listed.</li></ul>
+
+      <h4 class="apr-h">Shows &amp; events · March &amp; April 2027</h4>
+      <ul class="apr-list" id="aprShows">
+        <li><b>Penn &amp; Teller at Rio:</b> April 2027 shows Thu–Sun on Apr 1–4, 8–11, 15–18, 22–25, plus Apr 29–30 (8 PM). <span class="vt-sub">Sunday Apr 11 anchors the midweek Sun–Wed stay. No April ticket price was verified; the ~$73 get-in is the March figure.</span></li>
+        <li><b>Metallica at Sphere:</b> March 4, 6, 11, 13, 2027 are the final dates; no April 2027 dates.</li>
+        <li><b>Eagles at Sphere:</b> template lists March 26–27, 2027. <span class="vt-sub">Two Sphere calendars checked (Nov 2026) instead show the residency closing Jan 22–23, 2027 — confirm before planning around it.</span> No April 2027 dates found.</li>
+        <li><b>Sting (Sting 3.0), Colosseum at Caesars Palace:</b> March 4, 6, 7, 10, 12, 2027; next run October 2027. No April dates.</li>
+        <li><b>Mötley Crüe (Carnival of Sins), Colosseum:</b> March 12, 19, 20, 24, 26, 27, 31 and <b>April 2, 3, 2027</b>.</li>
+        <li><b>Foreigner, Venetian Theatre:</b> March 10, 12, 13, 17, 19, 20, 2027. No April dates announced.</li>
+        <li><b>ZAYN, Dolby Live at Park MGM:</b> March 10, 12, 13, 2027. No April dates.</li>
+        <li><b>Boyz II Men, The Chelsea at Cosmopolitan:</b> March 12, 13, 19, 20, 2027. No April dates found.</li>
+        <li><b>Also at Sphere in April:</b> John Mayer Apr 8, 10, 11, 15, 17, 18, 28, 30 (from $129); Oprah's AHA Apr 2–4 (from $145).</li>
+      </ul>
+
+      <h4 class="apr-h">Bundles, promos &amp; forums</h4>
+      <ul class="apr-list" id="aprPromos">
+        <li><b>JetBlue Vacations:</b> no March/April 2027 Las Vegas flight + hotel bundle price from JAX/CHS/SAV/CLT was found.</li>
+        <li><b>Priceline:</b> no current Las Vegas flight + hotel bundle promo for March/April 2027 found; Priceline promos seen on Slickdeals had ended by December 2026.</li>
+        <li><b>Slickdeals Travel forum (re-scan Dec 24, 2026):</b> no April 2027 Las Vegas deals from CHS, SAV, JAX or CLT. Vegas fares covering April 2027 were from other cities (Dallas, Salt Lake City, Albuquerque, New Orleans).</li>
+        <li><b>Destination Coupons:</b> Las Vegas shows page advertises coupon codes "up to 50% off"; the template's Penn &amp; Teller note cites up to 48% off. No April-specific code verified.</li>
+      </ul>
+    </div>
+
+    <div class="verdict" id="monthVerdict">
+      <h4>Which Month Is Cheaper Overall?</h4>
+      <p><b>March 2027 is cheaper overall.</b> The locked-in March plan — Four Queens ~$270–$320 + Breeze JAX nonstop ~$396 for 2 — comes to <b>~$666–$716</b> before shows.</p>
+      <p><b>April weekend (Thu Apr 8 – Sun Apr 11):</b> cheapest Downtown all-in is the D at $374.25 (Four Queens $447.17). With the cheapest JAX fare found for those dates ($881, Southwest), that's <b>~$1,255</b> (the D) or ~$1,328 (Four Queens). From CLT with Frontier ($787.96): ~$1,162 (the D).</p>
+      <p><b>April midweek (Sun Apr 11 – Wed Apr 14):</b> Four Queens is <b>$199.05 all-in</b>, cheaper than March's hotel. <span class="vt-sub">No flight fares were checked for Apr 11–14. Using the cheapest April JAX fare found ($825, Apr 15–18) as a stand-in gives ~$1,024 — still above March.</span></p>
+      <p class="vt-sub">April flights for 2 (~$788–$1,432) run about double March's Breeze JAX fare (~$396), which outweighs April's cheaper midweek rooms. Show tickets aren't included in these totals.</p>
+    </div>
       <section class="gc-day" id="gcDayTrip" aria-labelledby="gcDayTitle">
-        <span class="gc-flag">Optional Day Trip · 3-night March 2027 Vegas template</span>
+        <span class="gc-flag">Optional Day Trip · 3-night March &amp; April 2027 Vegas template</span>
         <h4 id="gcDayTitle">🚁 Grand Canyon Helicopter Day-Trip</h4>
         <div class="gc-meta"><span>Budget: <b>~$1,000–$1,300 for two</b></span><span>Season: <b>March is ideal for clear air and mild temps</b></span></div>
         <ol class="gc-tours">
@@ -407,6 +500,10 @@ body.trips-mode #tripsPanel{display:block}
       <button type="button" class="btn vt-primary" data-vegas="log" data-start="2027-03-04" data-end="2027-03-07">＋ Log Thu Mar 4 – Sun Mar 7</button>
       <button type="button" class="btn" data-vegas="log" data-start="2027-03-05" data-end="2027-03-08">＋ Log Fri Mar 5 – Mon Mar 8</button>
       <button type="button" class="btn" data-vegas="fill" data-start="2027-03-04" data-end="2027-03-07">Use Template in Form</button>
+      <span class="lbl apr">April 2027 · Option 2 (3 nights)</span>
+      <button type="button" class="btn vt-apr" data-vegas="log" data-month="apr" data-start="2027-04-11" data-end="2027-04-14">＋ Log Sun Apr 11 – Wed Apr 14</button>
+      <button type="button" class="btn vt-apr" data-vegas="log" data-month="apr" data-start="2027-04-08" data-end="2027-04-11">＋ Log Thu Apr 8 – Sun Apr 11</button>
+      <button type="button" class="btn" data-vegas="fill" data-month="apr" data-start="2027-04-11" data-end="2027-04-14">Use April Option in Form</button>
     </div>
   </article>
   <section class="deal-sources" id="dealSources" aria-labelledby="dealSourcesTitle">
@@ -421,9 +518,12 @@ body.trips-mode #tripsPanel{display:block}
       <li><span class="ds-name">Ticketmaster / Rio Packages</span><div class="ds-links"><a href="https://www.ticketmaster.com/search?q=penn%20%26%20teller" target="_blank" rel="noopener noreferrer">Ticketmaster search ↗</a></div></li>
       <li><span class="ds-name">Destination Coupons</span></li>
       <li><span class="ds-name">CertifiKID</span><div class="ds-links"><a href="https://www.certifikid.com/" target="_blank" rel="noopener noreferrer">certifikid.com ↗</a></div></li>
+      <li><span class="ds-name">JetBlue Vacations</span><div class="ds-links"><a href="https://www.jetbluevacations.com/" target="_blank" rel="noopener noreferrer">jetbluevacations.com ↗</a></div></li>
+      <li><span class="ds-name">Priceline (flight + hotel bundles)</span><div class="ds-links"><a href="https://www.priceline.com/" target="_blank" rel="noopener noreferrer">priceline.com ↗</a></div></li>
+      <li><span class="ds-name">HelloAxel (hotel rates)</span><div class="ds-links"><a href="https://helloaxel.com/en/hotels/destinations/las-vegas" target="_blank" rel="noopener noreferrer">helloaxel.com ↗</a></div></li>
       <li><span class="ds-name">Google Flights</span><div class="ds-links"><a href="https://www.google.com/travel/flights?q=flights%20from%20JAX%20to%20LAS" target="_blank" rel="noopener noreferrer">JAX → LAS ↗</a></div></li>
     </ul>
-    <p class="ds-note"><b>Slickdeals scan · Dec 24, 2026:</b> Checked the Slickdeals Travel deals page, the Travel Deals &amp; Discussion forum, and searches for Las Vegas, Breeze, Jacksonville, Charleston, Savannah and Charlotte. <b>No current or upcoming March 2027 Las Vegas deals from CHS, SAV, JAX or CLT were posted.</b> Vegas airfare deals found were from other cities or older travel windows, and the Rio / Breeze promos found had already ended (book-by dates in Nov–Dec 2026). Nothing found beats the locked-in template: Four Queens ~$270–$320 (no resort fee), Breeze JAX ~$396 for 2, Delta JAX with the $150 credit, Penn &amp; Teller at Rio ~$73.</p>
+    <p class="ds-note"><b>Slickdeals scan · Dec 24, 2026:</b> Checked the Slickdeals Travel deals page, the Travel Deals &amp; Discussion forum, and searches for Las Vegas, Breeze, Jacksonville, Charleston, Savannah and Charlotte. <b>No current or upcoming March or April 2027 Las Vegas deals from CHS, SAV, JAX or CLT were posted (re-scanned Dec 24, 2026 for April).</b> Vegas airfare deals found were from other cities or older travel windows, and the Rio / Breeze promos found had already ended (book-by dates in Nov–Dec 2026). Nothing found beats the locked-in template: Four Queens ~$270–$320 (no resort fee), Breeze JAX ~$396 for 2, Delta JAX with the $150 credit, Penn &amp; Teller at Rio ~$73.</p>
   </section>
   <form class="trip-form" id="tripForm" novalidate autocomplete="off">
     <h3>Add a trip</h3>
@@ -3087,13 +3187,22 @@ function bindTrips() {
 /* ======================= Pinned Vegas template actions ======================= */
 var VEGAS_DEST = 'Las Vegas (Four Queens — Downtown)';
 var VEGAS_NOTES = [
-  'Locked-in 3-night Las Vegas template — March 2027 (3 nights max).',
+  'Locked-in 3-night Las Vegas template — March 2027, Option 1 primary (3 nights max). April 2027 is Option 2; March is cheaper overall (~$666–$716 hotel + flights vs April ~$1,024–$1,328).',
   'Stay: Four Queens (Downtown / Fremont Street) — ~$270–$320 total for 3 nights, no resort fee.',
   'Flights from JAX — Primary: Breeze Airways nonstop round trip (~$396 for 2 people). Alternate: Delta from JAX, apply $150 Delta flight credit on one ticket.',
   'Anchor show: Penn & Teller at Rio — Thu Mar 4 or Sun Mar 7, 2027 (cheapest weekday/off-peak shows), get-in ~$73. Deals: Destination Coupons promo codes up to 48% off; CertifiKID member deal valid through May 9, 2027; official Rio ticket + hotel packages on Ticketmaster.',
   'Sphere options: Metallica Mar 4, 6, 11, 13, 2027; Eagles Mar 26–27, 2027.',
   'Optional day trip: Grand Canyon Helicopter Day-Trip — budget ~$1,000–$1,300 for two; March is ideal for clear air and mild temps. Tours: Papillon Grand Celebration ~$489/person (4.5 hrs, Hoover Dam + Lake Mead flyover, 30-min canyon floor landing with picnic); Maverick Wind Dancer ~$599/person (Eco-Star helicopter, forward-facing seats, Strip return flight); Skywalk Odyssey ~$639/person (adds glass bridge); Full Combo with Colorado River Boat Ride ~$829/person.'
 ].join('\n');
+var VEGAS_APRIL_NOTES = [
+  'Las Vegas 3-night template — April 2027, Option 2 (second option; March 2027 is cheaper overall).',
+  'Midweek Sun Apr 11 – Wed Apr 14: Four Queens $199.05 all-in (no resort fee); the D $203.74; Plaza $278.56; Golden Nugget $368.51; Circa $520.45 (all-in incl. resort fees).',
+  'Weekend Thu Apr 8 – Sun Apr 11: the D $374.25; Four Queens $447.17; Plaza $489.92; Golden Nugget $519.41; Circa $1,129.71 (all-in).',
+  'April flights for 2 round trip: JAX American + Frontier 1-stop $825 (Apr 15–18), Southwest $881 (Apr 8–11) / $898.80 (Apr 15–18), United $979 (Apr 8–11); CLT Frontier 1-stop $787.96; CHS 1-stop $873–$875; SAV from $890.',
+  'Shows: Penn & Teller at Rio plays Thu–Sun in April (incl. Sun Apr 11). Mötley Crüe at Caesars Palace Apr 2–3. John Mayer at Sphere Apr 8, 10, 11, 15, 17, 18, 28, 30.',
+  'Optional day trip: Grand Canyon Helicopter Day-Trip — budget ~$1,000–$1,300 for two.'
+].join('\n');
+function vegasNotesFor(b) { return b && b.dataset.month === 'apr' ? VEGAS_APRIL_NOTES : VEGAS_NOTES; }
 function vegasLogged(trips, start, end) {
   return trips.some(function (t) { return t.destination === VEGAS_DEST && t.startDate === start && t.endDate === end; });
 }
@@ -3114,14 +3223,14 @@ function bindVegasTemplate() {
     var start = b.dataset.start, end = b.dataset.end;
     if (b.dataset.vegas === 'fill') {
       $('tripDest').value = VEGAS_DEST; $('tripStart').value = start; $('tripEnd').value = end;
-      $('tripStatus').value = 'planned'; $('tripNotes').value = VEGAS_NOTES; tripErr('');
+      $('tripStatus').value = 'planned'; $('tripNotes').value = vegasNotesFor(b); tripErr('');
       if ($('tripForm').scrollIntoView) $('tripForm').scrollIntoView({ behavior: 'smooth', block: 'start' });
       toast('Template loaded into the form — review and tap Add Trip');
       return;
     }
     var trips = loadTrips();
     if (vegasLogged(trips, start, end)) { toast('This Vegas template trip is already logged'); return; }
-    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: VEGAS_DEST, startDate: start, endDate: end, status: 'planned', notes: VEGAS_NOTES, createdAt: Date.now() });
+    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: VEGAS_DEST, startDate: start, endDate: end, status: 'planned', notes: vegasNotesFor(b), createdAt: Date.now() });
     saveTrips(trips);
     renderTrips();
     toast('Logged: ' + VEGAS_DEST);
