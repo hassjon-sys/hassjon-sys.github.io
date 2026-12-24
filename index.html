@@ -199,7 +199,7 @@ footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4p
     <svg viewBox="0 0 192 192" aria-hidden="true"><rect width="192" height="192" rx="40" fill="#0b0f0e"/><circle cx="96" cy="96" r="72" fill="#0f2a20" stroke="#00b377" stroke-width="10"/><path d="M108 30 L58 104 h30 l-8 58 l52 -78 h-32 z" fill="#ff6b2b" stroke="#ffb088" stroke-width="3" stroke-linejoin="round"/></svg>
     <div>
       <h1>Watch Tracker</h1>
-      <div class="sub" id="brandSub">Rolex Milgauss 116400 · Z-Blue &amp; White</div>
+      <div class="sub" id="brandSub">Rolex Milgauss 116400 · Z-Blue & White</div>
     </div>
     <div class="spacer"></div>
     <button class="iconbtn primary" id="refreshBtn" aria-label="Refresh listings"><span id="refreshIcon">⟳</span> <span id="refreshLabel">Refresh</span></button>
@@ -225,7 +225,7 @@ footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4p
   <div class="sources" id="sources" aria-label="Source status"></div>
 
   <div class="chips" role="group" aria-label="Filters">
-    <button class="chip" data-filter="newdrops" aria-pressed="false">✦ New &amp; Drops Only</button>
+    <button class="chip" data-filter="newdrops" aria-pressed="false">✦ New & Drops Only</button>
     <button class="chip wo" data-filter="watchonly" aria-pressed="false">⌚ Watch-only only</button>
     <button class="chip wo" data-filter="wopriority" aria-pressed="false">↑ Watch-only priority</button>
     <button class="chip" data-filter="over" aria-pressed="false" id="overChip">Show over ceiling</button>
@@ -252,10 +252,10 @@ footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4p
     <button class="chip" data-filter="min40" aria-pressed="false" id="min40Chip">≥40mm only</button>
   </div>
   <div class="bpbar" role="group" aria-label="Box and papers (used listings)" id="bpBar">
-    <span class="lbl">Used: box &amp; papers</span>
+    <span class="lbl">Used: box & papers</span>
     <button class="chip" data-bp="all" aria-pressed="true">All</button>
     <button class="chip" data-bp="watchonly" aria-pressed="false">Watch Only</button>
-    <button class="chip" data-bp="fullset" aria-pressed="false">Full Set (B&amp;P)</button>
+    <button class="chip" data-bp="fullset" aria-pressed="false">Full Set (B&P)</button>
     <button class="chip" data-bp="boxorpapers" aria-pressed="false">Box or Papers</button>
   </div>
 
@@ -322,7 +322,7 @@ footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4p
     </fieldset>
     <fieldset>
       <legend>Cartier ceiling (USD)</legend>
-      <label class="f">Cartier Santos &amp; Tank <input type="number" id="ceilCartier" min="0" step="100" inputmode="numeric"></label>
+      <label class="f">Cartier Santos & Tank <input type="number" id="ceilCartier" min="0" step="100" inputmode="numeric"></label>
       <p class="help">Default $7,500. Red flag (likely fake) below $3,200 (Santos) / $1,800 (Tank Must).</p>
     </fieldset>
     <fieldset>
@@ -442,7 +442,7 @@ function saveSettings() { lsSet('settings', settings); }
 /* ======================= Utilities ======================= */
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
-    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    return { '&': '&', '<': '<', '>': '>', '"': '"', "'": '&#39;' }[c];
   });
 }
 function $(id) { return document.getElementById(id); }
@@ -2368,7 +2368,7 @@ function cardHtml(watch, l) {
   }
   var url = l.url && /^https?:/i.test(l.url) ? l.url : searchUrl(l.source, watch);
   return '<article class="' + cls.join(' ') + '" data-key="' + esc(l.key) + '" data-variant="' + esc(l.variant) + '" data-cond="' + esc(l.condClass) + '" data-set="' + esc(l.set) + '" data-deal="' + esc(l.deal || '') + '" data-dev="' + (l.deviation == null ? '' : l.deviation) + '" data-median="' + (l.median == null ? '' : Math.round(l.median)) + '" data-size="' + (l.sizeMm == null ? '' : l.sizeMm) + '" data-price="' + (l.priceUSD == null ? '' : Math.round(l.priceUSD)) + '">' +
-    (l.redFlag ? '<div class="redbanner">⛔ RED FLAG · LIKELY FAKE — far below market (' + fmtUSD(l.priceUSD) + ' &lt; ' + fmtUSD(redFlagThreshold(watch, l.variant)) + ')</div>' : '') +
+    (l.redFlag ? '<div class="redbanner">⛔ RED FLAG · LIKELY FAKE — far below market (' + fmtUSD(l.priceUSD) + ' < ' + fmtUSD(redFlagThreshold(watch, l.variant)) + ')</div>' : '') +
     '<div class="row1"><div>' + priceHtml + '</div></div>' +
     '<div class="badges">' + badges.join('') + '</div>' +
     '<p class="title"><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.title) + '</a></p>' +
@@ -2545,9 +2545,9 @@ function bind() {
     else if (b.dataset.filter === 'flutedjubilee') { settings.flutedJubileeOnly = !settings.flutedJubileeOnly; saveSettings(); }
     else if (b.dataset.filter === 'lggroup') { settings.longinesGrouped = !settings.longinesGrouped; saveSettings(); }
     else if (b.dataset.filter === 'dealsonly') { settings.dealsOnly = !settings.dealsOnly; saveSettings(); }
-    else if (b.dataset.filter === 'min40') { settings.min40 = !settings.min40; saveSettings(); }
     render();
   });
+  $('min40Chip').addEventListener('click', function () { settings.min40 = !settings.min40; saveSettings(); render(); });
   $('thrSeg').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-thr]');
     if (!b) return;
