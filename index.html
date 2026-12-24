@@ -262,6 +262,34 @@ body.trips-mode #tripsPanel{display:block}
 .vt-actions .btn{font-size:13.5px}
 .vt-actions .btn.vt-primary{background:#c3ccd6;border-color:#c3ccd6;color:#0b0f0e;font-weight:800}
 .vt-actions .btn[disabled]{opacity:.55;cursor:default}
+/* ======================= Grand Canyon helicopter optional day trip ======================= */
+.gc-day{margin-top:8px;background:var(--card);border:1px dashed #4a5460;border-radius:12px;padding:10px 12px}
+.gc-day .gc-flag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:2px 9px;background:#1d2228;color:#c3ccd6;border:1px solid #3a424c}
+.gc-day h4{margin:6px 0 4px;font-size:15px;font-weight:800;letter-spacing:.2px}
+.gc-day .gc-meta{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.gc-day .gc-meta span{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:3px 8px;background:var(--bg2)}
+.gc-day .gc-meta b{color:var(--text)}
+.gc-tours{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:6px;counter-reset:gc}
+@media (min-width:720px){.gc-tours{grid-template-columns:1fr 1fr}}
+.gc-tours li{counter-increment:gc;display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg2);font-size:13px;min-width:0}
+.gc-tours li::before{content:counter(gc);flex:none;width:22px;height:22px;border-radius:50%;background:#c3ccd6;color:#0b0f0e;font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.gc-tours .gc-name{font-weight:800}
+.gc-tours .gc-price{font-weight:800;color:#c3ccd6;white-space:nowrap}
+.gc-tours .gc-desc{color:var(--muted);font-size:12.5px;margin-top:2px;overflow-wrap:anywhere}
+/* ======================= Travel deal sources ======================= */
+.deal-sources{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin:0 0 12px}
+.deal-sources .ds-kicker{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#c3ccd6;font-weight:800}
+.deal-sources h3{margin:4px 0 8px;font-size:16px;font-weight:800}
+.ds-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:6px}
+@media (min-width:720px){.ds-list{grid-template-columns:1fr 1fr}}
+.ds-list li{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:8px 10px;font-size:13px;min-width:0}
+.ds-list li.required{border-color:#c3ccd6;background:#181c21}
+.ds-list .ds-name{font-weight:800;overflow-wrap:anywhere}
+.ds-list .ds-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.ds-list .ds-links a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:9px;border:1px solid #3a424c;color:#e3eaf0;text-decoration:none;font-weight:600;font-size:12.5px}
+.ds-req{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.6px;border-radius:6px;padding:1px 6px;margin-left:6px;background:#c3ccd6;color:#0b0f0e;vertical-align:1px}
+.ds-note{margin:10px 0 0;padding:8px 10px;border-left:3px solid #c3ccd6;background:var(--bg2);border-radius:0 8px 8px 0;font-size:12.5px;color:var(--muted)}
+.ds-note b{color:var(--text)}
 </style>
 </head>
 <body>
@@ -362,6 +390,18 @@ body.trips-mode #tripsPanel{display:block}
         <ul><li><b>Metallica at Sphere:</b> March 4, 6, 11, 13, 2027</li><li><b>Eagles at Sphere:</b> March 26–27, 2027</li></ul>
       </section>
     </div>
+      <section class="gc-day" id="gcDayTrip" aria-labelledby="gcDayTitle">
+        <span class="gc-flag">Optional Day Trip · 3-night March 2027 Vegas template</span>
+        <h4 id="gcDayTitle">🚁 Grand Canyon Helicopter Day-Trip</h4>
+        <div class="gc-meta"><span>Budget: <b>~$1,000–$1,300 for two</b></span><span>Season: <b>March is ideal for clear air and mild temps</b></span></div>
+        <ol class="gc-tours">
+          <li><div><span class="gc-name">Papillon Grand Celebration</span> · <span class="gc-price">~$489/person</span><div class="gc-desc">4.5 hrs · Hoover Dam + Lake Mead flyover · 30-min canyon floor landing with picnic</div></div></li>
+          <li><div><span class="gc-name">Maverick Wind Dancer</span> · <span class="gc-price">~$599/person</span><div class="gc-desc">Eco-Star helicopter · forward-facing seats · Strip return flight</div></div></li>
+          <li><div><span class="gc-name">Skywalk Odyssey</span> · <span class="gc-price">~$639/person</span><div class="gc-desc">Adds glass bridge</div></div></li>
+          <li><div><span class="gc-name">Full Combo with Colorado River Boat Ride</span> · <span class="gc-price">~$829/person</span></div></li>
+        </ol>
+      </section>
+    </div>
     <div class="vt-actions" id="vegasTplActions">
       <span class="lbl">Quick-log this template (3 nights)</span>
       <button type="button" class="btn vt-primary" data-vegas="log" data-start="2027-03-04" data-end="2027-03-07">＋ Log Thu Mar 4 – Sun Mar 7</button>
@@ -369,6 +409,22 @@ body.trips-mode #tripsPanel{display:block}
       <button type="button" class="btn" data-vegas="fill" data-start="2027-03-04" data-end="2027-03-07">Use Template in Form</button>
     </div>
   </article>
+  <section class="deal-sources" id="dealSources" aria-labelledby="dealSourcesTitle">
+    <div class="ds-kicker">Deal watch</div>
+    <h3 id="dealSourcesTitle">Travel Deal Sources</h3>
+    <ul class="ds-list">
+      <li class="required"><span class="ds-name">Slickdeals (Travel Forum — Flights, Hotels &amp; Packages)</span><span class="ds-req">REQUIRED SOURCE</span>
+        <div class="ds-links"><a href="https://slickdeals.net/deals/travel/" target="_blank" rel="noopener noreferrer">Slickdeals Travel deals ↗</a><a href="https://slickdeals.net/forums/forumdisplay.php?f=53" target="_blank" rel="noopener noreferrer">Travel Forum ↗</a><a href="https://slickdeals.net/newsearch.php?q=las+vegas&amp;searcharea=deals&amp;searchin=first" target="_blank" rel="noopener noreferrer">Slickdeals Las Vegas search ↗</a></div></li>
+      <li><span class="ds-name">Breeze Airways</span><div class="ds-links"><a href="https://www.flybreeze.com/" target="_blank" rel="noopener noreferrer">flybreeze.com ↗</a></div></li>
+      <li><span class="ds-name">Delta</span><div class="ds-links"><a href="https://www.delta.com/" target="_blank" rel="noopener noreferrer">delta.com ↗</a></div></li>
+      <li><span class="ds-name">Four Queens Direct</span><div class="ds-links"><a href="https://www.fourqueens.com/" target="_blank" rel="noopener noreferrer">fourqueens.com ↗</a></div></li>
+      <li><span class="ds-name">Ticketmaster / Rio Packages</span><div class="ds-links"><a href="https://www.ticketmaster.com/search?q=penn%20%26%20teller" target="_blank" rel="noopener noreferrer">Ticketmaster search ↗</a></div></li>
+      <li><span class="ds-name">Destination Coupons</span></li>
+      <li><span class="ds-name">CertifiKID</span><div class="ds-links"><a href="https://www.certifikid.com/" target="_blank" rel="noopener noreferrer">certifikid.com ↗</a></div></li>
+      <li><span class="ds-name">Google Flights</span><div class="ds-links"><a href="https://www.google.com/travel/flights?q=flights%20from%20JAX%20to%20LAS" target="_blank" rel="noopener noreferrer">JAX → LAS ↗</a></div></li>
+    </ul>
+    <p class="ds-note"><b>Slickdeals scan · Dec 24, 2026:</b> Checked the Slickdeals Travel deals page, the Travel Deals &amp; Discussion forum, and searches for Las Vegas, Breeze, Jacksonville, Charleston, Savannah and Charlotte. <b>No current or upcoming March 2027 Las Vegas deals from CHS, SAV, JAX or CLT were posted.</b> Vegas airfare deals found were from other cities or older travel windows, and the Rio / Breeze promos found had already ended (book-by dates in Nov–Dec 2026). Nothing found beats the locked-in template: Four Queens ~$270–$320 (no resort fee), Breeze JAX ~$396 for 2, Delta JAX with the $150 credit, Penn &amp; Teller at Rio ~$73.</p>
+  </section>
   <form class="trip-form" id="tripForm" novalidate autocomplete="off">
     <h3>Add a trip</h3>
     <div class="trip-grid">
@@ -3035,7 +3091,8 @@ var VEGAS_NOTES = [
   'Stay: Four Queens (Downtown / Fremont Street) — ~$270–$320 total for 3 nights, no resort fee.',
   'Flights from JAX — Primary: Breeze Airways nonstop round trip (~$396 for 2 people). Alternate: Delta from JAX, apply $150 Delta flight credit on one ticket.',
   'Anchor show: Penn & Teller at Rio — Thu Mar 4 or Sun Mar 7, 2027 (cheapest weekday/off-peak shows), get-in ~$73. Deals: Destination Coupons promo codes up to 48% off; CertifiKID member deal valid through May 9, 2027; official Rio ticket + hotel packages on Ticketmaster.',
-  'Sphere options: Metallica Mar 4, 6, 11, 13, 2027; Eagles Mar 26–27, 2027.'
+  'Sphere options: Metallica Mar 4, 6, 11, 13, 2027; Eagles Mar 26–27, 2027.',
+  'Optional day trip: Grand Canyon Helicopter Day-Trip — budget ~$1,000–$1,300 for two; March is ideal for clear air and mild temps. Tours: Papillon Grand Celebration ~$489/person (4.5 hrs, Hoover Dam + Lake Mead flyover, 30-min canyon floor landing with picnic); Maverick Wind Dancer ~$599/person (Eco-Star helicopter, forward-facing seats, Strip return flight); Skywalk Odyssey ~$639/person (adds glass bridge); Full Combo with Colorado River Boat Ride ~$829/person.'
 ].join('\n');
 function vegasLogged(trips, start, end) {
   return trips.some(function (t) { return t.destination === VEGAS_DEST && t.startDate === start && t.endDate === end; });
