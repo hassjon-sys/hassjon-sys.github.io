@@ -191,6 +191,54 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--green)}
 .switch-row{display:flex;align-items:center;gap:10px;min-height:44px}
 footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + var(--sab));background:#1c2a26;border:1px solid var(--green);color:var(--text);padding:10px 14px;border-radius:12px;font-size:13px;z-index:50;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+/* ======================= Trips & Vacations tab ======================= */
+.tab[data-watch="trips"][aria-selected="true"]{border-color:#c3ccd6;box-shadow:inset 0 0 0 1px #c3ccd6;background:#181c21}
+body.trips-mode #panel,body.trips-mode #notifOptIn,body.trips-mode #refreshBtn{display:none!important}
+#tripsPanel{display:none}
+body.trips-mode #tripsPanel{display:block}
+#tripsPanel .trip-title{margin:6px 0 2px;font-size:20px;font-weight:800;letter-spacing:.2px}
+#tripsPanel .trip-kicker{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#c3ccd6;font-weight:700}
+#tripsPanel .trip-lead{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+.trip-form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin-bottom:12px}
+.trip-form h3{margin:0 0 8px;font-size:14px;color:#c3ccd6;letter-spacing:.3px}
+.trip-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.trip-grid .full{grid-column:1/-1}
+.trip-field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);font-weight:600;min-width:0}
+.trip-field input,.trip-field select,.trip-field textarea{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--text);padding:8px 10px;font-size:16px;font-family:inherit;color-scheme:dark}
+.trip-field textarea{min-height:72px;resize:vertical}
+.trip-field input:focus,.trip-field select:focus,.trip-field textarea:focus{outline:none;border-color:#c3ccd6}
+.trip-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.trip-actions .btn.primary{background:#c3ccd6;border-color:#c3ccd6;color:#0b0f0e;font-weight:800}
+.trip-err{color:#ff8a95;font-size:12.5px;margin-top:6px}
+.trip-err[hidden]{display:none}
+.trip-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:10px}
+.trip-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center}
+.trip-stat b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.trip-stat span{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.trip-filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.trip-filters::-webkit-scrollbar{display:none}
+.trip-filters .chip[aria-pressed="true"]{background:#1d2228;border-color:#c3ccd6;color:#e3eaf0}
+.trip-list{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:720px){.trip-list{grid-template-columns:1fr 1fr}}
+.trip-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;position:relative}
+.trip-card.done{opacity:.82}
+.trip-card .tc-top{display:flex;align-items:flex-start;gap:10px}
+.trip-card h3{margin:0;font-size:17px;font-weight:800;flex:1;overflow-wrap:anywhere}
+.trip-card .tc-dates{margin-top:4px;font-size:13px;color:var(--muted)}
+.trip-card .tc-when{display:inline-block;margin-left:6px;font-weight:700;color:#c3ccd6}
+.trip-card .tc-when.soon{color:var(--green2)}
+.trip-card .tc-notes{margin:8px 0 0;font-size:13.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.trip-card .tc-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.trip-card .tc-actions select{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--text);padding:0 8px;font-size:14px;color-scheme:dark}
+.trip-card .tc-actions .spacer{flex:1}
+.trip-card .btn.danger{border-color:#5a2a31;color:#ff8a95}
+.trip-card .confirm{font-size:13px;color:#ff8a95;font-weight:700}
+.b.trip-planned{background:rgba(245,183,0,.14);color:#f5d36a;border:1px solid rgba(245,183,0,.45)}
+.b.trip-booked{background:rgba(29,140,248,.18);color:#7cbcff;border:1px solid rgba(29,140,248,.5)}
+.b.trip-completed{background:#2a2a2e;color:#cfcfd6;border:1px solid #4a4a52}
+.trip-grouphead{grid-column:1/-1;margin:6px 0 0;padding:6px 2px;font-weight:800;font-size:13px;letter-spacing:.4px;color:#c3ccd6;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.trip-grouphead small{color:var(--muted);font-weight:600}
+.trip-empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:var(--radius);padding:22px 14px;text-align:center;color:var(--muted);font-size:13.5px}
 </style>
 </head>
 <body>
@@ -268,6 +316,33 @@ footer{font-size:11.5px;color:var(--muted);text-align:center;padding:18px 8px 4p
     Prices in other currencies are converted approximately to USD. Always verify authenticity, seller and availability on the source site.
   </footer>
 </main>
+
+<section id="tripsPanel" aria-label="Trips and Vacations">
+  <div class="trip-kicker">Personal log</div>
+  <h2 class="trip-title">Trips &amp; Vacations</h2>
+  <p class="trip-lead">Log upcoming and past trips. Saved on this device alongside your watch tracking.</p>
+  <form class="trip-form" id="tripForm" novalidate autocomplete="off">
+    <h3>Add a trip</h3>
+    <div class="trip-grid">
+      <label class="trip-field full">Destination *<input type="text" id="tripDest" maxlength="120" placeholder="e.g. Kyoto, Japan" required></label>
+      <label class="trip-field">Start date<input type="date" id="tripStart"></label>
+      <label class="trip-field">End date (optional)<input type="date" id="tripEnd"></label>
+      <label class="trip-field full">Status
+        <select id="tripStatus"><option value="planned" selected>Planned</option><option value="booked">Booked</option><option value="completed">Completed</option></select>
+      </label>
+      <label class="trip-field full">Notes (optional)<textarea id="tripNotes" maxlength="2000" placeholder="Flights, hotel, plans…"></textarea></label>
+    </div>
+    <div class="trip-err" id="tripErr" role="alert" hidden></div>
+    <div class="trip-actions">
+      <button type="submit" class="btn primary" id="tripAddBtn">Add Trip</button>
+      <button type="reset" class="btn" id="tripClearBtn">Clear</button>
+    </div>
+  </form>
+  <div class="trip-stats" id="tripStats" aria-label="Trip summary"></div>
+  <div class="trip-filters" id="tripFilters" role="group" aria-label="Filter trips"></div>
+  <div class="trip-list" id="tripList" aria-live="polite"></div>
+  <footer>Trips are stored only in this browser (localStorage). Clearing site data removes them.</footer>
+</section>
 
 <dialog id="settingsDlg" aria-labelledby="settingsTitle">
   <div class="dlg-head"><h2 id="settingsTitle">Settings</h2><button class="iconbtn" id="closeSettings" aria-label="Close settings">✕</button></div>
@@ -2476,6 +2551,7 @@ function render() {
       $('cards').innerHTML = view.list.map(function (l) { return cardHtml(w, l); }).join('');
     }
   }
+  if (typeof tripsSync === 'function') tripsSync();
 }
 
 /* ======================= Settings UI ======================= */
@@ -2652,7 +2728,266 @@ function init() {
     others.forEach(function (x, i) { setTimeout(function () { refreshWatch(x); }, 1500 * (i + 1)); });
   }
 }
+
+/* ======================= Trips & Vacations ======================= */
+var TRIPS_KEY = 'milgauss_trips_v1';
+var TRIPS_UI_KEY = 'milgauss_trips_ui_v1';
+var TRIP_STATUSES = ['planned', 'booked', 'completed'];
+var TRIP_FILTERS = [['all', 'All'], ['upcoming', 'Upcoming'], ['planned', 'Planned'], ['booked', 'Booked'], ['completed', 'Completed']];
+var tripsActive = false;
+var tripConfirmId = null;
+
+function tripStatusLabel(s) { return s === 'booked' ? 'Booked' : s === 'completed' ? 'Completed' : 'Planned'; }
+function loadTrips() {
+  var arr;
+  try { arr = JSON.parse(localStorage.getItem(TRIPS_KEY) || '[]'); } catch (e) { arr = []; }
+  if (!Array.isArray(arr)) arr = [];
+  return arr.filter(function (t) { return t && typeof t === 'object' && t.id; }).map(function (t) {
+    return {
+      id: String(t.id), destination: String(t.destination || ''), startDate: validYmd(t.startDate) ? t.startDate : '',
+      endDate: validYmd(t.endDate) ? t.endDate : '', status: TRIP_STATUSES.indexOf(t.status) >= 0 ? t.status : 'planned',
+      notes: String(t.notes || ''), createdAt: Number(t.createdAt) || 0
+    };
+  });
+}
+function saveTrips(arr) { try { localStorage.setItem(TRIPS_KEY, JSON.stringify(arr)); } catch (e) { toast('Could not save trips (storage unavailable)'); } }
+function loadTripsUi() {
+  var u; try { u = JSON.parse(localStorage.getItem(TRIPS_UI_KEY) || '{}') || {}; } catch (e) { u = {}; }
+  return { active: !!u.active, filter: TRIP_FILTERS.some(function (f) { return f[0] === u.filter; }) ? u.filter : 'all' };
+}
+function saveTripsUi(patch) {
+  var u = loadTripsUi(); Object.keys(patch).forEach(function (k) { u[k] = patch[k]; });
+  try { localStorage.setItem(TRIPS_UI_KEY, JSON.stringify(u)); } catch (e) {}
+}
+function validYmd(s) { return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(ymdToDate(s).getTime()); }
+function ymdToDate(s) { var p = s.split('-'); return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2])); }
+function todayLocal() { var n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+function daysBetween(a, b) { return Math.round((b.getTime() - a.getTime()) / 86400000); }
+function fmtTripDate(s) { return ymdToDate(s).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+function tripDateRange(t) {
+  if (!t.startDate && !t.endDate) return 'Dates not set';
+  if (t.startDate && t.endDate && t.endDate !== t.startDate) {
+    var a = ymdToDate(t.startDate), b = ymdToDate(t.endDate);
+    if (a.getFullYear() === b.getFullYear()) {
+      return a.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' – ' + b.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+    return fmtTripDate(t.startDate) + ' – ' + fmtTripDate(t.endDate);
+  }
+  return fmtTripDate(t.startDate || t.endDate);
+}
+function tripIsPast(t) {
+  if (t.status === 'completed') return true;
+  var last = t.endDate || t.startDate;
+  return !!last && ymdToDate(last) < todayLocal();
+}
+function tripWhen(t) {
+  var today = todayLocal();
+  var first = t.startDate || t.endDate, last = t.endDate || t.startDate;
+  if (!first) return { text: '', soon: false };
+  var s = ymdToDate(first), e = ymdToDate(last);
+  if (t.status === 'completed' || e < today) {
+    var ago = daysBetween(e, today);
+    return { text: ago <= 0 ? 'Ended today' : ago === 1 ? 'Ended yesterday' : 'Ended ' + ago + ' days ago', soon: false };
+  }
+  if (s <= today && today <= e) return { text: 'Happening now', soon: true };
+  var away = daysBetween(today, s);
+  return { text: away === 0 ? 'Starts today' : away === 1 ? 'Tomorrow' : 'In ' + away + ' days', soon: away <= 14 };
+}
+function tripSortKey(t) { return t.startDate || t.endDate || ''; }
+
+function renderTrips() {
+  if (!$('tripsPanel')) return;
+  var trips = loadTrips();
+  var ui = loadTripsUi();
+  var up = trips.filter(function (t) { return !tripIsPast(t); });
+  var past = trips.filter(tripIsPast);
+  function byCreated(a, b) { return (b.createdAt || 0) - (a.createdAt || 0); }
+  up.sort(function (a, b) {
+    var ka = tripSortKey(a), kb = tripSortKey(b);
+    if (ka && kb && ka !== kb) return ka < kb ? -1 : 1;
+    if (ka && !kb) return -1;
+    if (!ka && kb) return 1;
+    return byCreated(a, b);
+  });
+  past.sort(function (a, b) {
+    var ka = t_last(a), kb = t_last(b);
+    if (ka && kb && ka !== kb) return ka < kb ? 1 : -1;
+    if (ka && !kb) return -1;
+    if (!ka && kb) return 1;
+    return byCreated(a, b);
+  });
+  var cnt = function (s) { return trips.filter(function (t) { return t.status === s; }).length; };
+  $('tripStats').innerHTML = [['Total', trips.length], ['Upcoming', up.length], ['Planned', cnt('planned')], ['Booked', cnt('booked')], ['Completed', cnt('completed')]]
+    .map(function (x) { return '<div class="trip-stat" data-stat="' + x[0].toLowerCase() + '"><b>' + x[1] + '</b><span>' + x[0] + '</span></div>'; }).join('');
+  $('tripFilters').innerHTML = TRIP_FILTERS.map(function (f) {
+    return '<button type="button" class="chip" data-trip-filter="' + f[0] + '" aria-pressed="' + (ui.filter === f[0]) + '">' + f[1] + '</button>';
+  }).join('');
+
+  var f = ui.filter, list, html = '';
+  var showUp = up, showPast = past;
+  if (f === 'upcoming') { showPast = []; }
+  else if (f === 'completed') { showUp = []; showPast = past.filter(function (t) { return t.status === 'completed'; }); }
+  else if (f === 'planned' || f === 'booked') {
+    showUp = up.filter(function (t) { return t.status === f; });
+    showPast = past.filter(function (t) { return t.status === f; });
+  }
+  list = showUp.concat(showPast);
+  if (!list.length) {
+    var label = (TRIP_FILTERS.filter(function (x) { return x[0] === f; })[0] || ['', 'All'])[1];
+    html = '<div class="trip-empty">' + (trips.length ? 'No ' + (f === 'all' ? '' : label.toLowerCase() + ' ') + 'trips match this filter.' : 'No trips yet. Add your first trip above.') + '</div>';
+  } else {
+    var grouped = f === 'all' && showUp.length && showPast.length;
+    if (grouped) html += '<div class="trip-grouphead">Upcoming <small>soonest first</small></div>';
+    html += showUp.map(tripCardHtml).join('');
+    if (grouped) html += '<div class="trip-grouphead">Past &amp; completed <small>newest first</small></div>';
+    else if (f === 'all' && !showUp.length && showPast.length) html += '<div class="trip-grouphead">Past &amp; completed <small>newest first</small></div>';
+    html += showPast.map(tripCardHtml).join('');
+  }
+  $('tripList').innerHTML = html;
+  var tab = $('tab-trips');
+  if (tab) {
+    var c = $('counts-trips');
+    if (c) c.innerHTML = up.length ? '<span class="pill-count" style="background:#c3ccd6;color:#0b0f0e">' + up.length + '</span>' : '';
+  }
+}
+function t_last(t) { return t.endDate || t.startDate || ''; }
+
+function tripCardHtml(t) {
+  var when = tripWhen(t);
+  var past = tripIsPast(t);
+  var opts = TRIP_STATUSES.map(function (s) { return '<option value="' + s + '"' + (t.status === s ? ' selected' : '') + '>' + tripStatusLabel(s) + '</option>'; }).join('');
+  var actions;
+  if (tripConfirmId === t.id) {
+    actions = '<span class="confirm">Delete this trip?</span><span class="spacer"></span>' +
+      '<button type="button" class="btn small danger" data-trip-act="delete-yes" data-id="' + esc(t.id) + '">Yes, delete</button>' +
+      '<button type="button" class="btn small" data-trip-act="delete-no" data-id="' + esc(t.id) + '">Cancel</button>';
+  } else {
+    actions = (t.status !== 'completed' ? '<button type="button" class="btn small" data-trip-act="complete" data-id="' + esc(t.id) + '">✓ Mark Complete</button>' : '') +
+      '<select data-trip-status="' + esc(t.id) + '" aria-label="Status for ' + esc(t.destination) + '">' + opts + '</select>' +
+      '<span class="spacer"></span>' +
+      '<button type="button" class="btn small danger" data-trip-act="delete" data-id="' + esc(t.id) + '">Delete</button>';
+  }
+  return '<article class="trip-card' + (past ? ' done' : '') + '" data-trip-id="' + esc(t.id) + '">' +
+    '<div class="tc-top"><h3>' + esc(t.destination) + '</h3><span class="b trip-' + t.status + '">' + tripStatusLabel(t.status) + '</span></div>' +
+    '<div class="tc-dates">' + esc(tripDateRange(t)) + (when.text ? '<span class="tc-when' + (when.soon ? ' soon' : '') + '">· ' + esc(when.text) + '</span>' : '') + '</div>' +
+    (t.notes ? '<p class="tc-notes">' + esc(t.notes) + '</p>' : '') +
+    '<div class="tc-actions">' + actions + '</div></article>';
+}
+
+function ensureTripsTab() {
+  var tabs = $('tabs'); if (!tabs) return;
+  if (!$('tab-trips')) {
+    var b = document.createElement('button');
+    b.className = 'tab'; b.setAttribute('role', 'tab'); b.dataset.watch = 'trips'; b.id = 'tab-trips';
+    b.setAttribute('aria-controls', 'tripsPanel'); b.setAttribute('aria-selected', 'false');
+    b.innerHTML = '<span class="t1">Trips</span><span class="t2">Trips &amp; Vacations</span><span class="counts" id="counts-trips"></span>';
+    tabs.appendChild(b);
+  }
+}
+function tripsSync() {
+  ensureTripsTab();
+  var tt = $('tab-trips');
+  if (tt) tt.setAttribute('aria-selected', tripsActive ? 'true' : 'false');
+  if (tripsActive) {
+    WATCH_IDS.forEach(function (w) { var el = $('tab-' + w); if (el) el.setAttribute('aria-selected', 'false'); });
+    $('brandSub').textContent = 'Trips & Vacations · upcoming & past';
+  }
+  renderTrips();
+}
+function setTripsActive(on) {
+  tripsActive = !!on;
+  document.body.classList.toggle('trips-mode', tripsActive);
+  saveTripsUi({ active: tripsActive });
+  tripConfirmId = null;
+  render();
+  if (tripsActive && $('tab-trips') && $('tab-trips').scrollIntoView) $('tab-trips').scrollIntoView({ inline: 'nearest', block: 'nearest' });
+}
+function tripErr(msg) { var e = $('tripErr'); e.textContent = msg || ''; e.hidden = !msg; }
+function resetTripForm() {
+  $('tripForm').reset();
+  $('tripStatus').value = 'planned';
+  tripErr('');
+}
+function bindTrips() {
+  $('tabs').addEventListener('click', function (ev) {
+    var t = ev.target.closest('.tab'); if (!t) return;
+    if (t.dataset.watch === 'trips') {
+      ev.stopPropagation();
+      if (!tripsActive) setTripsActive(true);
+      return;
+    }
+    if (tripsActive) {
+      ev.stopPropagation();
+      var w = t.dataset.watch;
+      if (WATCH_IDS.indexOf(w) < 0) return;
+      var changed = settings.activeWatch !== w;
+      if (changed) { settings.activeWatch = w; saveSettings(); }
+      setTripsActive(false);
+      if (changed) {
+        var r = runtime[w];
+        var staleMs = (settings.auto.enabled ? settings.auto.minutes : 15) * 60000;
+        if (!r.loading && (!r.lastRefresh || Date.now() - r.lastRefresh > staleMs)) refreshWatch(w);
+      }
+      if (t.scrollIntoView) t.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' });
+    }
+  }, true);
+
+  $('tripForm').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var dest = $('tripDest').value.replace(/\s+/g, ' ').trim();
+    var start = $('tripStart').value, end = $('tripEnd').value;
+    var status = TRIP_STATUSES.indexOf($('tripStatus').value) >= 0 ? $('tripStatus').value : 'planned';
+    if (!dest) { tripErr('Please enter a destination.'); $('tripDest').focus(); return; }
+    if (start && end && end < start) { tripErr('End date cannot be before the start date.'); return; }
+    var trips = loadTrips();
+    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: dest, startDate: start || '', endDate: end || '', status: status, notes: $('tripNotes').value.trim(), createdAt: Date.now() });
+    saveTrips(trips);
+    resetTripForm();
+    renderTrips();
+    toast('Trip added: ' + dest);
+  });
+  $('tripForm').addEventListener('reset', function () { setTimeout(function () { $('tripStatus').value = 'planned'; tripErr(''); }, 0); });
+  $('tripDest').addEventListener('input', function () { tripErr(''); });
+
+  $('tripFilters').addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-trip-filter]'); if (!b) return;
+    saveTripsUi({ filter: b.dataset.tripFilter });
+    tripConfirmId = null;
+    renderTrips();
+  });
+  $('tripList').addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-trip-act]'); if (!b) return;
+    var id = b.dataset.id, act = b.dataset.tripAct, trips = loadTrips();
+    if (act === 'complete') {
+      trips.forEach(function (t) { if (t.id === id) t.status = 'completed'; });
+      saveTrips(trips); toast('Marked complete');
+    } else if (act === 'delete') { tripConfirmId = id; }
+    else if (act === 'delete-no') { tripConfirmId = null; }
+    else if (act === 'delete-yes') {
+      trips = trips.filter(function (t) { return t.id !== id; });
+      saveTrips(trips); tripConfirmId = null; toast('Trip deleted');
+    }
+    renderTrips();
+  });
+  $('tripList').addEventListener('change', function (ev) {
+    var s = ev.target.closest('[data-trip-status]'); if (!s) return;
+    var v = s.value; if (TRIP_STATUSES.indexOf(v) < 0) return;
+    var trips = loadTrips();
+    trips.forEach(function (t) { if (t.id === s.dataset.tripStatus) t.status = v; });
+    saveTrips(trips);
+    renderTrips();
+  });
+}
+function initTrips() {
+  if (!$('tripsPanel')) return;
+  bindTrips();
+  tripsActive = loadTripsUi().active;
+  document.body.classList.toggle('trips-mode', tripsActive);
+  tripsSync();
+}
+
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+initTrips();
 
 /* Expose for automated verification */
 window.WatchTracker = {
