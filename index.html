@@ -239,6 +239,29 @@ body.trips-mode #tripsPanel{display:block}
 .trip-grouphead{grid-column:1/-1;margin:6px 0 0;padding:6px 2px;font-weight:800;font-size:13px;letter-spacing:.4px;color:#c3ccd6;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
 .trip-grouphead small{color:var(--muted);font-weight:600}
 .trip-empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:var(--radius);padding:22px 14px;text-align:center;color:var(--muted);font-size:13.5px}
+/* ======================= Pinned Vegas template ======================= */
+.vegas-tpl{background:linear-gradient(180deg,#171b20,#12161a);border:1px solid #3a424c;border-radius:var(--radius);padding:14px;margin:4px 0 12px;position:relative;overflow:hidden}
+.vegas-tpl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#c3ccd6}
+.vegas-tpl .vt-kicker{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#c3ccd6;font-weight:800}
+.vegas-tpl .vt-lock{font-size:10.5px;letter-spacing:.8px;border:1px solid #c3ccd6;border-radius:999px;padding:1px 8px;color:#e3eaf0}
+.vegas-tpl h3{margin:6px 0 2px;font-size:18px;font-weight:800;letter-spacing:.2px}
+.vegas-tpl .vt-scope{margin:0 0 10px;font-size:12.5px;color:var(--muted)}
+.vt-grid{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:720px){.vt-grid{grid-template-columns:1fr 1fr}}
+.vt-sec{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.vt-sec h4{margin:0 0 6px;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#c3ccd6;font-weight:800}
+.vt-sec ul{margin:0;padding:0 0 0 16px;font-size:13.5px}
+.vt-sec li{margin:3px 0;overflow-wrap:anywhere}
+.vt-sec li b{color:var(--text)}
+.vt-sec .vt-sub{color:var(--muted);font-size:12.5px}
+.vt-tag{display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:1px 6px;margin-right:4px;letter-spacing:.4px;vertical-align:1px}
+.vt-tag.pri{background:#c3ccd6;color:#0b0f0e}
+.vt-tag.alt{background:#1d2228;color:#c3ccd6;border:1px solid #3a424c}
+.vt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.vt-actions .lbl{flex:1 0 100%;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.vt-actions .btn{font-size:13.5px}
+.vt-actions .btn.vt-primary{background:#c3ccd6;border-color:#c3ccd6;color:#0b0f0e;font-weight:800}
+.vt-actions .btn[disabled]{opacity:.55;cursor:default}
 </style>
 </head>
 <body>
@@ -321,6 +344,31 @@ body.trips-mode #tripsPanel{display:block}
   <div class="trip-kicker">Personal log</div>
   <h2 class="trip-title">Trips &amp; Vacations</h2>
   <p class="trip-lead">Log upcoming and past trips. Saved on this device alongside your watch tracking.</p>
+  <article class="vegas-tpl" id="vegasTemplate" aria-labelledby="vegasTplTitle">
+    <div class="vt-kicker">Pinned template <span class="vt-lock">🔒 Locked-in</span></div>
+    <h3 id="vegasTplTitle">Locked-In 3-Night Las Vegas Template — March 2027</h3>
+    <p class="vt-scope">3 nights max · Downtown stay · Anchored to Penn &amp; Teller at Rio</p>
+    <div class="vt-grid">
+      <section class="vt-sec"><h4>Stay</h4>
+        <ul><li><b>Four Queens</b> — Downtown / Fremont Street</li><li><b>~$270–$320</b> total for 3 nights</li><li><b>No resort fee</b></li></ul>
+      </section>
+      <section class="vt-sec"><h4>Flights · from Jacksonville (JAX)</h4>
+        <ul><li><span class="vt-tag pri">PRIMARY</span><b>Breeze Airways</b> nonstop round trip — <b>~$396</b> for 2 people</li><li><span class="vt-tag alt">ALTERNATE</span><b>Delta</b> from JAX — apply your <b>$150 Delta flight credit</b> on one ticket</li></ul>
+      </section>
+      <section class="vt-sec"><h4>Anchor Show &amp; Deals · Penn &amp; Teller at Rio</h4>
+        <ul><li>Anchor dates: <b>Thursday, March 4, 2027</b> or <b>Sunday, March 7, 2027</b> <span class="vt-sub">(cheapest weekday / off-peak shows)</span></li><li>Get-in <b>~$73</b></li><li><b>Destination Coupons</b> promo codes — up to <b>48% off</b></li><li><b>CertifiKID</b> member deal — valid through <b>May 9, 2027</b></li><li>Official <b>Rio ticket + hotel packages on Ticketmaster</b></li></ul>
+      </section>
+      <section class="vt-sec"><h4>Sphere Options · March 2027</h4>
+        <ul><li><b>Metallica at Sphere:</b> March 4, 6, 11, 13, 2027</li><li><b>Eagles at Sphere:</b> March 26–27, 2027</li></ul>
+      </section>
+    </div>
+    <div class="vt-actions" id="vegasTplActions">
+      <span class="lbl">Quick-log this template (3 nights)</span>
+      <button type="button" class="btn vt-primary" data-vegas="log" data-start="2027-03-04" data-end="2027-03-07">＋ Log Thu Mar 4 – Sun Mar 7</button>
+      <button type="button" class="btn" data-vegas="log" data-start="2027-03-05" data-end="2027-03-08">＋ Log Fri Mar 5 – Mon Mar 8</button>
+      <button type="button" class="btn" data-vegas="fill" data-start="2027-03-04" data-end="2027-03-07">Use Template in Form</button>
+    </div>
+  </article>
   <form class="trip-form" id="tripForm" novalidate autocomplete="off">
     <h3>Add a trip</h3>
     <div class="trip-grid">
@@ -2849,6 +2897,7 @@ function renderTrips() {
     var c = $('counts-trips');
     if (c) c.innerHTML = up.length ? '<span class="pill-count" style="background:#c3ccd6;color:#0b0f0e">' + up.length + '</span>' : '';
   }
+  if (typeof renderVegasTemplate === 'function') renderVegasTemplate();
 }
 function t_last(t) { return t.endDate || t.startDate || ''; }
 
@@ -2978,9 +3027,53 @@ function bindTrips() {
     renderTrips();
   });
 }
+
+/* ======================= Pinned Vegas template actions ======================= */
+var VEGAS_DEST = 'Las Vegas (Four Queens — Downtown)';
+var VEGAS_NOTES = [
+  'Locked-in 3-night Las Vegas template — March 2027 (3 nights max).',
+  'Stay: Four Queens (Downtown / Fremont Street) — ~$270–$320 total for 3 nights, no resort fee.',
+  'Flights from JAX — Primary: Breeze Airways nonstop round trip (~$396 for 2 people). Alternate: Delta from JAX, apply $150 Delta flight credit on one ticket.',
+  'Anchor show: Penn & Teller at Rio — Thu Mar 4 or Sun Mar 7, 2027 (cheapest weekday/off-peak shows), get-in ~$73. Deals: Destination Coupons promo codes up to 48% off; CertifiKID member deal valid through May 9, 2027; official Rio ticket + hotel packages on Ticketmaster.',
+  'Sphere options: Metallica Mar 4, 6, 11, 13, 2027; Eagles Mar 26–27, 2027.'
+].join('\n');
+function vegasLogged(trips, start, end) {
+  return trips.some(function (t) { return t.destination === VEGAS_DEST && t.startDate === start && t.endDate === end; });
+}
+function renderVegasTemplate() {
+  var box = $('vegasTplActions'); if (!box) return;
+  var trips = loadTrips();
+  Array.prototype.forEach.call(box.querySelectorAll('[data-vegas="log"]'), function (b) {
+    var done = vegasLogged(trips, b.dataset.start, b.dataset.end);
+    b.disabled = done;
+    if (!b.dataset.label) b.dataset.label = b.textContent;
+    b.textContent = done ? '✓ Logged · ' + b.dataset.label.replace(/^＋ /, '') : b.dataset.label;
+  });
+}
+function bindVegasTemplate() {
+  var box = $('vegasTplActions'); if (!box) return;
+  box.addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-vegas]'); if (!b) return;
+    var start = b.dataset.start, end = b.dataset.end;
+    if (b.dataset.vegas === 'fill') {
+      $('tripDest').value = VEGAS_DEST; $('tripStart').value = start; $('tripEnd').value = end;
+      $('tripStatus').value = 'planned'; $('tripNotes').value = VEGAS_NOTES; tripErr('');
+      if ($('tripForm').scrollIntoView) $('tripForm').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      toast('Template loaded into the form — review and tap Add Trip');
+      return;
+    }
+    var trips = loadTrips();
+    if (vegasLogged(trips, start, end)) { toast('This Vegas template trip is already logged'); return; }
+    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: VEGAS_DEST, startDate: start, endDate: end, status: 'planned', notes: VEGAS_NOTES, createdAt: Date.now() });
+    saveTrips(trips);
+    renderTrips();
+    toast('Logged: ' + VEGAS_DEST);
+  });
+}
 function initTrips() {
   if (!$('tripsPanel')) return;
   bindTrips();
+  bindVegasTemplate();
   tripsActive = loadTripsUi().active;
   document.body.classList.toggle('trips-mode', tripsActive);
   tripsSync();
