@@ -316,6 +316,46 @@ body.trips-mode #tripsPanel{display:block}
 .btn.vt-apr{border-color:#c3ccd6}
 .wp-note{margin:-4px 0 8px}
 .wp-note a{font-weight:600}
+
+/* ======================= Govee COB Pro 2 tab ======================= */
+.tab[data-watch="govee"][aria-selected="true"]{border-color:#b48cff;box-shadow:inset 0 0 0 1px #b48cff;background:#1b1526}
+body.govee-mode #panel,body.govee-mode #notifOptIn,body.govee-mode #refreshBtn{display:none!important}
+#goveePanel{display:none}
+body.govee-mode #goveePanel{display:block}
+#goveePanel .gv-kicker{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#c9b3ff;font-weight:800}
+#goveePanel .gv-title{margin:4px 0 2px;font-size:20px;font-weight:800;letter-spacing:.2px}
+#goveePanel .gv-lead{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+.gv-summary{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+@media (min-width:720px){.gv-summary{grid-template-columns:repeat(4,1fr)}}
+.gv-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;min-width:0}
+.gv-stat span.k{display:block;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:700}
+.gv-stat b{display:block;font-size:18px;font-variant-numeric:tabular-nums;margin-top:2px;overflow-wrap:anywhere}
+.gv-stat small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.gv-ceil{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.gv-ceil label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);font-weight:600;flex:1 1 160px}
+.gv-ceil input,.gv-edit input{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--text);padding:8px 10px;font-size:16px;width:100%;color-scheme:dark}
+.gv-ceil .btn.primary,.gv-edit .btn.primary{background:#c9b3ff;border-color:#c9b3ff;color:#140a26;font-weight:800}
+.gv-list{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:720px){.gv-list{grid-template-columns:1fr 1fr}}
+.gv-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px}
+.gv-card.under{border-color:#1fd67f;box-shadow:0 0 0 1px rgba(31,214,127,.6) inset}
+.gv-card .gv-top{display:flex;align-items:flex-start;gap:10px}
+.gv-card h3{margin:0;font-size:16px;font-weight:800;flex:1}
+.gv-card .gv-price{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:6px}
+.gv-card .gv-price small{font-size:12px;color:var(--muted);font-weight:600;margin-left:6px}
+.gv-card .gv-meta{font-size:12px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.gv-card .gv-note{font-size:13px;margin-top:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.gv-card .gv-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.gv-card .gv-links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #3a424c;color:#e3eaf0;text-decoration:none;font-weight:600;font-size:13px}
+.gv-edit{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);gap:8px;flex-wrap:wrap}
+.gv-card.editing .gv-edit{display:flex}
+.gv-edit label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);font-weight:600;flex:1 1 120px;min-width:0}
+.gv-edit .gv-edit-actions{display:flex;gap:8px;flex:1 0 100%;flex-wrap:wrap}
+.b.gv-under{background:#1fd67f;color:#03200f;font-weight:800}
+.b.gv-over{background:#431414;color:#ff8a8a;border:1px solid #d64545;font-weight:800}
+.b.gv-none{background:#2a2a2e;color:#cfcfd6;border:1px solid #4a4a52}
+.b.gv-manual{background:rgba(180,140,255,.16);color:#d6c4ff;border:1px solid rgba(180,140,255,.5)}
+.gv-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 </style>
 </head>
 <body>
@@ -395,6 +435,19 @@ body.trips-mode #tripsPanel{display:block}
   </footer>
 </main>
 
+<section id="goveePanel" aria-label="Govee COB Strip Light 2 Pro">
+  <div class="gv-kicker">Price tracker · H1AA5</div>
+  <h2 class="gv-title">Govee COB Strip Light 2 Pro · 16.4ft (5m)</h2>
+  <p class="gv-lead">Tracks only the 16.4ft Pro 2 (H1AA5). Prices come from the daily poll baseline plus any manual updates you save on this device.</p>
+  <div class="gv-summary" id="gvSummary" aria-label="Govee summary"></div>
+  <div class="gv-ceil">
+    <label>Price ceiling (USD)<input type="number" id="gvCeilInput" min="0" step="1" inputmode="decimal"></label>
+    <button type="button" class="btn primary" id="gvCeilSave">Save ceiling</button>
+  </div>
+  <div class="gv-list" id="gvList" aria-live="polite"></div>
+  <div class="gv-foot"><button type="button" class="btn" id="gvReset">↺ Reset to Baseline</button></div>
+  <footer>Govee prices are stored only in this browser (localStorage key milgauss_govee_v1). Retailer links open the store in a new tab; this page does not fetch retailer prices itself.</footer>
+</section>
 <section id="tripsPanel" aria-label="Trips and Vacations">
   <div class="trip-kicker">Personal log</div>
   <h2 class="trip-title">Trips &amp; Vacations</h2>
@@ -2702,6 +2755,7 @@ function render() {
     }
   }
   if (typeof tripsSync === 'function') tripsSync();
+  if (typeof goveeSync === 'function') goveeSync();
 }
 
 /* ======================= Settings UI ======================= */
@@ -3068,6 +3122,13 @@ function bindTrips() {
     if (tripsActive) {
       ev.stopPropagation();
       var w = t.dataset.watch;
+      if (w === 'govee') {
+        tripsActive = false;
+        document.body.classList.remove('trips-mode');
+        saveTripsUi({ active: false });
+        setGoveeActive(true);
+        return;
+      }
       if (WATCH_IDS.indexOf(w) < 0) return;
       var changed = settings.activeWatch !== w;
       if (changed) { settings.activeWatch = w; saveSettings(); }
@@ -3192,6 +3253,178 @@ function initTrips() {
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 initTrips();
 
+/* ======================= Govee COB Strip Light 2 Pro (H1AA5, 16.4ft) ======================= */
+var GOVEE_KEY = 'milgauss_govee_v1';
+var GOVEE_BASELINE_AT = '2026-12-24 09:53 AM EST';
+var GOVEE_BASELINE = [
+  { id: 'amazon', name: 'Amazon', price: 169.99, listed: true, url: 'https://www.amazon.com/dp/B0H6MBSRBT', linkLabel: 'View on Amazon ↗' },
+  { id: 'bestbuy', name: 'Best Buy', price: null, listed: false, url: 'https://www.bestbuy.com/site/searchpage.jsp?st=Govee+COB+Strip+Light+2+Pro+H1AA5', linkLabel: 'Search Best Buy ↗' },
+  { id: 'homedepot', name: 'Home Depot', price: null, listed: false, url: 'https://www.homedepot.com/s/Govee%20COB%20Strip%20Light%202%20Pro%20H1AA5', linkLabel: 'Search Home Depot ↗' },
+  { id: 'walmart', name: 'Walmart', price: 99.99, listed: true, url: 'https://www.walmart.com/ip/20851920218', linkLabel: 'View on Walmart ↗' },
+  { id: 'govee', name: 'Govee US (official)', price: 169.99, listed: true, url: 'https://us.govee.com/products/govee-cob-strip-light-2-pro?currency=USD&country=US&variant=47771355775161', linkLabel: 'View on Govee US ↗' }
+];
+var goveeActive = false;
+var goveeEditing = null;
+
+function loadGovee() {
+  var g; try { g = JSON.parse(localStorage.getItem(GOVEE_KEY) || '{}') || {}; } catch (e) { g = {}; }
+  var ceil = Number(g.ceiling);
+  return { ceiling: isFinite(ceil) && ceil > 0 ? ceil : 100, active: !!g.active, overrides: (g.overrides && typeof g.overrides === 'object') ? g.overrides : {} };
+}
+function saveGovee(g) { try { localStorage.setItem(GOVEE_KEY, JSON.stringify(g)); } catch (e) { toast('Could not save Govee data (storage unavailable)'); } }
+function gvMoney(n) { return '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function goveeRows() {
+  var g = loadGovee();
+  return GOVEE_BASELINE.map(function (b) {
+    var o = g.overrides[b.id];
+    var manual = !!(o && typeof o === 'object');
+    var price = manual && o.price != null && isFinite(Number(o.price)) ? Number(o.price) : (manual && o.price == null ? null : b.price);
+    return { id: b.id, name: b.name, url: b.url, linkLabel: b.linkLabel, basePrice: b.price, price: price, manual: manual, note: manual ? String(o.note || '') : '', updatedAt: manual ? o.updatedAt : null, ceiling: g.ceiling };
+  });
+}
+function renderGovee() {
+  if (!$('goveePanel')) return;
+  var g = loadGovee();
+  var rows = goveeRows();
+  var priced = rows.filter(function (r) { return r.price != null; });
+  var lowest = priced.length ? priced.reduce(function (a, b) { return b.price < a.price ? b : a; }) : null;
+  var under = priced.filter(function (r) { return r.price <= g.ceiling; });
+  $('gvSummary').innerHTML =
+    '<div class="gv-stat"><span class="k">Lowest seen</span><b id="gvLowest">' + (lowest ? gvMoney(lowest.price) : '—') + '</b><small>' + (lowest ? esc(lowest.name) : 'No prices') + '</small></div>' +
+    '<div class="gv-stat"><span class="k">Ceiling</span><b id="gvCeilShow">' + gvMoney(g.ceiling) + '</b><small>' + (under.length ? under.length + ' source' + (under.length > 1 ? 's' : '') + ' at or under ceiling' : 'No source under ceiling') + '</small></div>' +
+    '<div class="gv-stat"><span class="k">Status</span><b>' + (lowest ? (lowest.price <= g.ceiling ? '<span style="color:#5cf0a5">Below ceiling</span>' : '<span style="color:#ff8a8a">Above ceiling</span>') : '—') + '</b><small>' + (lowest ? (lowest.price <= g.ceiling ? 'Best price is ' + gvMoney(g.ceiling - lowest.price) + ' under' : 'Best price is ' + gvMoney(lowest.price - g.ceiling) + ' over') : '') + '</small></div>' +
+    '<div class="gv-stat"><span class="k">Last poll</span><b style="font-size:14px">' + esc(GOVEE_BASELINE_AT) + '</b><small>Daily poll checks around 9:00 AM ET</small></div>';
+  if (document.activeElement !== $('gvCeilInput')) $('gvCeilInput').value = g.ceiling;
+  $('gvList').innerHTML = rows.map(function (r) {
+    var badge = r.price == null ? '<span class="b gv-none">NOT LISTED</span>' : (r.price <= r.ceiling ? '<span class="b gv-under">UNDER CEILING</span>' : '<span class="b gv-over">OVER CEILING</span>');
+    var cls = 'gv-card' + (r.price != null && r.price <= r.ceiling ? ' under' : '') + (goveeEditing === r.id ? ' editing' : '');
+    return '<article class="' + cls + '" data-gv-id="' + r.id + '">' +
+      '<div class="gv-top"><h3>' + esc(r.name) + '</h3>' + badge + (r.manual ? ' <span class="b gv-manual">MANUAL</span>' : '') + '</div>' +
+      '<div class="gv-price">' + (r.price == null ? '<span style="color:var(--muted);font-size:16px">Not listed at last poll</span>' : gvMoney(r.price)) + (r.price != null ? '<small>vs ceiling ' + gvMoney(r.ceiling) + '</small>' : '') + '</div>' +
+      '<div class="gv-meta">' + (r.manual ? 'Manually updated ' + esc(r.updatedAt ? new Date(r.updatedAt).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '') + ' · baseline: ' + (r.basePrice == null ? 'not listed' : gvMoney(r.basePrice)) : 'Baseline from poll · ' + esc(GOVEE_BASELINE_AT)) + '</div>' +
+      (r.note ? '<div class="gv-note">' + esc(r.note) + '</div>' : '') +
+      '<div class="gv-links"><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.linkLabel) + '</a>' +
+      '<button type="button" class="btn small" data-gv-act="edit" data-id="' + r.id + '">' + (goveeEditing === r.id ? 'Close' : '✎ Update price / note') + '</button></div>' +
+      '<div class="gv-edit">' +
+        '<label>Price (USD)<input type="number" min="0" step="0.01" inputmode="decimal" data-gv-price="' + r.id + '" value="' + (r.price == null ? '' : r.price) + '" placeholder="blank = not listed"></label>' +
+        '<label>Note (optional)<input type="text" maxlength="200" data-gv-note="' + r.id + '" value="' + esc(r.note) + '" placeholder="e.g. coupon applied"></label>' +
+        '<div class="gv-edit-actions"><button type="button" class="btn small primary" data-gv-act="save" data-id="' + r.id + '">Save</button>' +
+        (r.manual ? '<button type="button" class="btn small" data-gv-act="clear" data-id="' + r.id + '">Revert to baseline</button>' : '') +
+        '<button type="button" class="btn small" data-gv-act="edit" data-id="' + r.id + '">Cancel</button></div>' +
+      '</div></article>';
+  }).join('');
+  var c = $('counts-govee');
+  if (c) c.innerHTML = under.length ? '<span class="pill-count" style="background:#1fd67f;color:#03200f">' + under.length + ' DEAL</span>' : '';
+}
+function ensureGoveeTab() {
+  var tabs = $('tabs'); if (!tabs) return;
+  if (!$('tab-govee')) {
+    var b = document.createElement('button');
+    b.className = 'tab'; b.setAttribute('role', 'tab'); b.dataset.watch = 'govee'; b.id = 'tab-govee';
+    b.setAttribute('aria-controls', 'goveePanel'); b.setAttribute('aria-selected', 'false');
+    b.innerHTML = '<span class="t1">Govee COB Pro 2</span><span class="t2">16.4ft · H1AA5</span><span class="counts" id="counts-govee"></span>';
+    var trips = $('tab-trips');
+    if (trips) tabs.insertBefore(b, trips); else tabs.appendChild(b);
+  } else {
+    var trips2 = $('tab-trips');
+    if (trips2 && $('tab-govee').nextSibling !== trips2) tabs.insertBefore($('tab-govee'), trips2);
+  }
+}
+function goveeSync() {
+  ensureTripsTab();
+  ensureGoveeTab();
+  var gt = $('tab-govee');
+  if (gt) gt.setAttribute('aria-selected', goveeActive ? 'true' : 'false');
+  if (goveeActive) {
+    WATCH_IDS.forEach(function (w) { var el = $('tab-' + w); if (el) el.setAttribute('aria-selected', 'false'); });
+    var tt = $('tab-trips'); if (tt) tt.setAttribute('aria-selected', 'false');
+    $('brandSub').textContent = 'Govee COB Strip Light 2 Pro · 16.4ft';
+  }
+  renderGovee();
+}
+function setGoveeActive(on) {
+  goveeActive = !!on;
+  if (goveeActive && tripsActive) { tripsActive = false; document.body.classList.remove('trips-mode'); saveTripsUi({ active: false }); }
+  document.body.classList.toggle('govee-mode', goveeActive);
+  var g = loadGovee(); g.active = goveeActive; saveGovee(g);
+  goveeEditing = null;
+  render();
+  if (goveeActive && $('tab-govee') && $('tab-govee').scrollIntoView) $('tab-govee').scrollIntoView({ inline: 'nearest', block: 'nearest' });
+}
+function bindGovee() {
+  $('tabs').addEventListener('click', function (ev) {
+    var t = ev.target.closest('.tab'); if (!t) return;
+    var w = t.dataset.watch;
+    if (w === 'govee') {
+      ev.stopPropagation();
+      if (!goveeActive) setGoveeActive(true);
+      return;
+    }
+    if (w === 'trips') {
+      if (goveeActive) {
+        ev.stopPropagation();
+        goveeActive = false; document.body.classList.remove('govee-mode');
+        var g = loadGovee(); g.active = false; saveGovee(g);
+        setTripsActive(true);
+      }
+      return;
+    }
+    if (goveeActive) {
+      ev.stopPropagation();
+      if (WATCH_IDS.indexOf(w) < 0) return;
+      var changed = settings.activeWatch !== w;
+      if (changed) { settings.activeWatch = w; saveSettings(); }
+      setGoveeActive(false);
+      if (changed) {
+        var r = runtime[w];
+        var staleMs = (settings.auto.enabled ? settings.auto.minutes : 15) * 60000;
+        if (!r.loading && (!r.lastRefresh || Date.now() - r.lastRefresh > staleMs)) refreshWatch(w);
+      }
+      if (t.scrollIntoView) t.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' });
+    }
+  }, true);
+
+  $('gvCeilSave').addEventListener('click', function () {
+    var v = Number($('gvCeilInput').value);
+    if (!isFinite(v) || v <= 0) { toast('Enter a ceiling above $0'); return; }
+    var g = loadGovee(); g.ceiling = Math.round(v * 100) / 100; saveGovee(g);
+    renderGovee(); toast('Ceiling saved: ' + gvMoney(g.ceiling));
+  });
+  $('gvReset').addEventListener('click', function () {
+    var g = loadGovee(); g.ceiling = 100; g.overrides = {}; saveGovee(g);
+    goveeEditing = null; renderGovee(); toast('Govee reset to baseline ($100 ceiling)');
+  });
+  $('gvList').addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-gv-act]'); if (!b) return;
+    var id = b.dataset.id, act = b.dataset.gvAct;
+    if (act === 'edit') { goveeEditing = goveeEditing === id ? null : id; renderGovee(); return; }
+    var g = loadGovee();
+    if (act === 'save') {
+      var card = b.closest('.gv-card');
+      var pv = card.querySelector('[data-gv-price]').value.trim();
+      var note = card.querySelector('[data-gv-note]').value.trim();
+      var price = pv === '' ? null : Number(pv);
+      if (price != null && (!isFinite(price) || price < 0)) { toast('Enter a valid price'); return; }
+      g.overrides[id] = { price: price, note: note, updatedAt: Date.now() };
+      saveGovee(g); goveeEditing = null; toast('Saved ' + id);
+    } else if (act === 'clear') {
+      delete g.overrides[id]; saveGovee(g); goveeEditing = null; toast('Reverted to baseline');
+    }
+    renderGovee();
+  });
+}
+function initGovee() {
+  if (!$('goveePanel')) return;
+  bindGovee();
+  var g = loadGovee();
+  goveeActive = g.active && !tripsActive;
+  document.body.classList.toggle('govee-mode', goveeActive);
+  goveeSync();
+}
+
+
+initGovee();
+
 /* Expose for automated verification */
 window.WatchTracker = {
   WATCH_IDS: WATCH_IDS, refresh: refreshActive, refreshWatch: refreshWatch, markAllSeen: markAllSeen, endVisit: endVisit,
@@ -3200,6 +3433,7 @@ window.WatchTracker = {
   findPrice: findPrice, medianStats: medianStats, medianVariantKey: medianVariantKey, recordMedianObservations: recordMedianObservations, caseSizeMm: caseSizeMm, notifyDeals: notifyDeals, showDealNotification: showDealNotification, swSource: SW_SOURCE, parsers: Parsers, loadStore: loadStore, countsFor: countsFor
 };
 })();
+
 </script>
 </body>
 </html>
