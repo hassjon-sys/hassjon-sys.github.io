@@ -356,6 +356,9 @@ body.govee-mode #goveePanel{display:block}
 .b.gv-none{background:#2a2a2e;color:#cfcfd6;border:1px solid #4a4a52}
 .b.gv-manual{background:rgba(180,140,255,.16);color:#d6c4ff;border:1px solid rgba(180,140,255,.5)}
 .gv-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .snap-note { line-height: 1.45; }
+  .snap-links { list-style: none; padding: 8px 0 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+  .snap-links a { color: inherit; }
 </style>
 </head>
 <body>
@@ -2235,6 +2238,107 @@ function downloadSw() {
   } catch (e) { toast('Download failed'); }
 }
 
+
+/* ======================= Daily snapshot (same-origin listings.json) ======================= */
+var snapshotState = { data: null, error: null, loaded: false, promise: null, seq: 0 };
+function loadListingsSnapshot(force) {
+  if (!force && snapshotState.promise) return snapshotState.promise;
+  var seq = ++snapshotState.seq;
+  var url = './listings.json?_=' + Date.now();
+  snapshotState.promise = fetch(url, { method: 'GET', cache: 'no-store', credentials: 'same-origin' }).then(function (res) {
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }).then(function (j) {
+    if (seq !== snapshotState.seq) return snapshotState.data;
+    if (!j || typeof j !== 'object') throw new Error('Bad snapshot');
+    snapshotState.data = j;
+    snapshotState.error = null;
+    snapshotState.loaded = true;
+    applyGoveeSnapshot(j);
+    return j;
+  }).catch(function (e) {
+    if (seq !== snapshotState.seq) return snapshotState.data;
+    snapshotState.error = e || new Error('snapshot failed');
+    snapshotState.loaded = true;
+    return snapshotState.data;
+  });
+  return snapshotState.promise;
+}
+var SNAPSHOT_SOURCE_IDS = { chrono24: 'chrono24', ebay: 'ebay', rolexforums: 'rolexforums', omegaforums: 'omegaforums', watchuseek: 'watchuseek', watchprosite: 'watchprosite', craigslist: 'craigslist', offerup: 'offerup', amazon: 'amazon' };
+function snapshotSourceId(item) {
+  if (item.source_id && SNAPSHOT_SOURCE_IDS[item.source_id]) return item.source_id;
+  var n = String(item.source || '').toLowerCase().replace(/[^a-z]/g, '');
+  if (n.indexOf('chrono24') === 0) return 'chrono24';
+  if (n.indexOf('ebay') === 0) return 'ebay';
+  if (n.indexOf('rolexforums') === 0) return 'rolexforums';
+  if (n.indexOf('craigslist') === 0) return 'craigslist';
+  if (n.indexOf('offerup') === 0) return 'offerup';
+  if (n.indexOf('amazon') === 0) return 'amazon';
+  if (n.indexOf('watchprosite') === 0) return 'watchprosite';
+  if (n.indexOf('omegaforums') === 0) return 'omegaforums';
+  return n || 'snapshot';
+}
+function listingFromSnapshot(watch, item) {
+  var source = snapshotSourceId(item);
+  var dial = item.dial || '';
+  var variant = item.variant || null;
+  if (!variant && watch === 'milgauss') {
+    var d = String(dial).toLowerCase();
+    if (/z[\s-]*blue/.test(d)) variant = 'zblue';
+    else if (/white/.test(d)) variant = 'white';
+  }
+  var title = item.title || '';
+  if (!variant && title) variant = WATCHES[watch].classify(title);
+  if (!variant) return null;
+  var price = item.price != null && isFinite(Number(item.price)) ? Number(item.price) : null;
+  var fp = item.fingerprint || item.fp || item.id || (source + ':' + (item.url || title));
+  var text = [title, dial, item.condition || '', item.notes || ''].join(' ');
+  var set = detectSet(text);
+  var cond = item.condition || detectCondition(text, '');
+  return {
+    key: String(fp),
+    source: source,
+    sourceLabel: item.source || SOURCE_NAMES[source] || source,
+    via: 'daily snapshot',
+    id: String(fp),
+    url: item.url || '',
+    title: title || '(untitled)',
+    variant: variant,
+    price: price,
+    currency: String(item.currency || 'USD').toUpperCase(),
+    priceUSD: price,
+    condition: cond || 'Not stated',
+    set: set,
+    location: item.location || item.notes || '',
+    seller: '',
+    sellerFeedback: '',
+    soldBy: '',
+    posted: item.last_seen_et || '',
+    dj: watch === 'datejust' ? djAttrs(text) : null,
+    text: text,
+    condClass: classifyCondition(title, item.condition || '', set),
+    snapshot: true
+  };
+}
+function applySnapshotToWatch(watch) {
+  var r = runtime[watch];
+  var entries = snapshotEntries(watch) || [];
+  var merged = [];
+  entries.forEach(function (item) {
+    var l = listingFromSnapshot(watch, item);
+    if (l) merged.push(l);
+  });
+  merged = dedupe(merged);
+  var sources = WATCHES[watch].sources;
+  sources.forEach(function (src) {
+    var n = merged.filter(function (l) { return l.source === src; }).length;
+    if (n) r.status[src] = { state: 'snapshot', count: n };
+    else r.status[src] = { state: 'manual' };
+  });
+  r.snapshot = true;
+  finishRefresh(watch, merged);
+}
+
 /* ======================= Refresh ======================= */
 function enabledSources(watch) {
   return WATCHES[watch].sources.filter(function (s) { return !settings.disabledSources[s]; });
@@ -2262,26 +2366,10 @@ function refreshWatch(watch) {
     });
   }
 
-  return refreshFx().then(function () {
-    return Promise.all(sources.map(function (s) {
-      var loader = SOURCE_LOADERS[s];
-      var guard = new Promise(function (_, rej) { setTimeout(function () { rej(new Error('Source timed out')); }, settings.timeoutSec * 1000 * 3 + 2000); });
-      return Promise.race([loader(watch), guard]).then(function (res) {
-        var list = dedupe(res.listings || []);
-        r.status[s] = { state: list.length ? 'ok' : 'empty', count: list.length, via: res.via || 'direct', at: Date.now() };
-        return list;
-      }).catch(function (e) {
-        r.status[s] = { state: 'bad', reason: (e && e.message) || 'Unavailable', at: Date.now() };
-        // keep previously cached listings from this source so a temporary outage doesn't erase them
-        var kept = (r.listings || []).filter(function (l) { return l.source === s && !l.demo; }).map(function (l) { var c = Object.assign({}, l); c.stale = true; return c; });
-        return kept;
-      }).then(function (list) { renderSources(); return list; });
-    }));
-  }).then(function (lists) {
-    var merged = [];
-    lists.forEach(function (l) { merged = merged.concat(l); });
-    finishRefresh(watch, dedupeAcrossSources(dedupe(merged)));
-  }).catch(function (e) {
+  // Live browser fetches of listing sites are blocked by CORS. Read the same-origin daily snapshot instead.
+  return loadListingsSnapshot(false).then(function () {
+    applySnapshotToWatch(watch);
+  }).catch(function () {
     r.loading = false;
     render();
   });
@@ -2301,6 +2389,7 @@ function finishRefresh(watch, merged) {
   render();
 }
 function refreshActive(manual) {
+  if (manual && !settings.demo) snapshotState.promise = null;
   var w = settings.activeWatch;
   var jobs = [refreshWatch(w)];
   if (settings.refreshBoth) WATCH_IDS.forEach(function (x) { if (x !== w) jobs.push(refreshWatch(x)); });
@@ -2552,6 +2641,8 @@ function statusLabel(st) {
   if (st.state === 'empty') return '0 matching';
   if (st.state === 'demo') return 'DEMO · ' + st.count;
   if (st.state === 'bad') return 'unavailable';
+  if (st.state === 'manual') return 'manual link';
+  if (st.state === 'snapshot') return st.count + ' in snapshot';
   return st.state;
 }
 function renderSources() {
@@ -2559,19 +2650,60 @@ function renderSources() {
   var r = runtime[w];
   $('sources').innerHTML = WATCHES[w].sources.map(function (s) {
     var st = settings.disabledSources[s] ? { state: 'off' } : r.status[s];
-    var cls = !st ? '' : st.state === 'ok' ? 'ok' : st.state === 'bad' ? 'bad' : st.state === 'empty' ? 'empty' : st.state === 'loading' ? 'loading' : st.state === 'demo' ? 'demo' : '';
+    var cls = !st ? '' : st.state === 'ok' ? 'ok' : st.state === 'bad' ? 'bad' : st.state === 'empty' ? 'empty' : st.state === 'loading' ? 'loading' : st.state === 'demo' ? 'demo' : st.state === 'manual' ? 'empty' : st.state === 'snapshot' ? 'ok' : '';
     var label = settings.disabledSources[s] ? 'disabled' : statusLabel(st);
     return '<div class="src ' + cls + '" data-source="' + s + '" title="' + esc(st && st.reason ? st.reason : '') + '"><span class="dot"></span><span><span class="n">' + esc(SOURCE_NAMES[s]) + '</span><br><span class="s">' + esc(label) + '</span></span></div>';
   }).join('');
 }
+function snapshotEntries(watch) {
+  var data = snapshotState.data;
+  if (!data || !data.watches) return null;
+  var block = data.watches[watch];
+  if (!block) return [];
+  var arr = Array.isArray(block) ? block : (block.listings || []);
+  return arr.filter(function (x) {
+    var src = String((x && (x.source || x.source_id)) || '').toLowerCase();
+    var fp = String((x && (x.fingerprint || x.fp || x.id)) || '').toLowerCase();
+    var url = String((x && x.url) || '').toLowerCase();
+    return src.indexOf('watchpatrol') < 0 && fp.indexOf('wp:') !== 0 && url.indexOf('watchpatrol.net') < 0;
+  });
+}
+function snapshotHas(watch) {
+  var e = snapshotEntries(watch);
+  return !!(e && e.length);
+}
+function snapshotStamp(watch) {
+  var data = snapshotState.data || {};
+  var block = data.watches && data.watches[watch];
+  return (block && !Array.isArray(block) && block.last_poll_et) || data.generated_at_et || '';
+}
+function manualLinksHtml(w) {
+  return '<ul class="snap-links">' + WATCHES[w].sources.map(function (src) {
+    return '<li><a href="' + esc(searchUrl(src, w)) + '" target="_blank" rel="noopener noreferrer">' + esc(SOURCE_NAMES[src]) + ' search ↗</a></li>';
+  }).join('') + '</ul>';
+}
 function renderUnavail() {
   var w = settings.activeWatch;
   var r = runtime[w];
-  var bad = WATCHES[w].sources.filter(function (s) { return !settings.disabledSources[s] && r.status[s] && r.status[s].state === 'bad'; });
-  if (!bad.length) { $('unavail').innerHTML = ''; return; }
-  $('unavail').innerHTML = '<div class="unavail"><h3>Source unavailable (' + bad.length + ')</h3><ul>' + bad.map(function (s) {
-    return '<li data-unavail="' + s + '"><b>' + esc(SOURCE_NAMES[s]) + '</b><span class="why">' + esc(r.status[s].reason || 'Unavailable') + '</span><a href="' + esc(searchUrl(s, w)) + '" target="_blank" rel="noopener noreferrer">Open search ↗</a></li>';
-  }).join('') + '</ul></div>';
+  if (settings.demo) {
+    var bad = WATCHES[w].sources.filter(function (s) { return !settings.disabledSources[s] && r.status[s] && r.status[s].state === 'bad'; });
+    if (!bad.length) { $('unavail').innerHTML = ''; return; }
+    $('unavail').innerHTML = '<div class="unavail"><h3>Source unavailable (' + bad.length + ')</h3><ul>' + bad.map(function (s) {
+      return '<li data-unavail="' + s + '"><b>' + esc(SOURCE_NAMES[s]) + '</b><span class="why">' + esc(r.status[s].reason || 'Unavailable') + '</span><a href="' + esc(searchUrl(s, w)) + '" target="_blank" rel="noopener noreferrer">Open search ↗</a></li>';
+    }).join('') + '</ul></div>';
+    return;
+  }
+  if (r.loading && !snapshotState.loaded) { $('unavail').innerHTML = ''; return; }
+  if (snapshotState.error && !snapshotState.data) {
+    $('unavail').innerHTML = '<div class="notice snap-note" id="snapshotStatus">The daily snapshot (listings.json) could not be loaded right now. Direct search links still work:' + manualLinksHtml(w) + '</div>';
+    return;
+  }
+  if (snapshotHas(w)) {
+    var n = snapshotEntries(w).length;
+    $('unavail').innerHTML = '<div class="notice snap-note" id="snapshotStatus"><b>Daily snapshot · updated ' + esc(snapshotStamp(w)) + '</b> · ' + n + ' listing' + (n === 1 ? '' : 's') + ' from the latest poll. The page reads its own listings.json, so nothing is fetched from the listing sites in your browser.</div>';
+    return;
+  }
+  $('unavail').innerHTML = '<div class="notice snap-note" id="snapshotStatus"><b>No daily snapshot for this tab yet.</b> Listing sites block direct requests from a browser page (CORS), so this tab uses the manual search links below and any entries you check yourself. <a href="https://www.watchpatrol.net/" target="_blank" rel="noopener noreferrer">Search WatchPatrol manually ↗</a>' + manualLinksHtml(w) + '</div>';
 }
 function medianSummaryHtml(w, view) {
   var st = medianStats(w);
@@ -2660,7 +2792,13 @@ function render() {
   renderTabs();
   renderSources();
   renderUnavail();
-  $('lastRefreshed').textContent = fmtTime(r.lastRefresh) + (r.fromCache && r.lastRefresh ? ' (cached)' : '');
+  if (!settings.demo && snapshotState.data) {
+    $('lastRefreshed').textContent = 'Daily snapshot · updated ' + (snapshotStamp(w) || snapshotState.data.generated_at_et || '');
+  } else if (!settings.demo && snapshotState.error) {
+    $('lastRefreshed').textContent = 'snapshot unavailable';
+  } else {
+    $('lastRefreshed').textContent = fmtTime(r.lastRefresh) + (r.fromCache && r.lastRefresh ? ' (cached)' : '');
+  }
   var rb = $('refreshBtn');
   rb.disabled = !!r.loading;
   $('refreshIcon').className = r.loading ? 'spin' : '';
@@ -2736,6 +2874,7 @@ function render() {
 
   if (!view.list.length) {
     var msg = r.loading ? 'Loading listings…' : (r.lastRefresh ? 'No matching listings to show right now.' : 'Tap Refresh to load listings.');
+    if (!settings.demo && !r.loading && !snapshotHas(w) && !view.list.length) msg = 'No snapshot listings for this tab yet. Use the manual search links above.';
     if (!r.loading && view.overCount && !settings.showOverCeiling) msg += ' ' + view.overCount + ' listing(s) are hidden by the price ceiling.';
     $('cards').innerHTML = '<div class="empty" style="grid-column:1/-1">' + esc(msg) + '</div>';
   } else {
@@ -3265,6 +3404,25 @@ var GOVEE_BASELINE = [
 ];
 var goveeActive = false;
 var goveeEditing = null;
+var goveeSnapshotApplied = false;
+
+function applyGoveeSnapshot(data) {
+  var gv = data && data.govee;
+  if (!gv || !Array.isArray(gv.sources)) return;
+  gv.sources.forEach(function (src) {
+    var id = src.id;
+    for (var i = 0; i < GOVEE_BASELINE.length; i++) {
+      if (GOVEE_BASELINE[i].id !== id) continue;
+      if (src.price != null && isFinite(Number(src.price))) GOVEE_BASELINE[i].price = Number(src.price);
+      else if (src.listed === false) GOVEE_BASELINE[i].price = null;
+      if (src.url) GOVEE_BASELINE[i].url = src.url;
+      if (typeof src.listed === 'boolean') GOVEE_BASELINE[i].listed = src.listed;
+    }
+  });
+  if (gv.last_poll_et) GOVEE_BASELINE_AT = gv.last_poll_et;
+  goveeSnapshotApplied = true;
+  if (typeof renderGovee === 'function') renderGovee();
+}
 
 function loadGovee() {
   var g; try { g = JSON.parse(localStorage.getItem(GOVEE_KEY) || '{}') || {}; } catch (e) { g = {}; }
