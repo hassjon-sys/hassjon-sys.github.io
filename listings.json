@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-25 08:42 AM EST",
+  "generated_at_et": "2026-12-26 09:00 AM EST",
   "watches": {
     "milgauss": {
-      "last_poll_et": "2026-12-25 08:42 AM EST",
+      "last_poll_et": "2026-12-26 09:00 AM EST",
       "listings": [
         {
           "fingerprint": "c24:50617702",
@@ -21,7 +21,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50589074",
@@ -39,7 +39,7 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50535685",
@@ -57,7 +57,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50519673",
@@ -75,7 +75,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50464269",
@@ -93,7 +93,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50433225",
@@ -111,7 +111,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50015740",
@@ -129,7 +129,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49897444",
@@ -147,7 +147,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49803919",
@@ -165,7 +165,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49525264",
@@ -183,7 +183,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48582949",
@@ -201,7 +201,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47986849",
@@ -219,7 +219,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47588010",
@@ -237,7 +237,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:46555416",
@@ -255,7 +255,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:46229727",
@@ -273,7 +273,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:45252160",
@@ -291,7 +291,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:45406455",
@@ -309,7 +309,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:43309910",
@@ -327,7 +327,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:40603187",
@@ -345,7 +345,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:39204447",
@@ -363,7 +363,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:36137717",
@@ -381,7 +381,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:35724899",
@@ -399,7 +399,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:15481447",
@@ -417,7 +417,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50632843",
@@ -435,7 +435,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50625509",
@@ -453,7 +453,7 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50599446",
@@ -471,7 +471,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50589572",
@@ -489,7 +489,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50570289",
@@ -507,7 +507,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50569666",
@@ -525,7 +525,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50554729",
@@ -543,7 +543,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50554515",
@@ -561,7 +561,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50524383",
@@ -579,7 +579,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50528436",
@@ -597,7 +597,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50505151",
@@ -615,7 +615,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50478939",
@@ -633,7 +633,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50441305",
@@ -651,7 +651,7 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50403656",
@@ -669,7 +669,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50390259",
@@ -687,7 +687,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50348317",
@@ -705,7 +705,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50140397",
@@ -723,7 +723,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50122884",
@@ -741,7 +741,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50091775",
@@ -759,7 +759,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:50092347",
@@ -777,7 +777,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49973456",
@@ -795,7 +795,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49973231",
@@ -813,7 +813,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49967652",
@@ -831,7 +831,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49891717",
@@ -849,7 +849,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49822011",
@@ -867,7 +867,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49374905",
@@ -885,7 +885,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49787315",
@@ -903,7 +903,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49774265",
@@ -921,7 +921,7 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49517057",
@@ -939,7 +939,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49699942",
@@ -957,7 +957,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49572023",
@@ -975,7 +975,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49475333",
@@ -993,7 +993,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49409218",
@@ -1011,7 +1011,7 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49265794",
@@ -1029,7 +1029,7 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49185672",
@@ -1047,7 +1047,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49200191",
@@ -1065,7 +1065,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49098347",
@@ -1083,7 +1083,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:49036546",
@@ -1101,7 +1101,7 @@
           "condition": "Excellent",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48917347",
@@ -1119,7 +1119,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48895559",
@@ -1137,7 +1137,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48847213",
@@ -1155,7 +1155,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48836548",
@@ -1173,7 +1173,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48698286",
@@ -1191,7 +1191,7 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48587187",
@@ -1209,7 +1209,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48382305",
@@ -1227,7 +1227,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48471383",
@@ -1245,7 +1245,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48451599",
@@ -1263,7 +1263,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48232660",
@@ -1281,7 +1281,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:48037412",
@@ -1299,7 +1299,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47810009",
@@ -1317,7 +1317,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47635067",
@@ -1335,7 +1335,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47584279",
@@ -1353,7 +1353,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47496770",
@@ -1371,7 +1371,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47480418",
@@ -1389,7 +1389,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:47197794",
@@ -1407,7 +1407,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:46257641",
@@ -1425,7 +1425,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:46108308",
@@ -1443,7 +1443,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:46056428",
@@ -1461,7 +1461,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:45653679",
@@ -1479,7 +1479,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:45414357",
@@ -1497,7 +1497,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:44945939",
@@ -1515,7 +1515,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:44713184",
@@ -1533,7 +1533,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:43862941",
@@ -1551,7 +1551,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:43741100",
@@ -1569,7 +1569,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:40543832",
@@ -1587,7 +1587,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:40584067",
@@ -1605,7 +1605,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:39610570",
@@ -1623,7 +1623,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:39020501",
@@ -1641,7 +1641,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:36137581",
@@ -1659,7 +1659,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:36005412",
@@ -1677,7 +1677,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:32859004",
@@ -1695,7 +1695,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:30625312",
@@ -1713,7 +1713,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:28488050",
@@ -1731,7 +1731,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:28387971",
@@ -1749,7 +1749,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:26254295",
@@ -1767,7 +1767,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:26193526",
@@ -1785,7 +1785,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "c24:25763412",
@@ -1803,7 +1803,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:227669468620",
@@ -1821,7 +1821,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:117570814211",
@@ -1839,7 +1839,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147723321297",
@@ -1857,7 +1857,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:198857910481",
@@ -1875,7 +1875,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:206758043884",
@@ -1893,7 +1893,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:206758027184",
@@ -1911,7 +1911,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:168907016027",
@@ -1929,7 +1929,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:860200936575",
@@ -1947,7 +1947,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:287776607277",
@@ -1965,7 +1965,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:900135603330",
@@ -1983,7 +1983,7 @@
           "condition": "Excellent",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147701305634",
@@ -2001,14 +2001,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147739396656",
           "id": "ebay:147739396656",
           "title": "ROLEX Milgauss Z Blue 116400GV blue Random Number second hand mens",
           "title_origin": "baseline",
-          "price": 14129,
+          "price": 14107,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2019,7 +2019,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:920185900861",
@@ -2037,7 +2037,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:860120329761",
@@ -2055,7 +2055,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:920110126595",
@@ -2073,7 +2073,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:137953869343",
@@ -2091,7 +2091,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:206743334814",
@@ -2109,14 +2109,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:377598794298",
           "id": "ebay:377598794298",
           "title": "Rolex Milgauss Z-Blue Dial 116400GV - 2021",
           "title_origin": "baseline",
-          "price": 14963.13,
+          "price": 14947.92,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2127,7 +2127,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:128182055123",
@@ -2145,14 +2145,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147713535151",
           "id": "ebay:147713535151",
           "title": "ROLEX Milgauss Z Blue 116400GV blue Random Number second hand mens",
           "title_origin": "baseline",
-          "price": 13388,
+          "price": 13367,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2163,7 +2163,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:128110105116",
@@ -2181,7 +2181,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:206743331030",
@@ -2199,7 +2199,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:188692443984",
@@ -2217,7 +2217,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:117196973692",
@@ -2235,7 +2235,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:157908020722",
@@ -2253,7 +2253,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:267657217672",
@@ -2271,7 +2271,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:117081609775",
@@ -2289,7 +2289,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:186822066499",
@@ -2307,7 +2307,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:185844002254",
@@ -2325,7 +2325,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:195290943830",
@@ -2343,7 +2343,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:840248047922",
@@ -2361,7 +2361,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:287814661600",
@@ -2379,7 +2379,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336956049672",
@@ -2397,7 +2397,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:287806226103",
@@ -2415,7 +2415,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:840232493496",
@@ -2433,7 +2433,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:840224831903",
@@ -2451,7 +2451,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:287799541375",
@@ -2469,7 +2469,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:287798452549",
@@ -2487,7 +2487,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:840219258349",
@@ -2505,14 +2505,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:198859719742",
           "id": "ebay:198859719742",
           "title": "Rolex Milgauss 40mm 116400 white rare dial 2011 with box and papers",
           "title_origin": "baseline",
-          "price": 12016.54,
+          "price": 12004.33,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2523,7 +2523,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:840203870688",
@@ -2541,7 +2541,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:801016819982",
@@ -2559,7 +2559,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:267861196670",
@@ -2577,7 +2577,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336919946694",
@@ -2595,7 +2595,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:198810615153",
@@ -2613,7 +2613,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147672557346",
@@ -2631,7 +2631,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:137911546884",
@@ -2649,7 +2649,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:117504194636",
@@ -2667,7 +2667,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:147666256148",
@@ -2685,7 +2685,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:860106907088",
@@ -2703,7 +2703,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:257820780914",
@@ -2721,7 +2721,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336863136869",
@@ -2739,7 +2739,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:920064509429",
@@ -2757,7 +2757,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:278418240197",
@@ -2775,7 +2775,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:327320057450",
@@ -2793,7 +2793,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:800390167098",
@@ -2811,7 +2811,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336526596649",
@@ -2829,7 +2829,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336451758310",
@@ -2847,7 +2847,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:336438291654",
@@ -2865,7 +2865,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:116932957700",
@@ -2883,7 +2883,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:236609234962",
@@ -2901,7 +2901,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:285676153042",
@@ -2919,7 +2919,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:185841507997",
@@ -2937,7 +2937,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:225500644333",
@@ -2955,7 +2955,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:185605759291",
@@ -2973,7 +2973,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "ebay:155049430403",
@@ -2991,7 +2991,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "trf:14027358",
@@ -3009,7 +3009,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "trf:1029393",
@@ -3027,7 +3027,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "trf:14029361",
@@ -3045,7 +3045,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "trf:1026973",
@@ -3063,7 +3063,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         },
         {
           "fingerprint": "trf:1031451",
@@ -3081,7 +3081,907 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-25 08:42 AM EST"
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:940173740124",
+          "id": "ebay:940173740124",
+          "title": "2020 NEW PAPERS Rolex Milgauss Blue Anniversary Green 116400GV Steel Watch Box",
+          "title_origin": "baseline",
+          "price": 14132.05,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/940173740124",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "New",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:158347035930",
+          "id": "ebay:158347035930",
+          "title": "Rolex Milgauss Automatic Blue Dial Stainless Steel Men's Watch 116400GV",
+          "title_origin": "baseline",
+          "price": 16537.5,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/158347035930",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:257808669104",
+          "id": "ebay:257808669104",
+          "title": "Rolex Milgauss 116400GV Blue Dial Green Crystal 40mm Complete Set NEW",
+          "title_origin": "baseline",
+          "price": 18500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/257808669104",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "New",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:277921931449",
+          "id": "ebay:277921931449",
+          "title": "NOS STICKERED 2023 PAPERS Rolex Milgauss BLUE Green 40mm 116400 GV Watch BOX",
+          "title_origin": "baseline",
+          "price": 16823.48,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/277921931449",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "New",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:236702074779",
+          "id": "ebay:236702074779",
+          "title": "ROLEX Stainless Steel 40mm Milgauss Blue Dial 116400GV Box Warranty",
+          "title_origin": "baseline",
+          "price": 12990,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/236702074779",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:168898940179",
+          "id": "ebay:168898940179",
+          "title": "2020 PAPERS Rolex Milgauss 116400GV Blue Green Crystal Stainless Steel 40mm BOX",
+          "title_origin": "baseline",
+          "price": 14299,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/168898940179",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:168672439078",
+          "id": "ebay:168672439078",
+          "title": "2022 Rolex MIlgauss 116400gv Blue Dial SS Oyster With Papers 40mm",
+          "title_origin": "baseline",
+          "price": 15700,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/168672439078",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:147695405267",
+          "id": "ebay:147695405267",
+          "title": "Rolex Milgauss 40mm 116400GV Blue Dial Green Crystal 2017",
+          "title_origin": "baseline",
+          "price": 14399,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/147695405267",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:198838503426",
+          "id": "ebay:198838503426",
+          "title": "Rolex Milgauss 116400GV Watch 40.00 mm Stainless Steel Index Blue Dial",
+          "title_origin": "baseline",
+          "price": 14364,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/198838503426",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:336945401607",
+          "id": "ebay:336945401607",
+          "title": "2014 Rolex Milgauss 116400GV Blue Dial on Oyster Complete",
+          "title_origin": "baseline",
+          "price": 14000,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/336945401607",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:267689709433",
+          "id": "ebay:267689709433",
+          "title": "Rolex Milgauss BLUE Green Stainless Steel 40mm RANDOM SERIAL Oyster 116400 GV",
+          "title_origin": "baseline",
+          "price": 12743.07,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/267689709433",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:801050291551",
+          "id": "ebay:801050291551",
+          "title": "Rolex 116400GV Milgauss 40 mm Blue Index Dial Oyster Bracelet Box & Papers 2022",
+          "title_origin": "baseline",
+          "price": 16500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/801050291551",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:128109609200",
+          "id": "ebay:128109609200",
+          "title": "Pre-owned Rolex Milgauss 40mm Blue Dial Men's Watch 116400GV, 2024 CPO Card Mint",
+          "title_origin": "baseline",
+          "price": 14950,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/128109609200",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "Pre-owned",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:147704933210",
+          "id": "ebay:147704933210",
+          "title": "FULLY STICKERED NEW OLD STOCK Rolex Milgauss GV 40mm 116400gv Green Crystal Blue",
+          "title_origin": "baseline",
+          "price": 18499,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/147704933210",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "New",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:800990853194",
+          "id": "ebay:800990853194",
+          "title": "Rolex 116400GV Milgauss 40 mm Blue Index Dial Oyster Bracelet Box & Papers 2018",
+          "title_origin": "baseline",
+          "price": 15500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/800990853194",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:198585590261",
+          "id": "ebay:198585590261",
+          "title": "Rolex Milgauss 116400GV 2019 Card Green Crystal Blue Dial Men's Watch 40MM",
+          "title_origin": "baseline",
+          "price": 14295,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/198585590261",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:327503985151",
+          "id": "ebay:327503985151",
+          "title": "Rolex Milgauss Blue Dial 40mm Green Crystal Stainless Steel Automatic 116400GV",
+          "title_origin": "baseline",
+          "price": 14395,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/327503985151",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:115760147015",
+          "id": "ebay:115760147015",
+          "title": "Rolex Milgauss 40mm Stainless Steel Blue Dial Automatic Mens Watch 116400GV",
+          "title_origin": "baseline",
+          "price": 18999,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/115760147015",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:389775302496",
+          "id": "ebay:389775302496",
+          "title": "Rolex Milgauss Blue Dial Stainless Steel Smooth Bezel Oyster Bracelet",
+          "title_origin": "baseline",
+          "price": 19995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/389775302496",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:134444254180",
+          "id": "ebay:134444254180",
+          "title": "Rolex Milgauss Blue Dial 116400GV Pre-Owned 2020",
+          "title_origin": "baseline",
+          "price": 14745,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/134444254180",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "Pre-owned",
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287406306694",
+          "id": "ebay:287406306694",
+          "title": "Rolex Milgauss 116400GV Blue Dial 40mm Steel Oyster Box & Card",
+          "title_origin": "baseline",
+          "price": 14500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287406306694",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:801050231039",
+          "id": "ebay:801050231039",
+          "title": "Rolex 116400GV Milgauss 40 mm Blue Index Dial Oyster Bracelet Box & Papers 2017",
+          "title_origin": "baseline",
+          "price": 15500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/801050231039",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:920210605228",
+          "id": "ebay:920210605228",
+          "title": "Rolex 116400GV Milgauss with Blue Dial",
+          "title_origin": "baseline",
+          "price": 17375,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/920210605228",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:147386292421",
+          "id": "ebay:147386292421",
+          "title": "Rolex Milgauss 116400 Blue Dial Orange Hand 40mm Stainless Steel Watch 2021",
+          "title_origin": "baseline",
+          "price": 15500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/147386292421",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287588585491",
+          "id": "ebay:287588585491",
+          "title": "ROLEX Stainless Steel 40mm Milgauss Blue Dial 116400GV Box Warranty 2019",
+          "title_origin": "baseline",
+          "price": 14990,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287588585491",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:257591351215",
+          "id": "ebay:257591351215",
+          "title": "Discontinued Rolex Milgauss Blue Dial Full Set 40mm - 116400GV",
+          "title_origin": "baseline",
+          "price": 15970,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/257591351215",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:387251264445",
+          "id": "ebay:387251264445",
+          "title": "Rolex Milgauss Blue Dial Smooth Bezel 116400GV 2020 Pre Owned",
+          "title_origin": "baseline",
+          "price": 16995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/387251264445",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:117507966322",
+          "id": "ebay:117507966322",
+          "title": "Rolex Milgauss Steel Blue Dial Green Crystal Mens 40mm Watch +Card '21 116400",
+          "title_origin": "baseline",
+          "price": 17650,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/117507966322",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:233986490277",
+          "id": "ebay:233986490277",
+          "title": "Rolex Milgauss 116400GV Green Crystal Blue Dial CPO 2026",
+          "title_origin": "baseline",
+          "price": 13599,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/233986490277",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:236653747999",
+          "id": "ebay:236653747999",
+          "title": "Rolex Milgauss 116400GV Blue Dial Mens Watch Box Papers",
+          "title_origin": "baseline",
+          "price": 18699,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/236653747999",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:387873117801",
+          "id": "ebay:387873117801",
+          "title": "Rolex Milgauss Complete 2023 116400GV Blue Dial Green Crystal Smooth Bezel",
+          "title_origin": "baseline",
+          "price": 19995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/387873117801",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:206545291773",
+          "id": "ebay:206545291773",
+          "title": "Rolex Milgauss 116400GV Stainless Steel Blue Dial (2021)",
+          "title_origin": "baseline",
+          "price": 18500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/206545291773",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:366797170877",
+          "id": "ebay:366797170877",
+          "title": "Rolex Milgauss Steel Blue Dial Green Crystal Mens 40mm Watch +Card '17 116400",
+          "title_origin": "baseline",
+          "price": 14950,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/366797170877",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:267818324748",
+          "id": "ebay:267818324748",
+          "title": "2022 Rolex Milgauss 116400GV Blue Dial Green Crystal 40mm Complete Set",
+          "title_origin": "baseline",
+          "price": 17600,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/267818324748",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:940001511046",
+          "id": "ebay:940001511046",
+          "title": "Rolex Milgauss Steel Green Crystal Blue Dial Mens Watch 116400GV Card",
+          "title_origin": "baseline",
+          "price": 16840,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/940001511046",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:128110298125",
+          "id": "ebay:128110298125",
+          "title": "Rolex Milgauss 40mm Stainless Steel Blue Dial Automatic Watch 2019",
+          "title_origin": "baseline",
+          "price": 17385,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/128110298125",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:336589782983",
+          "id": "ebay:336589782983",
+          "title": "Rolex 116400GV Milgauss 40mm Steel Blue Green Crystal Automatic Watch",
+          "title_origin": "baseline",
+          "price": 16985,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/336589782983",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:840243167793",
+          "id": "ebay:840243167793",
+          "title": "ROLEX Milgauss 116400GV Blue Dial Automatic 40 mm Men's Watch",
+          "title_origin": "baseline",
+          "price": 16750,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/840243167793",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:374687554705",
+          "id": "ebay:374687554705",
+          "title": "Rolex Milgauss DISCONTINUED 40mm, Blue Dial, Oyster 116400GV-0002 Mint 2022",
+          "title_origin": "baseline",
+          "price": 18900,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/374687554705",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:387969134628",
+          "id": "ebay:387969134628",
+          "title": "Rolex Milgauss Blue Mint Index Dial Stainless Steel Smooth Bezel Oyster Bracelet",
+          "title_origin": "baseline",
+          "price": 16995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/387969134628",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:388072681497",
+          "id": "ebay:388072681497",
+          "title": "Rolex Milgauss 2020 Blue Dial Smooth Bezel Oyster Bracelet Stainless Steel",
+          "title_origin": "baseline",
+          "price": 16995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/388072681497",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:388923043863",
+          "id": "ebay:388923043863",
+          "title": "Rolex Milgauss Blue Dial Stainless Steel Smooth Bezel Oyster Bracelet",
+          "title_origin": "baseline",
+          "price": 16995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/388923043863",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:388028447411",
+          "id": "ebay:388028447411",
+          "title": "Rolex Milgauss Blue Mint Index Dial Stainless Steel Smooth Bezel Oyster Bracelet",
+          "title_origin": "baseline",
+          "price": 16995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/388028447411",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:387875694252",
+          "id": "ebay:387875694252",
+          "title": "Rolex Milgauss Blue Dial Smooth Bezel Oyster Bracelet Stainless Steel 2021",
+          "title_origin": "baseline",
+          "price": 19995,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/387875694252",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:840235691474",
+          "id": "ebay:840235691474",
+          "title": "Rolex Milgauss Full Sticker 116400GV Blue Dial Automatic 40 mm Men's Watch",
+          "title_origin": "baseline",
+          "price": 19130,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/840235691474",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287794685431",
+          "id": "ebay:287794685431",
+          "title": "Rolex Milgauss Full Sticker 116400GV Automatic 40mm Blue Dial #TSW2287",
+          "title_origin": "baseline",
+          "price": 19858.58,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287794685431",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287793101368",
+          "id": "ebay:287793101368",
+          "title": "ROLEX Milgauss 116400GV 40mm Stainless Steel Blue Dial Automatic Watch #OKW7390",
+          "title_origin": "baseline",
+          "price": 16768.81,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287793101368",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:840158872428",
+          "id": "ebay:840158872428",
+          "title": "Rolex Milgauss Magnetic-Resistant 116400GV Blue / Blue TO331112519",
+          "title_origin": "baseline",
+          "price": 16830,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/840158872428",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:307262472116",
+          "id": "ebay:307262472116",
+          "title": "Rolex Milgauss Stainless Steel Blue Dial 40mm 116400GV Full Set",
+          "title_origin": "baseline",
+          "price": 15000,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/307262472116",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
+        },
+        {
+          "fingerprint": "ebay:960347456020",
+          "id": "ebay:960347456020",
+          "title": "Rolex Milgauss - White Orange - 40mm - 116400 - Full Set Serviced - V Serial",
+          "title_origin": "baseline",
+          "price": 13500,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/960347456020",
+          "dial": "White",
+          "reference": "116400",
+          "variant": "white",
+          "condition": null,
+          "location": null,
+          "notes": null,
+          "last_seen_et": "2026-12-26 09:00 AM EST"
         }
       ]
     }
@@ -3091,7 +3991,7 @@
     "sku": "H1AA5",
     "length": "16.4ft / 5m",
     "ceiling_usd": 100,
-    "last_poll_et": "2026-12-25 08:42 AM EST",
+    "last_poll_et": "2026-12-26 09:00 AM EST",
     "sources": [
       {
         "id": "amazon",
