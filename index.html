@@ -361,6 +361,33 @@ body.govee-mode #goveePanel{display:block}
   .snap-note { line-height: 1.45; }
   .snap-links { list-style: none; padding: 8px 0 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; }
   .snap-links a { color: inherit; }
+
+/* Editable Vegas plan */
+#vegasTemplate [hidden]{display:none!important}
+#vegasTemplate .vte-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+#vegasTemplate .vte-toggle{border-color:#c3ccd6;background:#c3ccd6;color:#0b0f0e;font-weight:800}
+#vegasTemplate .vte-hint,#vegasTemplate .vte-info{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+#vegasTemplate .vte-unlocked [data-vte]{outline:1px dashed rgba(195,204,214,.38);outline-offset:2px;border-radius:4px;cursor:text;overflow-wrap:anywhere;min-height:1.4em;white-space:pre-wrap;-webkit-user-select:text;user-select:text}
+#vegasTemplate .vte-unlocked .vt-month > span[data-vte]{display:inline-block;max-width:100%;vertical-align:middle;margin:2px 0}
+#vegasTemplate .vte-unlocked [data-vte]:focus{outline:2px solid #e3eaf0;background:rgba(195,204,214,.08)}
+#vegasTemplate [data-vte]:not([contenteditable]){white-space:pre-line}
+#vegasTemplate #vegasPersonalNotes:empty:before{content:attr(data-placeholder);color:var(--muted)}
+#vegasTemplate .vte-notes{margin-top:10px;font-size:13.5px}
+#vegasTemplate .vte-notes h4{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#c3ccd6;font-weight:800;margin:0 0 6px}
+#vegasTemplate .vte-notes p{margin:0;min-height:44px}
+#vegasTemplate .vte-confirm{border:1px solid #59616b;border-radius:10px;padding:10px;margin:8px 0;font-size:13.5px}
+#vegasTemplate .vte-confirm p{margin:0 0 8px}
+#vegasTemplate .vte-confirm .btn{margin:2px 0}
+#vegasTemplate .vte-custom{flex:1 0 100%;min-width:0;margin-top:6px;padding:12px;border:1px solid #3a424c;border-radius:12px;background:var(--card)}
+#vegasTemplate .vte-custom-title{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#c3ccd6;font-weight:800;margin-bottom:10px}
+#vegasTemplate .vte-date-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:8px}
+#vegasTemplate .vte-date-grid input{display:block;min-width:0;max-width:100%;padding:6px;font-size:16px}
+#vegasTemplate .vte-plan{margin-bottom:8px}
+#vegasTemplate .vte-plan select{min-width:0;max-width:100%}
+#vegasTemplate .vte-custom .vte-controls{margin-bottom:0}
+#vegasTemplate .vte-custom .btn.vt-primary{background:#c3ccd6;border-color:#c3ccd6;color:#0b0f0e;font-weight:800}
+#vegasTemplate .vte-error{color:#ffb4ae;font-size:13px;margin:6px 0}
+@media(max-width:350px){#vegasTemplate .vte-date-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -3420,8 +3447,13 @@ var VEGAS_APRIL_NOTES = [
   'Shows: Penn & Teller at Rio plays Thu–Sun in April (incl. Sun Apr 11). Mötley Crüe at Caesars Palace Apr 2–3. John Mayer at Sphere Apr 8, 10, 11, 15, 17, 18, 28, 30.',
   'Optional day trip: Grand Canyon Helicopter Day-Trip — budget ~$1,000–$1,300 for two.'
 ].join('\n');
-function vegasNotesFor(b) { return b && b.dataset.month === 'apr' ? VEGAS_APRIL_NOTES : VEGAS_NOTES; }
+var vegasEditor = null;
+function vegasNotesFor(b) {
+  if (vegasEditor) return vegasEditor.notes(b);
+  return b && b.dataset.month === 'apr' ? VEGAS_APRIL_NOTES : VEGAS_NOTES;
+}
 function vegasLogged(trips, start, end) {
+  if (vegasEditor) return vegasEditor.logged(trips, start, end);
   return trips.some(function (t) { return t.destination === VEGAS_DEST && t.startDate === start && t.endDate === end; });
 }
 function renderVegasTemplate() {
@@ -3433,6 +3465,7 @@ function renderVegasTemplate() {
     if (!b.dataset.label) b.dataset.label = b.textContent;
     b.textContent = done ? '✓ Logged · ' + b.dataset.label.replace(/^＋ /, '') : b.dataset.label;
   });
+  if (vegasEditor) vegasEditor.refresh();
 }
 function bindVegasTemplate() {
   var box = $('vegasTplActions'); if (!box) return;
@@ -3440,7 +3473,7 @@ function bindVegasTemplate() {
     var b = ev.target.closest('[data-vegas]'); if (!b) return;
     var start = b.dataset.start, end = b.dataset.end;
     if (b.dataset.vegas === 'fill') {
-      $('tripDest').value = VEGAS_DEST; $('tripStart').value = start; $('tripEnd').value = end;
+      $('tripDest').value = vegasEditor ? vegasEditor.destination() : VEGAS_DEST; $('tripStart').value = start; $('tripEnd').value = end;
       $('tripStatus').value = 'planned'; $('tripNotes').value = vegasNotesFor(b); tripErr('');
       if ($('tripForm').scrollIntoView) $('tripForm').scrollIntoView({ behavior: 'smooth', block: 'start' });
       toast('Template loaded into the form — review and tap Add Trip');
@@ -3448,10 +3481,10 @@ function bindVegasTemplate() {
     }
     var trips = loadTrips();
     if (vegasLogged(trips, start, end)) { toast('This Vegas template trip is already logged'); return; }
-    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: VEGAS_DEST, startDate: start, endDate: end, status: 'planned', notes: vegasNotesFor(b), createdAt: Date.now() });
+    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: vegasEditor ? vegasEditor.destination() : VEGAS_DEST, startDate: start, endDate: end, status: 'planned', notes: vegasNotesFor(b), createdAt: Date.now() });
     saveTrips(trips);
     renderTrips();
-    toast('Logged: ' + VEGAS_DEST);
+    toast('Logged: ' + (vegasEditor ? vegasEditor.destination() : VEGAS_DEST));
   });
 }
 function initTrips() {
@@ -3657,6 +3690,399 @@ function initGovee() {
 
 initGovee();
 
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { initVegasPlan(); });
+else initVegasPlan();
+/* ======================= Editable Vegas plan ======================= */
+function initVegasPlan() {
+  var card = $('vegasTemplate'), actions = $('vegasTplActions');
+  if (!card || !actions) return;
+  var KEY = 'milgauss_vegas_editor_v1';
+  var state = { unlocked: true, edits: {}, start: '', end: '', month: 'auto' };
+
+  function loadState() {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+    state = {
+      unlocked: s && typeof s.unlocked === 'boolean' ? s.unlocked : true,
+      edits: s && s.edits && typeof s.edits === 'object' && !Array.isArray(s.edits) ? s.edits : {},
+      start: s && validYmd(s.start) ? s.start : '',
+      end: s && validYmd(s.end) ? s.end : '',
+      month: s && (s.month === 'mar' || s.month === 'apr') ? s.month : 'auto'
+    };
+  }
+  loadState();
+
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  var controls = el('div', { 'class': 'vte-controls' });
+  var toggle = el('button', { type: 'button', 'class': 'btn vte-toggle', id: 'vegasLockToggle' });
+  var reset = el('button', { type: 'button', 'class': 'btn', id: 'vegasReset' }, 'Reset to original');
+  controls.appendChild(toggle); controls.appendChild(reset);
+
+  var hint = el('div', { 'class': 'vte-hint', id: 'vegasEditStatus', role: 'status', 'aria-live': 'polite' });
+  var confirmBox = el('div', { 'class': 'vte-confirm', hidden: '' });
+  confirmBox.appendChild(el('p', {}, 'Restore the original plan and clear your edits and custom dates on this device? Trips you already logged will stay.'));
+  var resetYes = el('button', { type: 'button', 'class': 'btn', id: 'vegasResetYes' }, 'Restore original');
+  var resetNo = el('button', { type: 'button', 'class': 'btn' }, 'Cancel');
+  confirmBox.appendChild(resetYes); confirmBox.appendChild(document.createTextNode(' ')); confirmBox.appendChild(resetNo);
+  var title = $('vegasTplTitle');
+  title.insertAdjacentElement('afterend', confirmBox);
+  title.insertAdjacentElement('afterend', hint);
+  title.insertAdjacentElement('beforebegin', controls);
+
+  function persist() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(state));
+      hint.textContent = state.unlocked ? 'Tap any outlined text to edit. Changes save automatically on this device.' : '';
+      hint.hidden = !state.unlocked;
+      return true;
+    } catch (e) {
+      hint.hidden = false;
+      hint.textContent = 'Could not save this plan on this device (storage unavailable).';
+      return false;
+    }
+  }
+
+  // Split month labels so the option badge and month can be edited separately.
+  Array.prototype.forEach.call(card.querySelectorAll('.vt-month'), function (p) {
+    var rest = el('span', { 'class': 'vte-month-text' });
+    Array.prototype.slice.call(p.childNodes).forEach(function (n) {
+      if (!(n.nodeType === 1 && n.classList.contains('vt-opt'))) rest.appendChild(n);
+    });
+    p.appendChild(rest);
+  });
+
+  var notes = el('section', { 'class': 'vt-sec vte-notes' });
+  notes.appendChild(el('h4', {}, 'Personal notes'));
+  var notesText = el('p', { id: 'vegasPersonalNotes', 'data-placeholder': 'Add your own notes here…' });
+  notes.appendChild(notesText);
+  actions.parentNode.insertBefore(notes, actions);
+
+  var ALLOWED = { B: 1, STRONG: 1, SPAN: 1, DIV: 1, BR: 1, EM: 1, I: 1, SMALL: 1, P: 1 };
+  function serialize(node) {
+    return Array.prototype.map.call(node.childNodes, function (n) {
+      if (n.nodeType === 3) return n.nodeValue;
+      if (n.nodeType !== 1) return '';
+      if (ALLOWED[n.tagName]) return { t: n.tagName.toLowerCase(), c: n.getAttribute('class') || '', k: serialize(n) };
+      return { t: 'span', c: '', k: serialize(n) };
+    });
+  }
+  function deserialize(nodes, parent, depth) {
+    if (!Array.isArray(nodes) || depth > 20) return;
+    nodes.forEach(function (n) {
+      if (typeof n === 'string') { parent.appendChild(document.createTextNode(n)); return; }
+      if (!n || typeof n !== 'object' || typeof n.t !== 'string' || !ALLOWED[n.t.toUpperCase()]) return;
+      var child = document.createElement(n.t);
+      if (typeof n.c === 'string' && /^[a-zA-Z0-9_ -]*$/.test(n.c) && n.c) child.setAttribute('class', n.c);
+      if (n.t !== 'br') deserialize(n.k, child, depth + 1);
+      parent.appendChild(child);
+    });
+  }
+  function plain(node) {
+    var out = '';
+    Array.prototype.forEach.call(node.childNodes, function (n) {
+      if (n.nodeType === 3) out += n.nodeValue;
+      else if (n.nodeType === 1) {
+        if (n.tagName === 'BR') out += '\n';
+        else {
+          var block = n.tagName === 'DIV' || n.tagName === 'P' || n.classList.contains('sub');
+          out += (block && out ? '\n' : '') + plain(n);
+        }
+      }
+    });
+    return out;
+  }
+
+  var fields = [];
+  var candidates = Array.prototype.slice.call(card.querySelectorAll('#vegasTplTitle, .vt-month > span, .vt-scope, .verdict p, .verdict h4, h4, li, th, td, .gc-flag, .gc-meta > span, #vegasPersonalNotes'));
+  var used = {};
+  candidates.forEach(function (e) {
+    if (!card.contains(e) || e.closest('#vegasTplActions, .vte-controls, .vte-confirm') || e.classList.contains('vt-month')) return;
+    if (candidates.some(function (other) { return other !== e && other.contains(e) && other.tagName !== 'ARTICLE' && !other.classList.contains('vt-month'); })) return;
+    if (fields.some(function (f) { return f.el === e; })) return;
+    var lockedNodes = serialize(e);
+    var base = (e.id || e.tagName.toLowerCase()) + ':' + plain(e).trim().slice(0, 100);
+    used[base] = (used[base] || 0) + 1;
+    var key = base + ':' + used[base];
+    var f = { el: e, key: key, locked: lockedNodes, unlocked: lockedNodes };
+    fields.push(f);
+    e.setAttribute('data-vte', String(fields.length - 1));
+  });
+
+  function makeNeutral(f, replacements) {
+    var holder = document.createElement('div');
+    deserialize(f.locked, holder, 0);
+    var walker = document.createTreeWalker(holder, NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = walker.nextNode())) {
+      replacements.forEach(function (r) { n.nodeValue = n.nodeValue.split(r[0]).join(r[1]); });
+    }
+    f.unlocked = serialize(holder);
+  }
+  fields.forEach(function (f) {
+    if (f.el === title) makeNeutral(f, [['Locked-In 3-Night Las Vegas Template', '3-Night Las Vegas Plan']]);
+    else if (f.el.matches('.vt-opt.o1')) makeNeutral(f, [['Option 1 · Locked-in primary', 'Option 1 · Primary']]);
+    else if (f.el.closest('#monthVerdict')) makeNeutral(f, [['The locked-in March plan', 'The March plan']]);
+  });
+
+  function hasEdit(f) { return Object.prototype.hasOwnProperty.call(state.edits, f.key) && Array.isArray(state.edits[f.key]); }
+  function show(f) {
+    f.el.textContent = '';
+    deserialize(hasEdit(f) ? state.edits[f.key] : (state.unlocked ? f.unlocked : f.locked), f.el, 0);
+  }
+  function equivalent(a, b) { return JSON.stringify(a).replace(/\\u00a0/g, ' ') === JSON.stringify(b).replace(/\\u00a0/g, ' '); }
+  function coalesce(nodes) {
+    var out = [];
+    nodes.forEach(function (n) {
+      if (typeof n === 'string') {
+        if (!n) return;
+        if (out.length && typeof out[out.length - 1] === 'string') out[out.length - 1] += n;
+        else out.push(n);
+      } else out.push({ t: n.t, c: n.c, k: coalesce(n.k || []) });
+    });
+    return out;
+  }
+  function record(f) {
+    if (!state.unlocked) return;
+    var value = coalesce(serialize(f.el));
+    if (equivalent(value, coalesce(state.unlocked ? f.unlocked : f.locked))) delete state.edits[f.key];
+    else state.edits[f.key] = value;
+    persist();
+  }
+  function fieldFor(target) {
+    var e = target && target.closest ? target.closest('[data-vte]') : null;
+    if (!e || !card.contains(e)) return null;
+    return fields[Number(e.getAttribute('data-vte'))] || null;
+  }
+
+  card.addEventListener('input', function (ev) { var f = fieldFor(ev.target); if (f) record(f); });
+  card.addEventListener('compositionend', function (ev) { var f = fieldFor(ev.target); if (f) record(f); });
+  card.addEventListener('beforeinput', function (ev) {
+    var f = fieldFor(ev.target); if (!f || !state.unlocked) return;
+    if (ev.inputType === 'insertParagraph' || ev.inputType === 'insertLineBreak') {
+      ev.preventDefault();
+      insertText('\n');
+    }
+  });
+  function insertText(text) {
+    var sel = window.getSelection();
+    if (!sel || !sel.rangeCount) return;
+    var range = sel.getRangeAt(0);
+    range.deleteContents();
+    var frag = document.createDocumentFragment();
+    var parts = text.split('\n');
+    parts.forEach(function (part, i) {
+      if (i) frag.appendChild(document.createElement('br'));
+      if (part) frag.appendChild(document.createTextNode(part));
+    });
+    var last = frag.lastChild;
+    if (last && last.nodeName === 'BR') {
+      frag.appendChild(document.createTextNode('\u00a0'));
+      last = frag.lastChild;
+    }
+    range.insertNode(frag);
+    if (last) { range.setStartAfter(last); range.collapse(true); }
+    sel.removeAllRanges(); sel.addRange(range);
+    var f = fieldFor(range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement);
+    if (f) record(f);
+  }
+  card.addEventListener('paste', function (ev) {
+    var f = fieldFor(ev.target); if (!f) return;
+    ev.preventDefault();
+    if (!state.unlocked) return;
+    var text = ev.clipboardData ? ev.clipboardData.getData('text/plain') : '';
+    if (text) insertText(text.replace(/\r\n?/g, '\n'));
+  });
+  card.addEventListener('drop', function (ev) {
+    if (fieldFor(ev.target)) ev.preventDefault();
+  });
+
+  var custom = el('div', { 'class': 'vte-custom', id: 'vegasCustomDates' });
+  custom.innerHTML =
+    '<div class="vte-custom-title">Log with your own dates</div>' +
+    '<div class="vte-date-grid">' +
+      '<label class="trip-field">Start date<input type="date" id="vegasCustomStart"></label>' +
+      '<label class="trip-field">End date<input type="date" id="vegasCustomEnd"></label>' +
+    '</div>' +
+    '<label class="trip-field vte-plan">Use details from<select id="vegasCustomPlan">' +
+      '<option value="auto">Automatic (April dates use the April plan)</option>' +
+      '<option value="mar">Option 1 · March plan</option>' +
+      '<option value="apr">Option 2 · April plan</option>' +
+    '</select></label>' +
+    '<div class="vte-info" id="vegasCustomInfo" aria-live="polite"></div>' +
+    '<div class="vte-error" id="vegasCustomError" role="alert" hidden></div>' +
+    '<div class="vte-controls"><button type="button" class="btn vt-primary" id="vegasCustomLog">＋ Log custom dates</button>' +
+    '<button type="button" class="btn" id="vegasCustomFill">Use custom dates in form</button></div>';
+  actions.appendChild(custom);
+  var startInput = $('vegasCustomStart'), endInput = $('vegasCustomEnd'), planInput = $('vegasCustomPlan');
+
+  var hotelField = fields.filter(function (f) { return f.el.closest('.vt-sec') && f.el.tagName === 'LI' && f.el.closest('.vt-grid'); })[0];
+  function destination() {
+    if (hotelField && hasEdit(hotelField)) {
+      var hotel = plain(hotelField.el).split(/[—\n]/)[0].trim();
+      return hotel ? ('Las Vegas (' + hotel + ')').slice(0, 120) : 'Las Vegas';
+    }
+    return VEGAS_DEST;
+  }
+  function isApril(month) { return month === 'apr' || (month === 'auto' && state.start.slice(5, 7) === '04'); }
+  function notesFor(april) {
+    var base = april ? VEGAS_APRIL_NOTES : VEGAS_NOTES;
+    if (state.unlocked) base = base.replace(/^Locked-in 3-night Las Vegas template/, '3-night Las Vegas plan');
+    var changes = [];
+    fields.forEach(function (f) {
+      if (!hasEdit(f)) return;
+      var value = plain(f.el).trim();
+      if (f.el === notesText) {
+        if (value) changes.push('Personal notes: ' + value);
+      } else {
+        var section = f.el.closest('.vt-sec, #gcDayTrip, #monthVerdict, #aprilOption');
+        var heading = section && section.querySelector('h4');
+        var label = f.el.tagName === 'H4' ? 'Heading' : (heading ? plain(heading).trim() : 'Plan');
+        changes.push(label + ': ' + (value || '(cleared)'));
+      }
+    });
+    if (!changes.length) return base;
+    return base + '\n\nMy plan edits:\n' + changes.join('\n');
+  }
+  function logged(trips, start, end) {
+    var dest = destination();
+    return trips.some(function (t) {
+      return (t.destination === VEGAS_DEST || t.destination === dest) && t.startDate === start && t.endDate === end;
+    });
+  }
+  function error(msg) {
+    var e = $('vegasCustomError');
+    e.textContent = msg || ''; e.hidden = !msg;
+  }
+  function validate() {
+    var s = startInput.value, e = endInput.value;
+    if (!validYmd(s) || !validYmd(e)) return 'Choose both a start date and an end date.';
+    if (e < s) return 'End date cannot be before the start date.';
+    return '';
+  }
+  function refreshCustom() {
+    var msg = '';
+    if (validYmd(startInput.value) && validYmd(endInput.value) && endInput.value >= startInput.value) {
+      var n = daysBetween(ymdToDate(startInput.value), ymdToDate(endInput.value));
+      msg = n + (n === 1 ? ' night' : ' nights') + ' · ' + tripDateRange({ startDate: startInput.value, endDate: endInput.value });
+      if (logged(loadTrips(), startInput.value, endInput.value)) msg += ' · Already logged';
+      if (n !== 3) msg += ' · Plan prices are for 3 nights; adjust them if needed.';
+    }
+    $('vegasCustomInfo').textContent = msg;
+  }
+  function dateChanged(ev) {
+    // Suggest a three-night stay when only the start date has been selected.
+    if (ev.target === startInput && validYmd(startInput.value) && !endInput.value) {
+      var d = ymdToDate(startInput.value); d.setDate(d.getDate() + 3);
+      endInput.value = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+    state.start = validYmd(startInput.value) ? startInput.value : '';
+    state.end = validYmd(endInput.value) ? endInput.value : '';
+    state.month = planInput.value;
+    persist(); error(''); refreshCustom();
+  }
+  custom.addEventListener('change', dateChanged);
+  custom.addEventListener('input', function (ev) { if (ev.target === startInput || ev.target === endInput) dateChanged(ev); });
+
+  function customAction(fill) {
+    if (!state.unlocked) return;
+    var msg = validate();
+    if (msg) { error(msg); return; }
+    error('');
+    var start = startInput.value, end = endInput.value;
+    var dest = destination(), text = notesFor(isApril(planInput.value));
+    if (fill) {
+      $('tripDest').value = dest; $('tripStart').value = start; $('tripEnd').value = end;
+      $('tripStatus').value = 'planned'; $('tripNotes').value = text; tripErr('');
+      if ($('tripForm').scrollIntoView) $('tripForm').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      toast('Plan loaded into the form — review and tap Add Trip');
+      return;
+    }
+    var trips = loadTrips();
+    if (logged(trips, start, end)) { error('This Vegas trip is already logged for these dates.'); return; }
+    trips.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7), destination: dest, startDate: start, endDate: end, status: 'planned', notes: text, createdAt: Date.now() });
+    saveTrips(trips); renderTrips(); refreshCustom();
+    toast('Logged: ' + dest);
+  }
+  $('vegasCustomLog').addEventListener('click', function () { customAction(false); });
+  $('vegasCustomFill').addEventListener('click', function () { customAction(true); });
+
+  var dealNote = document.querySelector('#dealSources .ds-note');
+  var dealText = null;
+  if (dealNote) {
+    Array.prototype.forEach.call(dealNote.childNodes, function (n) {
+      if (n.nodeType === 3 && n.nodeValue.indexOf('the locked-in template') >= 0) dealText = n;
+    });
+  }
+
+  function apply() {
+    card.classList.toggle('vte-unlocked', state.unlocked);
+    card.querySelector('.vt-lock').textContent = state.unlocked ? '🔓 Unlocked' : '🔒 Locked-in';
+    toggle.textContent = state.unlocked ? '🔒 Lock' : '🔓 Unlock';
+    toggle.setAttribute('aria-label', state.unlocked ? 'Lock Las Vegas plan' : 'Unlock Las Vegas plan');
+    reset.hidden = !state.unlocked;
+    custom.hidden = !state.unlocked;
+    confirmBox.hidden = true;
+    fields.forEach(function (f) {
+      show(f);
+      if (state.unlocked) {
+        f.el.setAttribute('contenteditable', 'true');
+        f.el.setAttribute('role', 'textbox');
+        f.el.setAttribute('aria-multiline', 'true');
+        f.el.setAttribute('tabindex', '0');
+      } else {
+        f.el.removeAttribute('contenteditable');
+        f.el.removeAttribute('role');
+        f.el.removeAttribute('aria-multiline');
+        f.el.removeAttribute('tabindex');
+      }
+    });
+    notes.hidden = !state.unlocked && !plain(notesText).trim();
+    startInput.value = state.start; endInput.value = state.end; planInput.value = state.month;
+    if (dealText) dealText.nodeValue = state.unlocked
+      ? dealText.nodeValue.replace('the locked-in template', 'the Las Vegas plan')
+      : dealText.nodeValue.replace('the Las Vegas plan', 'the locked-in template');
+    hint.textContent = state.unlocked ? 'Tap any outlined text to edit. Changes save automatically on this device.' : '';
+    hint.hidden = !state.unlocked;
+    error('');
+    refreshCustom();
+  }
+
+  toggle.addEventListener('click', function () {
+    if (state.unlocked) {
+      var active = fieldFor(document.activeElement);
+      if (active) { record(active); active.el.blur(); }
+    }
+    state.unlocked = !state.unlocked;
+    apply(); persist();
+    renderVegasTemplate();
+  });
+  reset.addEventListener('click', function () { if (state.unlocked) { confirmBox.hidden = false; resetYes.focus(); } });
+  resetNo.addEventListener('click', function () { confirmBox.hidden = true; reset.focus(); });
+  resetYes.addEventListener('click', function () {
+    if (!state.unlocked) return;
+    state.edits = {}; state.start = ''; state.end = ''; state.month = 'auto';
+    apply(); persist(); renderVegasTemplate();
+    toast('Las Vegas plan restored to original');
+  });
+  window.addEventListener('storage', function (ev) {
+    if (ev.key === KEY) { loadState(); apply(); renderVegasTemplate(); }
+  });
+
+  vegasEditor = {
+    destination: destination,
+    notes: function (b) { return notesFor(!!b && b.dataset.month === 'apr'); },
+    logged: logged,
+    refresh: refreshCustom
+  };
+  // Persist the initial unlocked choice once, using only the new key.
+  apply(); persist();
+  renderVegasTemplate();
+}
 /* Expose for automated verification */
 window.WatchTracker = {
   WATCH_IDS: WATCH_IDS, refresh: refreshActive, refreshWatch: refreshWatch, markAllSeen: markAllSeen, endVisit: endVisit,
