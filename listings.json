@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-31 09:13 AM EST",
+  "generated_at_et": "2027-01-01 08:46 AM EST",
   "watches": {
     "milgauss": {
-      "last_poll_et": "2026-12-31 09:13 AM EST",
+      "last_poll_et": "2027-01-01 08:46 AM EST",
       "models": {
         "zblue": {
           "label": "Z-Blue 116400GV",
@@ -85,7 +85,7 @@
           "id": "c24:50617702",
           "title": "Milgauss Gv Stainless Steel  Z Blue",
           "title_origin": "baseline",
-          "price": 13602,
+          "price": 13611,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -96,14 +96,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50589074",
           "id": "c24:50589074",
           "title": "Rolex Milgauss Z Blue 116400Gv Blue Random Number Used Mens",
           "title_origin": "baseline",
-          "price": 14537,
+          "price": 14530,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -114,14 +114,14 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50535685",
           "id": "c24:50535685",
           "title": "116400GV | Near Mint | Z-Blue Sunburst Dial | Box and Papers",
           "title_origin": "baseline",
-          "price": 14555,
+          "price": 14539,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -132,14 +132,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50519673",
           "id": "c24:50519673",
           "title": "Z-Blue Dial - full set - Unworn",
           "title_origin": "baseline",
-          "price": 19443,
+          "price": 19421,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -150,7 +150,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50464269",
@@ -168,7 +168,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50433225",
@@ -186,14 +186,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:50015740",
           "id": "c24:50015740",
           "title": "Oyster Perpetual Milgauss Ref. 116400 (Z-Blue Dial )",
           "title_origin": "baseline",
-          "price": 12087,
+          "price": 12026,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -204,14 +204,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "c24:49897444",
           "id": "c24:49897444",
           "title": "Z Blue",
           "title_origin": "baseline",
-          "price": 12871,
+          "price": 12857,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -222,14 +222,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 09:00 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:49803919",
           "id": "c24:49803919",
           "title": "Milgauss Z Blue Dial 116400Gv",
           "title_origin": "baseline",
-          "price": 14253,
+          "price": 14262,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -240,7 +240,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49525264",
@@ -258,7 +258,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48582949",
@@ -276,14 +276,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:47986849",
           "id": "c24:47986849",
           "title": "Z-Blue",
           "title_origin": "baseline",
-          "price": 14312,
+          "price": 14321,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -294,7 +294,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:47588010",
@@ -312,7 +312,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:46555416",
@@ -330,7 +330,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:46229727",
@@ -348,7 +348,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:45252160",
@@ -366,7 +366,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:45406455",
@@ -384,14 +384,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:43309910",
           "id": "c24:43309910",
           "title": "Milgauss Z Blue Random Number 116400Gv Protective Seal Included",
           "title_origin": "baseline",
-          "price": 16800,
+          "price": 16793,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -402,14 +402,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:40603187",
           "id": "c24:40603187",
           "title": "Z Blue",
           "title_origin": "baseline",
-          "price": 12980,
+          "price": 12965,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -420,14 +420,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 09:00 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:39204447",
           "id": "c24:39204447",
           "title": "116400GV Z Blue",
           "title_origin": "baseline",
-          "price": 13577,
+          "price": 13562,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -438,14 +438,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:36137717",
           "id": "c24:36137717",
           "title": "Rolex Milgauss Diamonds Gv Z Blue   Custom Diamond Set Pave Bezel   Iced Out",
           "title_origin": "baseline",
-          "price": 22998,
+          "price": 22974,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -456,7 +456,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:35724899",
@@ -474,14 +474,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:15481447",
           "id": "c24:15481447",
           "title": "Z BLUE",
           "title_origin": "baseline",
-          "price": 13023,
+          "price": 13009,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -492,14 +492,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:50632843",
           "id": "c24:50632843",
           "title": "white 116400",
           "title_origin": "baseline",
-          "price": 11037,
+          "price": 11032,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -510,14 +510,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50625509",
           "id": "c24:50625509",
           "title": "116400 Automatic 2015 Steel Very good",
           "title_origin": "baseline",
-          "price": 9712,
+          "price": 9707,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -528,7 +528,7 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50599446",
@@ -546,14 +546,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:50589572",
           "id": "c24:50589572",
           "title": "Oyster Perpetual Milgauss Ref.116400 2017 LC EU Full Set sehr gut Vintage Milgauss Stahl Oyster Armband",
           "title_origin": "baseline",
-          "price": 9667,
+          "price": 9656,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -564,14 +564,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50569666",
           "id": "c24:50569666",
           "title": "116400 2009 Blanc full set",
           "title_origin": "baseline",
-          "price": 12218,
+          "price": 12206,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -582,14 +582,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50554729",
           "id": "c24:50554729",
           "title": "116400 white dial",
           "title_origin": "baseline",
-          "price": 9638,
+          "price": 9666,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -600,14 +600,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50554515",
           "id": "c24:50554515",
           "title": "116400 - Serviced by Rolex - 2 Year Official Warranty",
           "title_origin": "baseline",
-          "price": 12691,
+          "price": 12699,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -618,7 +618,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50528436",
@@ -636,14 +636,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:50505151",
           "id": "c24:50505151",
           "title": "Index orange",
           "title_origin": "baseline",
-          "price": 10558,
+          "price": 10546,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -654,14 +654,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50478939",
           "id": "c24:50478939",
           "title": "116400 Automatic Steel Good",
           "title_origin": "baseline",
-          "price": 11226,
+          "price": 11221,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -672,14 +672,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50441305",
           "id": "c24:50441305",
           "title": "116400 Automatic Steel Very good",
           "title_origin": "baseline",
-          "price": 11069,
+          "price": 11025,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -690,14 +690,14 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:50403656",
           "id": "c24:50403656",
           "title": "40mm 116400 white rare dial 2011 with box and papers Orange hands Discontinued",
           "title_origin": "baseline",
-          "price": 11648,
+          "price": 11656,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -708,14 +708,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50390259",
           "id": "c24:50390259",
           "title": "40 Ref. 116400 White Dial Edelstahl 2010 Full Set LC100",
           "title_origin": "baseline",
-          "price": 10916,
+          "price": 10904,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -726,7 +726,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50348317",
@@ -744,14 +744,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50140397",
           "id": "c24:50140397",
           "title": "Full Set nur 2-3x getragen",
           "title_origin": "baseline",
-          "price": 10753,
+          "price": 10741,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -762,7 +762,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50122884",
@@ -780,14 +780,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:50091775",
           "id": "c24:50091775",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 9667,
+          "price": 9656,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -798,14 +798,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:50092347",
           "id": "c24:50092347",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11712,
+          "price": 11739,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -816,7 +816,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "c24:49973456",
@@ -834,7 +834,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49973231",
@@ -852,14 +852,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49967652",
           "id": "c24:49967652",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 9340,
+          "price": 9330,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -870,7 +870,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49891717",
@@ -888,14 +888,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49822011",
           "id": "c24:49822011",
           "title": "White 116400 Full Set",
           "title_origin": "baseline",
-          "price": 10210,
+          "price": 10199,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -906,7 +906,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:49374905",
@@ -924,14 +924,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49787315",
           "id": "c24:49787315",
           "title": "White Dial 116400 with original papers",
           "title_origin": "baseline",
-          "price": 9233,
+          "price": 9222,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -942,14 +942,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49774265",
           "id": "c24:49774265",
           "title": "116400 white MNumber USED mens",
           "title_origin": "baseline",
-          "price": 10469,
+          "price": 10464,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -960,14 +960,14 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49699942",
           "id": "c24:49699942",
           "title": "Juego completo",
           "title_origin": "baseline",
-          "price": 12383,
+          "price": 12369,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -978,14 +978,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:49572023",
           "id": "c24:49572023",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 9222,
+          "price": 9211,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -996,7 +996,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49475333",
@@ -1014,14 +1014,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49409218",
           "id": "c24:49409218",
           "title": "116400 white VNumber USED mens",
           "title_origin": "baseline",
-          "price": 11100,
+          "price": 11095,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1032,14 +1032,14 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:49265794",
           "id": "c24:49265794",
           "title": "116400 white VNumber USED mens",
           "title_origin": "baseline",
-          "price": 10526,
+          "price": 10521,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1050,14 +1050,14 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:49185672",
           "id": "c24:49185672",
           "title": "NOS FULL SET LC100 COLLECTOR'S WATCH FULLY STICKERED",
           "title_origin": "baseline",
-          "price": 10829,
+          "price": 10817,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1068,7 +1068,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49200191",
@@ -1086,7 +1086,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49098347",
@@ -1104,14 +1104,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:49036546",
           "id": "c24:49036546",
           "title": "Full Set Excellent Condition",
           "title_origin": "baseline",
-          "price": 11064,
+          "price": 11071,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1122,14 +1122,14 @@
           "condition": "Excellent",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48895559",
           "id": "c24:48895559",
           "title": "116400 - V78xxxx Stainless Steel 40mm Year 2008",
           "title_origin": "baseline",
-          "price": 8292,
+          "price": 8284,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1140,14 +1140,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48847213",
           "id": "c24:48847213",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 10889,
+          "price": 10923,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1158,14 +1158,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:48836548",
           "id": "c24:48836548",
           "title": "Ref. 116400 Year 2016 Fullset Service Rolex Top Condition",
           "title_origin": "baseline",
-          "price": 10536,
+          "price": 10524,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1176,14 +1176,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:48698286",
           "id": "c24:48698286",
           "title": "116400 Automatic Steel Very good",
           "title_origin": "baseline",
-          "price": 11069,
+          "price": 11025,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1194,14 +1194,14 @@
           "condition": "Very good",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:48587187",
           "id": "c24:48587187",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 10948,
+          "price": 10944,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1212,14 +1212,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:48382305",
           "id": "c24:48382305",
           "title": "116400 White Dial – Unworn NOS – Fully Sticke",
           "title_origin": "baseline",
-          "price": 11296,
+          "price": 11284,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1230,14 +1230,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48471383",
           "id": "c24:48471383",
           "title": "Ungetragen&Verklebt",
           "title_origin": "baseline",
-          "price": 11937,
+          "price": 11924,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1248,14 +1248,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48451599",
           "id": "c24:48451599",
           "title": "Sammler Full Set frischer Service",
           "title_origin": "baseline",
-          "price": 10427,
+          "price": 10416,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1266,14 +1266,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48232660",
           "id": "c24:48232660",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11257,
+          "price": 11252,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1284,14 +1284,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:48037412",
           "id": "c24:48037412",
           "title": "40 Ref. 116400 White Dial Edelstahl 2011 Original Papiere LC100",
           "title_origin": "baseline",
-          "price": 9287,
+          "price": 9276,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1302,14 +1302,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:47810009",
           "id": "c24:47810009",
           "title": "Full set",
           "title_origin": "baseline",
-          "price": 9700,
+          "price": 9689,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1320,14 +1320,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:47635067",
           "id": "c24:47635067",
           "title": "116400 White Dial - Rare Green Card 2021 - New",
           "title_origin": "baseline",
-          "price": 12763,
+          "price": 12748,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1338,14 +1338,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:47584279",
           "id": "c24:47584279",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11173,
+          "price": 11206,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1356,7 +1356,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:47496770",
@@ -1374,14 +1374,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:47480418",
           "id": "c24:47480418",
           "title": "116400 White Dial - Green Sapphire - NOS Full Set - LC 888",
           "title_origin": "baseline",
-          "price": 12600,
+          "price": 12586,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1392,14 +1392,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:47197794",
           "id": "c24:47197794",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 10210,
+          "price": 10199,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1410,14 +1410,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:46257641",
           "id": "c24:46257641",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11038,
+          "price": 11071,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1428,7 +1428,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:46108308",
@@ -1446,14 +1446,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:46056428",
           "id": "c24:46056428",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11009,
+          "price": 11044,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1464,14 +1464,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:45653679",
           "id": "c24:45653679",
           "title": "Full Set Perfetto R SMMM",
           "title_origin": "baseline",
-          "price": 10319,
+          "price": 10307,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1482,7 +1482,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:45414357",
@@ -1500,7 +1500,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:44945939",
@@ -1518,14 +1518,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:44713184",
           "id": "c24:44713184",
           "title": "116400 White Dial Full Set 2009 ITA",
           "title_origin": "baseline",
-          "price": 9656,
+          "price": 9645,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1536,14 +1536,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:43862941",
           "id": "c24:43862941",
           "title": "116400 Automatic 2009 Steel Good",
           "title_origin": "baseline",
-          "price": 10267,
+          "price": 10263,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1554,14 +1554,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:59 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:43741100",
           "id": "c24:43741100",
           "title": "116400 Oyster Bracelet White Dial - Rolex Guarantee",
           "title_origin": "baseline",
-          "price": 10297,
+          "price": 10285,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1572,14 +1572,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:40543832",
           "id": "c24:40543832",
           "title": "Ref.116400 40mm White Dial Seriale V Scatola e Garanzia Anno 2009",
           "title_origin": "baseline",
-          "price": 9667,
+          "price": 9656,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1590,7 +1590,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:40584067",
@@ -1608,7 +1608,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:39610570",
@@ -1626,32 +1626,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
-        },
-        {
-          "fingerprint": "c24:39020501",
-          "id": "c24:39020501",
-          "title": "116400 NOS FULL STICKERS",
-          "title_origin": "baseline",
-          "price": 10929,
-          "currency": "USD",
-          "source": "Chrono24",
-          "source_id": "chrono24",
-          "url": "https://www.chrono24.com/rolex/rolex-milgauss--id39020501.htm",
-          "dial": "White",
-          "reference": "116400",
-          "variant": "white",
-          "condition": "New",
-          "location": null,
-          "notes": null,
-          "last_seen_et": "2026-12-30 08:36 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:36137581",
           "id": "c24:36137581",
           "title": "Diamonds White Dial - Custom Diamond Set (Pavé Bezel) - Iced Out",
           "title_origin": "baseline",
-          "price": 21229,
+          "price": 21207,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1662,14 +1644,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:59 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:36005412",
           "id": "c24:36005412",
           "title": "Oyster Perpetual Milgauss 40mm Stainless Steel 116400",
           "title_origin": "baseline",
-          "price": 12117,
+          "price": 12125,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1680,14 +1662,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:32859004",
           "id": "c24:32859004",
           "title": "ref 116400 serviced + box & papers Full set",
           "title_origin": "baseline",
-          "price": 9993,
+          "price": 9982,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1698,14 +1680,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:30625312",
           "id": "c24:30625312",
           "title": "white dial M serial 2007",
           "title_origin": "baseline",
-          "price": 12383,
+          "price": 12369,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1716,14 +1698,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:28488050",
           "id": "c24:28488050",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 9506,
+          "price": 9437,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1734,7 +1716,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-30 08:36 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:28387971",
@@ -1752,14 +1734,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:26254295",
           "id": "c24:26254295",
           "title": "Milgauss-full set.",
           "title_origin": "baseline",
-          "price": 12491,
+          "price": 12477,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1770,14 +1752,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:59 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:26193526",
           "id": "c24:26193526",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 8690,
+          "price": 8680,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1788,14 +1770,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 09:00 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "c24:25763412",
           "id": "c24:25763412",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 12763,
+          "price": 12748,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -1806,7 +1788,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 09:00 AM EST"
+          "last_seen_et": "2027-01-01 08:40 AM EST"
         },
         {
           "fingerprint": "ebay:227669468620",
@@ -1824,7 +1806,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:48 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:117570814211",
@@ -1842,14 +1824,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:58 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:147723321297",
           "id": "ebay:147723321297",
           "title": "Rolex Milgauss Z Blue Random Number Automatic 40mm x 49.5mm Men's #KYW2962",
           "title_origin": "baseline",
-          "price": 15423.54,
+          "price": 15371.07,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -1860,7 +1842,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:48 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:198857910481",
@@ -1878,7 +1860,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:206758043884",
@@ -1896,7 +1878,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:206758027184",
@@ -1914,7 +1896,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:168907016027",
@@ -1932,7 +1914,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:860200936575",
@@ -1950,7 +1932,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287776607277",
@@ -1968,14 +1950,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:147701305634",
           "id": "ebay:147701305634",
           "title": "Rolex Milgauss 116400GV Stainless Steel 40mm Z Blue Dial Automatic Men's #RZW586",
           "title_origin": "baseline",
-          "price": 16885.17,
+          "price": 16827.67,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -1986,7 +1968,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:49 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:147739396656",
@@ -2335,7 +2317,7 @@
           "id": "ebay:840248047922",
           "title": "ROLEX Milgauss 116400 White Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 12590,
+          "price": 12580,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2346,14 +2328,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:58 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287814661600",
           "id": "ebay:287814661600",
           "title": "Rolex Milgauss 116400(V) Stainless Steel 40mm White Dial Automatic #LPW6525",
           "title_origin": "baseline",
-          "price": 11361.96,
+          "price": 11326.78,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2364,14 +2346,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:51 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287806226103",
           "id": "ebay:287806226103",
           "title": "Rolex Milgauss 116400 Stainless Steel 40.0mm White Dial Automatic 2008 #DW4686",
           "title_origin": "baseline",
-          "price": 12016.12,
+          "price": 11971.94,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2382,14 +2364,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:51 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:840232493496",
           "id": "ebay:840232493496",
           "title": "ROLEX Milgauss 116400 White Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 12710,
+          "price": 12660,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2400,14 +2382,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:840224831903",
           "id": "ebay:840224831903",
           "title": "Rolex Milgauss 116400 White Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 12710,
+          "price": 12660,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2418,14 +2400,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287798452549",
           "id": "ebay:287798452549",
           "title": "ROLEX Milgauss 116400 40mm Stainless Steel White Dial Automatic Watch #OKW4481",
           "title_origin": "baseline",
-          "price": 12489.69,
+          "price": 12448.33,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2436,14 +2418,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:51 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:840219258349",
           "id": "ebay:840219258349",
           "title": "Rolex Milgauss 116400 White Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 12280,
+          "price": 12230,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2454,14 +2436,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:198859719742",
           "id": "ebay:198859719742",
           "title": "Rolex Milgauss 40mm 116400 white rare dial 2011 with box and papers",
           "title_origin": "baseline",
-          "price": 11934.8,
+          "price": 11906.61,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -2472,7 +2454,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:51 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:801016819982",
@@ -2490,7 +2472,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-30 08:37 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:267861196670",
@@ -2508,7 +2490,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:52 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:336919946694",
@@ -2526,7 +2508,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:52 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:198810615153",
@@ -2940,7 +2922,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "trf:14029361",
@@ -2976,7 +2958,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "trf:1031451",
@@ -2994,7 +2976,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "ebay:940173740124",
@@ -3012,7 +2994,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:54 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:158347035930",
@@ -3156,7 +3138,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:54 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:801050291551",
@@ -3174,7 +3156,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:54 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:128109609200",
@@ -3210,7 +3192,7 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:54 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:800990853194",
@@ -3228,7 +3210,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:54 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:198585590261",
@@ -3264,7 +3246,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:55 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:115760147015",
@@ -3354,7 +3336,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:55 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:920210605228",
@@ -3372,7 +3354,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:55 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:147386292421",
@@ -3631,7 +3613,7 @@
           "id": "ebay:840243167793",
           "title": "ROLEX Milgauss 116400GV Blue Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 16690,
+          "price": 16680,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -3642,7 +3624,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:56 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:374687554705",
@@ -3757,7 +3739,7 @@
           "id": "ebay:840235691474",
           "title": "Rolex Milgauss Full Sticker 116400GV Blue Dial Automatic 40 mm Men's Watch",
           "title_origin": "baseline",
-          "price": 19060,
+          "price": 19050,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -3768,14 +3750,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:57 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287794685431",
           "id": "ebay:287794685431",
           "title": "Rolex Milgauss Full Sticker 116400GV Automatic 40mm Blue Dial #TSW2287",
           "title_origin": "baseline",
-          "price": 19771.8,
+          "price": 19718.84,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -3786,7 +3768,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-30 08:37 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:840158872428",
@@ -3847,7 +3829,7 @@
           "id": "c24:50659976",
           "title": "Z Blue 116400GV blue Random Number USED mens",
           "title_origin": "baseline",
-          "price": 14638,
+          "price": 14631,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -3858,7 +3840,7 @@
           "condition": "Used",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "ebay:147745416023",
@@ -3876,14 +3858,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:57 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:287817548778",
           "id": "ebay:287817548778",
           "title": "Rolex Milgauss 116400 Automatic 40mm Stainless Steel White Wristwatch #WW3478",
           "title_origin": "baseline",
-          "price": 13347.25,
+          "price": 13299.28,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -3894,14 +3876,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:57 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "c24:50670820",
           "id": "c24:50670820",
           "title": "116400",
           "title_origin": "baseline",
-          "price": 11674,
+          "price": 11707,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -3912,14 +3894,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:50670426",
           "id": "c24:50670426",
           "title": "116400GV Blue Dial",
           "title_origin": "baseline",
-          "price": 14708,
+          "price": 14749,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -3930,32 +3912,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
-        },
-        {
-          "fingerprint": "c24:50199932",
-          "id": "c24:50199932",
-          "title": "2020 FULL SET Milgauss 116400GV Blue Green Crystal 40mm",
-          "title_origin": "baseline",
-          "price": 14299,
-          "currency": "USD",
-          "source": "Chrono24",
-          "source_id": "chrono24",
-          "url": "https://www.chrono24.com/rolex/milgauss--id50199932.htm",
-          "dial": "Z-Blue",
-          "reference": "116400GV",
-          "variant": "zblue",
-          "condition": null,
-          "location": null,
-          "notes": null,
-          "last_seen_et": "2026-12-28 08:46 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "ebay:287821275583",
           "id": "ebay:287821275583",
           "title": "Rolex Milgauss 116400 Stainless Steel 40mm Automatic Wristwatch #TW5992",
           "title_origin": "baseline",
-          "price": 9803.25,
+          "price": 9775.26,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -3966,7 +3930,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-30 08:37 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "trf:1029795",
@@ -3984,7 +3948,7 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:44 AM EST"
+          "last_seen_et": "2027-01-01 08:37 AM EST"
         },
         {
           "fingerprint": "ebay:138037519827",
@@ -4002,7 +3966,7 @@
           "condition": "Pre-owned",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:57 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "c24:50682619",
@@ -4020,14 +3984,14 @@
           "condition": null,
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50661179",
           "id": "c24:50661179",
           "title": "Rolex Milgauss Full Set Pellicolato Nos",
           "title_origin": "baseline",
-          "price": 11405,
+          "price": 11392,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4038,14 +4002,14 @@
           "condition": "New",
           "location": null,
           "notes": null,
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50507038",
           "id": "c24:50507038",
           "title": "Rolex Milgauss ZBlue Full Set",
           "title_origin": "baseline",
-          "price": 12480,
+          "price": 12466,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4056,7 +4020,7 @@
           "condition": null,
           "location": "Donceel, Belgium — dealer does not deliver to the US",
           "notes": "Dealer does not currently deliver this item to the United States.",
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:50699049",
@@ -4074,7 +4038,7 @@
           "condition": "Used (Very good)",
           "location": "United States",
           "notes": "Original box and papers.",
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50698961",
@@ -4092,14 +4056,14 @@
           "condition": "Used (Very good)",
           "location": "United States",
           "notes": "2019 Z-Blue dial; original box and papers.",
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50706565",
           "id": "c24:50706565",
           "title": "Rolex Milgauss 116400 White Dial 2008",
           "title_origin": "baseline",
-          "price": 12105,
+          "price": 12113,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4110,7 +4074,7 @@
           "condition": "Used (Very good)",
           "location": "United Kingdom",
           "notes": "Original box and papers.",
-          "last_seen_et": "2026-12-31 09:00 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "ebay:158191768786",
@@ -4135,7 +4099,7 @@
           "id": "c24:50702615",
           "title": "Rolex Milgauss Z-Blue Dial",
           "title_origin": "baseline",
-          "price": 13577,
+          "price": 13562,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4146,14 +4110,14 @@
           "condition": null,
           "location": "Maastricht, Netherlands",
           "notes": "Plus $219 shipping.",
-          "last_seen_et": "2026-12-31 08:43 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:38050424",
           "id": "c24:38050424",
           "title": "Rolex Milgauss Full Set",
           "title_origin": "baseline",
-          "price": 12220,
+          "price": 12206,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4164,7 +4128,7 @@
           "condition": "Used (Very good)",
           "location": "Germany",
           "notes": "2015 blue-dial Milgauss; private seller; original box and papers. Negotiable, excludes shipping. Seller mentions handover at a dealer in Germany. Listing writes the reference as \"166400 GV\".",
-          "last_seen_et": "2026-12-31 08:42 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "c24:26337527",
@@ -4182,7 +4146,7 @@
           "condition": "Like new & unworn",
           "location": "New York City, New York, United States",
           "notes": "Full set.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:38 AM EST",
           "seed_price": 15995
         },
         {
@@ -4201,7 +4165,7 @@
           "condition": "Like new & unworn",
           "location": "Miami, Florida, United States",
           "notes": "Full set.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:38 AM EST",
           "seed_price": 12749
         },
         {
@@ -4220,7 +4184,7 @@
           "condition": "Pre-owned - Excellent",
           "location": "Daufuskie Island, South Carolina, United States",
           "notes": "Full set.",
-          "last_seen_et": "2026-12-31 09:00 AM EST",
+          "last_seen_et": "2027-01-01 08:46 AM EST",
           "seed_price": 11250
         },
         {
@@ -4277,7 +4241,7 @@
           "condition": "Excellent",
           "location": "Orlando, Florida",
           "notes": "Box and papers. Posted November 22, 2026.",
-          "last_seen_et": "2026-12-31 08:44 AM EST",
+          "last_seen_et": "2027-01-01 08:37 AM EST",
           "seed_price": 14675
         },
         {
@@ -4296,7 +4260,7 @@
           "condition": "Like new & unworn",
           "location": "Temple City, California, United States",
           "notes": "Full set.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:38 AM EST",
           "seed_price": 10995
         },
         {
@@ -4315,7 +4279,7 @@
           "condition": "Like new & unworn",
           "location": "Beverly Hills, California, United States",
           "notes": "Full set.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:38 AM EST",
           "seed_price": 11350
         },
         {
@@ -4391,7 +4355,7 @@
           "condition": "Used (Good)",
           "location": "Westchester County, New York, United States",
           "notes": "No original box or papers.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:34 AM EST",
           "seed_price": 27000
         },
         {
@@ -4399,7 +4363,7 @@
           "id": "c24:48771617",
           "title": "Rolex Milgauss 1019 - Very Good Condition - 1968",
           "title_origin": "baseline",
-          "price": 25960,
+          "price": 25931,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4410,7 +4374,7 @@
           "condition": "Used (Very good)",
           "location": "Perugia, Italy",
           "notes": "No original box or papers.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:34 AM EST",
           "seed_price": 25960
         },
         {
@@ -4418,7 +4382,7 @@
           "id": "c24:49408591",
           "title": "Rolex Milgauss Vintage Milgauss Anti Magnetic Wristwatch 38mm Automatic 1019",
           "title_origin": "baseline",
-          "price": 22407,
+          "price": 22391,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4429,7 +4393,7 @@
           "condition": "Used (Good)",
           "location": "Singapore",
           "notes": "Watch only.",
-          "last_seen_et": "2026-12-31 08:47 AM EST",
+          "last_seen_et": "2027-01-01 08:38 AM EST",
           "seed_price": 22407
         },
         {
@@ -4467,7 +4431,7 @@
           "condition": "Excellent",
           "location": null,
           "notes": "Watch only. Posted December 9, 2026.",
-          "last_seen_et": "2026-12-31 08:44 AM EST",
+          "last_seen_et": "2027-01-01 08:37 AM EST",
           "seed_price": 22850
         },
         {
@@ -4486,7 +4450,7 @@
           "condition": "Used (Very good)",
           "location": "Islamorada, Florida, United States",
           "notes": "No original box or papers. A 1958 6541 at the same price is also listed on eBay in the same location.",
-          "last_seen_et": "2026-12-31 09:00 AM EST",
+          "last_seen_et": "2027-01-01 08:35 AM EST",
           "seed_price": 189990
         },
         {
@@ -4524,7 +4488,7 @@
           "condition": "Used (Very good)",
           "location": "United States of America, New York, Great Neck",
           "notes": "Watch only; no original box or papers. Negotiable.",
-          "last_seen_et": "2026-12-31 09:06 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50710066",
@@ -4542,14 +4506,14 @@
           "condition": "Used (Very good)",
           "location": "United States of America, Illinois, Wheaton",
           "notes": "2023; black dial with green sapphire crystal. Original box and papers.",
-          "last_seen_et": "2026-12-31 09:06 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50712043",
           "id": "c24:50712043",
           "title": "Rolex Milgauss 116400GV Z-Blue Dial - Full Set - Swedish Sold - 2022",
           "title_origin": "baseline",
-          "price": 14555,
+          "price": 14539,
           "currency": "USD",
           "source": "Chrono24",
           "source_id": "chrono24",
@@ -4560,7 +4524,7 @@
           "condition": "Used (Good)",
           "location": "Sweden, Stockholm",
           "notes": "2022 full set with original box and papers.",
-          "last_seen_et": "2026-12-31 09:06 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:50203049",
@@ -4578,7 +4542,7 @@
           "condition": "Used (Very good)",
           "location": "United States of America, New York, New York",
           "notes": "Watch only; no original box or papers.",
-          "last_seen_et": "2026-12-31 09:06 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "ebay:227685818388",
@@ -4614,7 +4578,7 @@
           "condition": "Pre-owned - Good",
           "location": "Chattanooga, Tennessee, United States",
           "notes": "2019 full set; title specifies black dial and green crystal. eBay item specifics list Dial Color as Green.",
-          "last_seen_et": "2026-12-31 09:06 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "c24:46262546",
@@ -4632,7 +4596,7 @@
           "condition": "Pre-owned",
           "location": "United States of America, New York, Massapequa Park",
           "notes": "Black dial with green sapphire crystal; original box. Appears to be the same CollectorsWatches watch as ebay:277991079846.",
-          "last_seen_et": "2026-12-31 09:07 AM EST"
+          "last_seen_et": "2027-01-01 08:38 AM EST"
         },
         {
           "fingerprint": "c24:50698164",
@@ -4650,7 +4614,7 @@
           "condition": "Used (Good)",
           "location": "United States of America, New York, New York",
           "notes": "2008; only original parts. Last serviced December 1, 2026. No original box or papers.",
-          "last_seen_et": "2026-12-31 09:07 AM EST"
+          "last_seen_et": "2027-01-01 08:35 AM EST"
         },
         {
           "fingerprint": "c24:11854926",
@@ -4668,7 +4632,7 @@
           "condition": "Like new & unworn",
           "location": "United States of America, New York, NEW YORK",
           "notes": "2022; unworn, original box and papers.",
-          "last_seen_et": "2026-12-31 09:07 AM EST"
+          "last_seen_et": "2027-01-01 08:34 AM EST"
         },
         {
           "fingerprint": "ebay:326434048562",
@@ -4794,7 +4758,7 @@
           "condition": "Pre-owned - Good",
           "location": null,
           "notes": "Seller states made in 2008 or 2009.",
-          "last_seen_et": "2026-12-31 09:09 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:128276311626",
@@ -4812,7 +4776,7 @@
           "condition": "Pre-owned - Good",
           "location": null,
           "notes": "2023; black dial with green crystal; box and warranty card.",
-          "last_seen_et": "2026-12-31 09:09 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:168298088227",
@@ -4873,7 +4837,7 @@
           "id": "ebay:287826161545",
           "title": "Rolex Milgauss 116400 Automatic 40mm Stainless Steel Black Wristwatch #WW8317",
           "title_origin": "baseline",
-          "price": 12253.56,
+          "price": 12152.45,
           "currency": "USD",
           "source": "eBay",
           "source_id": "ebay",
@@ -4884,7 +4848,7 @@
           "condition": "Pre-owned - Good",
           "location": "Osaka, Japan",
           "notes": "Seller reference #WW8317; appears to be a relisting of ended ebay:137550857012.",
-          "last_seen_et": "2026-12-31 09:11 AM EST"
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         },
         {
           "fingerprint": "ebay:178539867491",
@@ -4903,6 +4867,186 @@
           "location": null,
           "notes": "Black dial with green crystal; includes box and papers.",
           "last_seen_et": "2026-12-31 09:11 AM EST"
+        },
+        {
+          "fingerprint": "c24:49130552",
+          "id": "c24:49130552",
+          "title": "Rolex Milgauss Steel Green Crystal Blue Dial Z-Blue Mens Watch 116400GV Card",
+          "title_origin": "baseline",
+          "price": 16050,
+          "currency": "USD",
+          "source": "Chrono24",
+          "source_id": "chrono24",
+          "url": "https://www.chrono24.com/rolex/milgauss--id49130552.htm",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "Used (Very good)",
+          "location": "United States of America, Georgia, Atlanta",
+          "notes": "2022; Z-Blue dial with green sapphire crystal. Original papers; no original box.",
+          "last_seen_et": "2027-01-01 08:38 AM EST"
+        },
+        {
+          "fingerprint": "c24:50264380",
+          "id": "c24:50264380",
+          "title": "Rolex Milgauss Full set",
+          "title_origin": "baseline",
+          "price": 8680,
+          "currency": "USD",
+          "source": "Chrono24",
+          "source_id": "chrono24",
+          "url": "https://www.chrono24.com/rolex/milgauss--id50264380.htm",
+          "dial": "Black",
+          "reference": "116400",
+          "variant": "black_116400",
+          "condition": "Used (Very good)",
+          "location": "France, Scionzier",
+          "notes": "2012; black dial with clear crystal. Original box and papers. Listed at €8,000, negotiable. Chrono24 shows delivery unavailable in the United States.",
+          "last_seen_et": "2027-01-01 08:39 AM EST"
+        },
+        {
+          "fingerprint": "trf:1032025",
+          "id": "trf:1032025",
+          "title": "FS: Rolex Milgauss Z-Blue 116400GV (2022) Complete Set",
+          "title_origin": "baseline",
+          "price": 13950,
+          "currency": "USD",
+          "source": "RolexForums",
+          "source_id": "rolexforums",
+          "url": "https://www.rolexforums.com/showthread.php?t=1032025",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "Excellent++",
+          "location": null,
+          "notes": "2022 complete set with original box and warranty card. Seller covers insured shipping to FedEx; no trades.",
+          "last_seen_et": "2027-01-01 08:39 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287826160696",
+          "id": "ebay:287826160696",
+          "title": "Rolex Milgauss 116400 Automatic 40mm Stainless Steel White Wristwatch #WW8308",
+          "title_origin": "baseline",
+          "price": 13459.83,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287826160696",
+          "dial": "White",
+          "reference": "116400",
+          "variant": "white",
+          "condition": "Pre-owned - Good",
+          "location": "Osaka, Japan",
+          "notes": "Buy It Now. White dial. Box and warranty card. Not previously fingerprinted; absent from earlier poll captures.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:801097144546",
+          "id": "ebay:801097144546",
+          "title": "2022 Rolex Milgauss 40mm 116400GV Stainless Steel Blue Dial",
+          "title_origin": "baseline",
+          "price": 15010,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/801097144546",
+          "dial": "Z-Blue",
+          "reference": "116400GV",
+          "variant": "zblue",
+          "condition": "Pre-owned - Excellent",
+          "location": "Oak Park, MI, United States",
+          "notes": "Buy It Now. 2022 blue dial, reference 116400GV-0002. Original box and papers.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287822861879",
+          "id": "ebay:287822861879",
+          "title": "Rolex Milgauss 116400GV Stainless Steel 40mm Black Dial Automatic #RBW700",
+          "title_origin": "baseline",
+          "price": 10147.24,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287822861879",
+          "dial": "Black",
+          "reference": "116400GV",
+          "variant": "black_gv",
+          "condition": "Pre-owned - Good",
+          "location": "Osaka, Japan",
+          "notes": "Buy It Now. Black dial; reference 116400GV. Box and warranty card. Seller polished the watch.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:147747984935",
+          "id": "ebay:147747984935",
+          "title": "ROLEX Milgauss green glass 116400GV black V Number second hand mens",
+          "title_origin": "baseline",
+          "price": 10449,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/147747984935",
+          "dial": "Black",
+          "reference": "116400GV",
+          "variant": "black_gv",
+          "condition": "Pre-owned - Good",
+          "location": "Tokyo, Japan",
+          "notes": "Buy It Now. Black dial with green glass. Damaged boxes, manual, and warranty card.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:287821750131",
+          "id": "ebay:287821750131",
+          "title": "MINT PAPERS 2018 Rolex 116400GV Milgauss Green 40mm Anniversary Black Steel",
+          "title_origin": "baseline",
+          "price": 11607.05,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/287821750131",
+          "dial": "Black",
+          "reference": "116400GV",
+          "variant": "black_gv",
+          "condition": "Pre-owned - Excellent",
+          "location": "Huntington, NY, United States",
+          "notes": "Buy It Now. Seller description says black dial with green sapphire crystal; a page image caption says green dial. Original box and papers.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:267885651592",
+          "id": "ebay:267885651592",
+          "title": "Rolex Milgauss 116400GV 40mm Green Crystal Black Steel Oyster Mens Circa 2010",
+          "title_origin": "baseline",
+          "price": 10850,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/267885651592",
+          "dial": "Black",
+          "reference": "116400GV",
+          "variant": "black_gv",
+          "condition": "Pre-owned - Good",
+          "location": "Miami, FL, United States",
+          "notes": "Buy It Now or Best Offer. Black dial with green crystal. No box or papers.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
+        },
+        {
+          "fingerprint": "ebay:336968906375",
+          "id": "ebay:336968906375",
+          "title": "2009 Rolex Milgauss 116400 \"Venom\" PVD Full Set",
+          "title_origin": "baseline",
+          "price": 12950,
+          "currency": "USD",
+          "source": "eBay",
+          "source_id": "ebay",
+          "url": "https://www.ebay.com/itm/336968906375",
+          "dial": "Black",
+          "reference": "116400",
+          "variant": "black_116400",
+          "condition": "Pre-owned - Good",
+          "location": "Tacoma, WA, United States",
+          "notes": "Modified: customized by Venom in 2020 with a PVD coating that is peeling in places. Not an original-finish watch.",
+          "last_seen_et": "2027-01-01 08:46 AM EST"
         }
       ]
     }
@@ -4912,7 +5056,7 @@
     "sku": "H1AA5",
     "length": "16.4ft / 5m",
     "ceiling_usd": 100,
-    "last_poll_et": "2026-12-31 09:13 AM EST",
+    "last_poll_et": "2027-01-01 08:41 AM EST",
     "sources": [
       {
         "id": "amazon",
